@@ -29,6 +29,8 @@ SEOUL PICK（ソウルピック）は、日本から一番近い海外・韓国�
 - Why we picked it (en): PDRN, hyaluronic acid and collagen in smart capsules — deep moisture and a healthy glow, morning and night.
 - Official partner link: https://global.oliveyoung.com/if/rd?su=VXQMO8VE
 - Listed site: Olive Young Global
+- Shipping (ja): 配送：韓国から60か国以上（米国50州・DCを除く）
+- Shipping (en): Ships to: 60+ countries from Korea (excl. U.S.)
 
 ### JUNGSAEMMOOL スキン ヌーダー クッション（JUNGSAEMMOOL Essential Skin Nuder Cushion）
 - Category: K-Beauty — オリーブヤング 公式
@@ -37,6 +39,8 @@ SEOUL PICK（ソウルピック）は、日本から一番近い海外・韓国�
 - Why we picked it (en): Olive Young Awards’ No.1 cushion — light, seamless, with a lit-from-within glow that lasts.
 - Official partner link: https://global.oliveyoung.com/if/rd?su=H8E1O0PB
 - Listed site: Olive Young Global
+- Shipping (ja): 配送：韓国から60か国以上（米国50州・DCを除く）
+- Shipping (en): Ships to: 60+ countries from Korea (excl. U.S.)
 
 ### Centellian24 マデカクリーム タイムリバース（Centellian24 Madeca Cream Time Reverse）
 - Category: K-Beauty — オリーブヤング 公式
@@ -45,6 +49,8 @@ SEOUL PICK（ソウルピック）は、日本から一番近い海外・韓国�
 - Why we picked it (en): Madecassoside-rich care for sensitive skin — a soothing cream that calms and helps skin recover.
 - Official partner link: https://global.oliveyoung.com/if/rd?su=KU8DX6TA
 - Listed site: Olive Young Global
+- Shipping (ja): 配送：韓国から60か国以上（米国50州・DCを除く）
+- Shipping (en): Ships to: 60+ countries from Korea (excl. U.S.)
 
 ### メディヒール エッセンシャル マスク 10+1枚セット（MEDIHEAL Essential Mask Sheet 10+1 Set）
 - Category: K-Beauty — オリーブヤング 公式
@@ -53,6 +59,8 @@ SEOUL PICK（ソウルピック）は、日本から一番近い海外・韓国�
 - Why we picked it (en): The global No.1 sheet mask — a daily dose of moisture, with one extra sheet in the set.
 - Official partner link: https://global.oliveyoung.com/if/rd?su=QQ7KVGC2
 - Listed site: Olive Young Global
+- Shipping (ja): 配送：韓国から60か国以上（米国50州・DCを除く）
+- Shipping (en): Ships to: 60+ countries from Korea (excl. U.S.)
 
 ### THOME ザ・グロウ シグネチャー セット（THOME The Glow Signature Set）
 - Category: K-Beauty — オリーブヤング 公式
@@ -61,6 +69,8 @@ SEOUL PICK（ソウルピック）は、日本から一番近い海外・韓国�
 - Why we picked it (en): Clinic-style ultrasound care at home — THOME’s signature home beauty set pairs the glow device with a collagen ampoule for deep hydration and a dewy finish.
 - Official partner link: https://global.oliveyoung.com/if/rd?su=6MBG2NSO
 - Listed site: Olive Young Global
+- Shipping (ja): 配送：韓国から60か国以上（米国50州・DCを除く）
+- Shipping (en): Ships to: 60+ countries from Korea (excl. U.S.)
 
 ### medicube AGE-R ブースター プロ 2nd Gen（medicube AGE-R Booster Pro 2nd Gen）
 - Category: K-Beauty — オリーブヤング 公式
@@ -69,6 +79,8 @@ SEOUL PICK（ソウルピック）は、日本から一番近い海外・韓国�
 - Why we picked it (en): The second-generation AGE-R Booster Pro — glow, firming, volumizing and pore care, plus mask absorption boost, in one daily device.
 - Official partner link: https://global.oliveyoung.com/if/rd?su=M7T8HD7M
 - Listed site: Olive Young Global
+- Shipping (ja): 配送：韓国から60か国以上（米国50州・DCを除く）
+- Shipping (en): Ships to: 60+ countries from Korea (excl. U.S.)
 
 ### medicube AGE-R ブースター プロ ミニ プラス（medicube AGE-R Booster Pro Mini Plus）
 - Category: K-Beauty — オリーブヤング 公式
@@ -77,6 +89,8 @@ SEOUL PICK（ソウルピック）は、日本から一番近い海外・韓国�
 - Why we picked it (en): The compact bestseller from the AGE-R line — a handy mini device for a daily glow and hydration routine.
 - Official partner link: https://global.oliveyoung.com/if/rd?su=LN8VE2WY
 - Listed site: Olive Young Global
+- Shipping (ja): 配送：韓国から60か国以上（米国50州・DCを除く）
+- Shipping (en): Ships to: 60+ countries from Korea (excl. U.S.)
 
 ### VT PDRN エッセンス 100 30mL ダブルセット（VT PDRN Essence 100 30mL Double Set）
 - Category: K-Beauty — オリーブヤング 公式
@@ -85,6 +99,8 @@ SEOUL PICK（ソウルピック）は、日本から一番近い海外・韓国�
 - Why we picked it (en): Two 30 mL bottles of PDRN Essence 100 plus a mini Reedle Shot 100 — a double set for daily moisture and a glassy glow.
 - Official partner link: https://global.oliveyoung.com/if/rd?su=CW8984NL
 - Listed site: Olive Young Global
+- Shipping (ja): 配送：韓国から60か国以上（米国50州・DCを除く）
+- Shipping (en): Ships to: 60+ countries from Korea (excl. U.S.)
 
 ## ツアー＆パス — Klook
 
@@ -187,6 +203,8 @@ SEOUL PICK（ソウルピック）は、日本から一番近い海外・韓国�
   - default: https://www.amazon.com/dp/B078S3M2NX?tag=maisonseoulbe-20
   - ja: https://www.amazon.co.jp/dp/B09YTB359Z?tag=maisonseouljp-22
 - Listed site: Amazon
+- Shipping (ja): 配送：日本国内＋AmazonGlobal海外配送（韓国への配送を確認）
+- Shipping (en): Ships to: U.S. + AmazonGlobal (ships to Korea)
 
 ### BAGAIL パッキングキューブ 8点セット（BAGAIL 8-Set Packing Cubes）
 - Category: eSIM＆旅の道具 — Saily / WOWPASS / Amazon
@@ -197,6 +215,8 @@ SEOUL PICK（ソウルピック）は、日本から一番近い海外・韓国�
   - default: https://www.amazon.com/dp/B08S35399Y?tag=maisonseoulbe-20
   - ja: https://www.amazon.co.jp/dp/B08S35399Y?tag=maisonseouljp-22
 - Listed site: Amazon
+- Shipping (ja): 配送：日本国内のみ（海外配送は不可）
+- Shipping (en): Ships to: U.S. + AmazonGlobal (ships to Korea)
 
 ### medicube ブースター プロ 美顔器 (ピンク)（medicube AGE-R Booster Pro）
 - Category: eSIM＆旅の道具 — Saily / WOWPASS / Amazon
@@ -207,6 +227,8 @@ SEOUL PICK（ソウルピック）は、日本から一番近い海外・韓国�
   - default: https://www.amazon.com/dp/B0DHGP8TZ2?tag=maisonseoulbe-20
   - ja: https://www.amazon.co.jp/dp/B0DHGP8TZ2?tag=maisonseouljp-22
 - Listed site: Amazon
+- Shipping (ja): 配送：日本国内のみ（海外配送は不可）
+- Shipping (en): Ships to: U.S. only (no AmazonGlobal export to Korea)
 
 ### Anker Power Bank 25000mAh 165W（Anker Laptop Power Bank 25,000mAh 165W）
 - Category: eSIM＆旅の道具 — Saily / WOWPASS / Amazon
@@ -217,6 +239,8 @@ SEOUL PICK（ソウルピック）は、日本から一番近い海外・韓国�
   - default: https://www.amazon.com/dp/B0DCBB2YTR?tag=maisonseoulbe-20
   - ja: https://www.amazon.co.jp/dp/B0DT4RGDSJ?tag=maisonseouljp-22
 - Listed site: Amazon
+- Shipping (ja): 配送：日本国内のみ（海外配送は不可）
+- Shipping (en): Ships to: U.S. only (no AmazonGlobal export to Korea)
 
 ### Peak Design テックポーチ ガジェット オーガナイザー（Peak Design Tech Pouch）
 - Category: eSIM＆旅の道具 — Saily / WOWPASS / Amazon
@@ -227,6 +251,8 @@ SEOUL PICK（ソウルピック）は、日本から一番近い海外・韓国�
   - default: https://www.amazon.com/dp/B0FK7N6MYZ?tag=maisonseoulbe-20
   - ja: https://www.amazon.co.jp/dp/B0DCKB2ZJ3?tag=maisonseouljp-22
 - Listed site: Amazon
+- Shipping (ja): 配送：日本国内のみ（海外配送は不可）
+- Shipping (en): Ships to: U.S. + AmazonGlobal (ships to Korea)
 
 ### Bose QuietComfort ヘッドホン 第2世代（Bose QuietComfort Headphones (2nd Gen)）
 - Category: eSIM＆旅の道具 — Saily / WOWPASS / Amazon
@@ -237,6 +263,8 @@ SEOUL PICK（ソウルピック）は、日本から一番近い海外・韓国�
   - default: https://www.amazon.com/dp/B0GXW9C8QC?tag=maisonseoulbe-20
   - ja: https://www.amazon.co.jp/dp/B0H71B9MYZ?tag=maisonseouljp-22
 - Listed site: Amazon
+- Shipping (ja): 配送：日本国内のみ（海外配送は不可）
+- Shipping (en): Ships to: U.S. only (no AmazonGlobal export to Korea)
 
 ## よくある質問（FAQ）
 

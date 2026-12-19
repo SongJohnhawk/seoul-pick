@@ -39,12 +39,13 @@
 - Korea uses Type C/F outlets (220 V); a universal travel adapter such as the EPICKA TA-105+ (US) / TESSAN Type C 7-in-1 (JP) helps.
 - WOWPASS combines currency exchange and T-money; pick up at Incheon Airport or Myeongdong Station.
 - Saily Korea eSIM activates after landing by scanning one QR code.
-- Olive Young Global ships K-beauty bestsellers internationally (Anua, JUNGSAEMMOOL, Centellian24, MEDIHEAL, plus premium picks from THOME, medicube and VT).
+- Olive Young Global ships K-beauty bestsellers from Korea to 60+ countries — excluding the 50 U.S. states and D.C. (U.S. shoppers use us.oliveyoung.com); all 8 picks (Anua, JUNGSAEMMOOL, Centellian24, MEDIHEAL, THOME, medicube, VT) can be shipped to every destination in its shipping-location list (checked 2026-12-19).
 - Elysian Gangchon ski day tour is about 1 hour by bus from Seoul and includes gear.
 - Jeonju Hanok Village hanbok rental is 2 hours with hair styling.
 - Busan Centum City Spa Land tickets are 4-hour entries, next to Haeundae.
 - Working Holiday starter: 30-day eSIM plan (Saily), BAGAIL 8-set packing cubes, universal adapter.
 - High-value travel gear on Amazon: Anker 25,000mAh 165W laptop power bank, Peak Design Tech Pouch, Bose QuietComfort Headphones (2nd Gen), medicube AGE-R Booster Pro.
+- Amazon shipping (checked 2026-12-19, delivery to South Korea): amazon.com EPICKA adapter, BAGAIL packing cubes and Peak Design Tech Pouch ship internationally via AmazonGlobal; medicube Booster Pro, Anker power bank and Bose QuietComfort (US listings) are U.S.-domestic only. On amazon.co.jp, the TESSAN adapter ships domestically in Japan and internationally via AmazonGlobal; BAGAIL, medicube, Anker, Peak Design and Bose (JP listings) are Japan-domestic only. Each product card shows the verified destination.
 - Luxury home care on Olive Young Global: THOME The Glow Signature Set, medicube AGE-R Booster Pro 2nd Gen and Mini Plus, VT PDRN Essence 100 Double Set.
 
 ## FAQ (short — full answers in llms-full.txt)
