@@ -40,8 +40,10 @@ static `index.html` — no build step, no server, no tracking scripts.
 - **Trip.com** (flights & hotels) — partner tracking parameters are kept in every link.
 - **Klook / Saily / Airalo** via Travelpayouts — short links (`klook.tpo.lu/…`,
   `saily.tpo.lu/…`, `tp.media/r?…`).
-- **Olive Young Global / Amazon** — items are shown as *Coming Soon* until their partner
-  links are added.
+- **Olive Young Global** (K-Beauty 4 items) — official affiliate short links
+  `https://global.oliveyoung.com/if/rd?su=…` tied to reward code `HANDLERONE86`
+  (30-day cookie), applied as `links.default` for all five languages.
+- **Amazon** — shown as *Coming Soon* until its partner link is added.
 
 Affiliate disclosure is shown in the footer of every screen:
 "本ページにはアフィリエイト広告が含まれます…" (and equivalents in EN / ZH-TW / FR / DE).
