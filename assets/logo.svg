@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="SEOUL PICK logo">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFE6EC"/><stop offset=".52" stop-color="#EFE9FF"/><stop offset="1" stop-color="#E3F1FF"/>
+    </linearGradient>
+    <linearGradient id="t" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#C93E70"/><stop offset=".55" stop-color="#9A4FC2"/><stop offset="1" stop-color="#6E5BCB"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#g)"/>
+  <rect x="44" y="44" width="424" height="424" rx="84" fill="#FFFFFF" fill-opacity=".82" stroke="#C9A96A" stroke-width="3"/>
+  <circle cx="256" cy="176" r="64" fill="#FFFFFF" stroke="#C9A96A" stroke-width="4"/>
+  <text x="256" y="194" text-anchor="middle" font-family="'Noto Serif KR','Noto Serif JP',Georgia,serif" font-size="56" font-weight="700" fill="#9A4FC2">픽</text>
+  <text x="256" y="306" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="52" font-weight="700" letter-spacing="3" fill="url(#t)">SEOUL PICK</text>
+  <line x1="156" y1="336" x2="356" y2="336" stroke="#C9A96A" stroke-width="2.5"/>
+  <text x="256" y="374" text-anchor="middle" font-family="'Helvetica Neue',Arial,sans-serif" font-size="17" letter-spacing="4" fill="#5A42A6">IN-FLIGHT SELECTION</text>
+  <text x="256" y="410" text-anchor="middle" font-family="'Helvetica Neue',Arial,sans-serif" font-size="15" letter-spacing="2" fill="#64647A">KOREA TRAVEL &amp; K-BEAUTY</text>
+</svg>

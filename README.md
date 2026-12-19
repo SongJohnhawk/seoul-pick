@@ -90,4 +90,43 @@ All products live in the `PRODUCTS` array inside `index.html`:
 - `status: 'coming_soon'` (or no `links`) → CTA becomes "Coming Soon" + toast.
 - `links[lang]` overrides `links.default` for that language.
 
+## Search engines & AI answer engines (SEO / AEO / GEO)
+
+Built so search engines (Google, Bing, Yahoo! JAPAN) and AI answer engines (ChatGPT, Claude,
+Gemini, Perplexity) can read and cite the site without running JavaScript:
+
+| File | Purpose |
+| --- | --- |
+| `robots.txt` | Explicit `Allow: /` for Googlebot, Google-Extended, Bingbot, Applebot, Yeti, Y!J-BRW, OAI-SearchBot, GPTBot, ChatGPT-User, ClaudeBot, Claude-SearchBot, Claude-User, PerplexityBot, GoogleOther + `Sitemap:` line |
+| `sitemap.xml` | Homepage + `llms.txt`, `llms-full.txt`, `index.md` |
+| `llms.txt` | Concise llms.txt v2.1 index: site purpose, collections, TOP 4, key facts, short FAQ, sources |
+| `llms-full.txt` | Full catalog (15 picks, Japanese + English names & reasons, official partner links), 7 FAQs, editorial criteria |
+| `index.md` | Clean Markdown version of the homepage (`<link rel="alternate" type="text/markdown">`) |
+| `assets/og-cover.jpg`, `assets/logo.svg` | Open Graph / Twitter card image (1200×630) and Organization logo |
+
+Inside `index.html`:
+
+- **Head** — canonical, `hreflang="ja"` + `x-default`, description, Open Graph (5 locales), Twitter card,
+  `rel="describedby"` → `llms.txt`, `rel="alternate" type="text/markdown"` → `index.md`.
+- **JSON-LD** — `WebSite` + `Organization` (`@graph`), `ItemList` of all 15 `Product` items
+  (name, image, description, category, brand where named, official partner link), `FAQPage` (7 Q&As).
+  **No `offers` / `price` keys** — prices are never hard-coded (Amazon/affiliate policy).
+- **Static Editorial Guide & FAQ** — visible section at the bottom of the home view (no JS needed):
+  editorial criteria, full 15-item catalog with links, 7-question FAQ, sources. Localized in all
+  5 languages via `data-i18n` keys (`guideTitle` … `guideSourceNote`) and re-rendered in JS with
+  `renderGuide()`.
+- **Language bar** — `translate="no"` + `class="notranslate"` on the container and each button so
+  browser auto-translation never renames the language choices.
+
+Note: this is a GitHub Pages *project* site (`/seoul-pick/`). Standard crawlers read `robots.txt`
+only from the host root (`songjohnhawk.github.io/robots.txt`, controlled by GitHub), so the
+`sitemap.xml` should be submitted manually in Google Search Console / Bing Webmaster Tools;
+the `/seoul-pick/robots.txt` file still answers 200 for bots that look for per-path files.
+Languages share one URL (JS switch), so only the default `ja` self-reference + `x-default` are
+declared as `hreflang`.
+
+When you change `PRODUCTS` or the guide copy, re-run the generator in the workspace
+(`work/seoul-pick-aeo-geo/geo_build.py --apply`) so the static catalog, JSON-LD, `llms*.txt` and
+`index.md` stay in sync.
+
 © 2026 SEOUL PICK
