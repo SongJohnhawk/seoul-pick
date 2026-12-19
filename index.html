@@ -418,7 +418,8 @@ a{color:inherit}
   box-shadow:var(--sh,var(--shadow-card));padding:10px 10px 0;
 }
 .pcard::before{content:"";position:absolute;left:26px;right:26px;top:0;height:3px;border-radius:0 0 4px 4px;background:var(--strip,linear-gradient(90deg,#FF8FAB,#B79CED))}
-.pcard__media{position:relative;aspect-ratio:16/10;background:var(--tint,#FFF3F6);border-radius:18px;overflow:hidden}
+.pcard__media{display:block;position:relative;aspect-ratio:16/10;background:var(--tint,#FFF3F6);border-radius:18px;overflow:hidden}
+.pcard__link{display:block;text-decoration:none;color:inherit;border-radius:18px}
 .pcard__media img{width:100%;height:100%;object-fit:cover}
 .pcard__badge{
   position:absolute;top:12px;left:12px;display:inline-flex;align-items:center;gap:4px;padding:4px 10px;border-radius:999px;
@@ -963,9 +964,10 @@ a{color:inherit}
       var cls = CAT_CLASS[p.cat] || 'is-rose';
       var aria = esc(tr.ctaCard.replace(/→/g, '').trim() + ' — ' + L(p.title).replace(/\n/g, ' '));
       return '<li class="pcard ' + cls + '">' +
-        '<div class="pcard__media"><img src="' + p.img + '" alt="" loading="lazy">' +
+        '<a class="pcard__link" href="#product-' + p.id + '" data-product="' + p.id + '" aria-label="' + esc(L(p.title).replace(/\n/g, ' ')) + '">' +
+        '<span class="pcard__media"><img src="' + p.img + '" alt="" loading="lazy">' +
         '<span class="pcard__badge">' + esc(L(p.badge)) + '</span>' +
-        '<span class="pcard__no">NO. ' + no2(i+1) + '</span></div>' +
+        '<span class="pcard__no">NO. ' + no2(i+1) + '</span></span></a>' +
         '<div class="pcard__body">' +
           '<span class="pcard__micro">DUTY-FREE PICK</span>' +
           '<h3>' + Lb(p.title) + '</h3>' +
