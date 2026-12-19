@@ -43,10 +43,26 @@ static `index.html` — no build step, no server, no tracking scripts.
 - **Olive Young Global** (K-Beauty 4 items) — official affiliate short links
   `https://global.oliveyoung.com/if/rd?su=…` tied to reward code `HANDLERONE86`
   (30-day cookie), applied as `links.default` for all five languages.
-- **Amazon** — shown as *Coming Soon* until its partner link is added.
+- **Amazon** (2 travel-gear items: `amz-gear` travel adapter, `amz-pack` packing cubes) —
+  US links `https://www.amazon.com/dp/<ASIN>?tag=maisonseoulbe-20` for en/zh-TW/fr/de,
+  Japan links `https://www.amazon.co.jp/dp/<ASIN>?tag=maisonseouljp-22` for ja
+  (linked store via OneLink; store ID `maisonseouljp-22`).
 
 Affiliate disclosure is shown in the footer of every screen:
-"本ページにはアフィリエイト広告が含まれます…" (and equivalents in EN / ZH-TW / FR / DE).
+"本ページにはアフィリエイト広告が含まれます…" plus "Amazon のアソシエイトとして、当サイトは適格販売により収入を得ています。"
+(and equivalents in EN / ZH-TW / FR / DE, incl. "As an Amazon Associate I earn from qualifying purchases.").
+
+## CTA wording (per product kind)
+
+Each product carries `kind: 'shop' | 'book'`. Live CTAs follow it in all five languages:
+
+| kind | Products | ja | en | zh-TW | fr | de |
+| --- | --- | --- | --- | --- | --- | --- |
+| `shop` | K-Beauty, Amazon, eSIM | 今すぐ購入 → | Buy Now → | 立即購買 → | Acheter → | Jetzt kaufen → |
+| `book` | Flights, hotels, Klook tours/passes, WOWPASS | 今すぐ予約 → | Book Now → | 立即預訂 → | Réserver → | Jetzt buchen → |
+
+Home TOP 4 buttons use the same wording without the arrow. `coming_soon` products keep the
+**準備中 (Coming Soon)** button + toast.
 
 ## Accessibility & specs
 
@@ -62,13 +78,14 @@ Affiliate disclosure is shown in the footer of every screen:
 All products live in the `PRODUCTS` array inside `index.html`:
 
 ```js
-{id:'tour-busan', cat:'tours', img:'assets/busan-sky.jpg',
+{id:'tour-busan', kind:'book', cat:'tours', img:'assets/busan-sky.jpg',
  badge:{ja:'…', en:'…', 'zh-TW':'…', fr:'…', de:'…'},
  site:'Klook', status:'live',
  links:{default:'https://klook.tpo.lu/…', ja:'…', en:'…', 'zh-TW':'…', fr:'…', de:'…'},
  title:{…}, reason:{…}}
 ```
 
+- `kind: 'shop'` → Buy Now CTA; `kind: 'book'` → Book Now CTA.
 - `status: 'live'` + `links` → CTA opens the affiliate URL in a new tab.
 - `status: 'coming_soon'` (or no `links`) → CTA becomes "Coming Soon" + toast.
 - `links[lang]` overrides `links.default` for that language.
