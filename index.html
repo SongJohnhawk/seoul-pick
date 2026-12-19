@@ -1,0 +1,1119 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FAF9FF">
+<meta name="description" content="SEOUL PICK — In-Flight Selection. 韓国トラベル＆K-ビューティの編集部セレクトショップ（EN / 日本語 / 繁體中文 / FR / DE）">
+<title>SEOUL PICK — 韓国トラベル＆K-ビューティ セレクト</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500;1,9..144,600&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+JP:wght@400;600&family=Noto+Serif+KR:wght@400;600&family=Noto+Serif+TC:wght@400;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Shippori+Mincho:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ---------------------------------------------------------------
+   SEOUL PICK — design tokens (bds_selectshop v2.0)
+   concept: In-Flight Luxury Duty-Free Catalogue × Multi Pastel
+   base #FAF9FF · ink #1E1E2E · rose blush · soft lavender · mist mint
+        · champagne peach · powder blue · champagne hairline
+--------------------------------------------------------------- */
+:root{
+  --bg:#FAF9FF;
+  --surface:#FFFFFF;
+  --surface-soft:#F6F4FF;
+  --ink:#1E1E2E;
+  --ink-soft:#64647A;
+  --ink-faint:#9797AE;
+  --hair:rgba(30,30,46,.10);
+  --hair-strong:rgba(30,30,46,.22);
+  --line-soft:#ECE9F6;
+
+  --rose-50:#FFF3F6;
+  --rose-100:#FFE6EC;
+  --rose-200:#FBD0DC;
+  --rose-300:#F6A9BE;
+  --rose-400:#FF8FAB;
+  --rose-600:#C2456C;
+  --rose-700:#A23358;
+
+  --lav-50:#F5F2FF;
+  --lav-100:#EFE9FF;
+  --lav-200:#DFD4FA;
+  --lav-300:#C9B4F5;
+  --lav-400:#B79CED;
+  --lav-600:#6E52C2;
+  --lav-700:#5A42A6;
+
+  --mint-50:#EFFBF7;
+  --mint-100:#E0F7F0;
+  --mint-200:#C2EEE2;
+  --mint-300:#9EE4CD;
+  --mint-500:#5CC8A8;
+  --mint-700:#1C7D67;
+
+  --peach-50:#FFF8F1;
+  --peach-100:#FBEBDA;
+  --peach-200:#F7DCBE;
+  --peach-300:#F4D3B4;
+  --peach-700:#8E5A28;
+
+  --sky-50:#F1F8FF;
+  --sky-100:#E3F1FF;
+  --sky-200:#CBE4FC;
+  --sky-300:#B3D4F2;
+  --sky-500:#74B9FF;
+  --sky-700:#2F67A8;
+
+  --butter-100:#FFF5D6;
+  --butter-200:#FFE9B8;
+
+  --champagne:#C9A96A;
+  --grad-cta:linear-gradient(120deg,#C93E70 0%,#9A4FC2 55%,#6E5BCB 100%);
+  --grad-pill:linear-gradient(120deg,#EFE9FF 0%,#FFE6EC 100%);
+
+  --r-hero:30px;
+  --r-frame:24px;
+  --r-tile:22px;
+  --r-card:22px;
+  --r-media:16px;
+  --r-btn:999px;
+
+  --shadow-hero:0 26px 46px -28px rgba(124,92,196,.48), 0 2px 0 rgba(255,255,255,.75) inset;
+  --shadow-card:0 20px 34px -26px rgba(90,66,166,.42), 0 1px 0 rgba(255,255,255,.8) inset;
+
+  --font-display:"Fraunces","Shippori Mincho","Noto Serif JP","Noto Serif KR","Noto Serif TC",Georgia,serif;
+  --font-body:"Noto Sans JP","Noto Sans KR","Noto Sans TC","Apple SD Gothic Neo",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --font-label:"Plus Jakarta Sans","Noto Sans JP","Noto Sans KR","Noto Sans TC",system-ui,sans-serif;
+  --topbar-h:110px;
+  --pad:20px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:calc(var(--topbar-h) + 8px)}
+body{
+  margin:0;color:var(--ink);font-family:var(--font-body);font-size:16px;line-height:1.65;
+  background:#EDE9F6;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+}
+img{display:block;max-width:100%}
+button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+a{color:inherit}
+:focus-visible{outline:3px solid #9A4FC2;outline-offset:2px;border-radius:8px}
+.hero p,.note p,.pick h3,.pick__reason,.themehead h1,.themehead p,.pcard h3,.pcard__reason,.sheet__reason,.sheet__list li,.disclosure,.tile__name{word-break:auto-phrase;overflow-wrap:break-word}
+
+/* desktop: centred mobile frame over a soft pastel haze */
+@media (min-width:720px){
+  body{
+    padding:26px 16px;background-color:#EDE9F6;
+    background-image:
+      radial-gradient(420px 320px at 18% 8%, rgba(255,230,236,.75), transparent 70%),
+      radial-gradient(460px 360px at 86% 18%, rgba(239,233,255,.9), transparent 72%),
+      radial-gradient(420px 380px at 70% 86%, rgba(224,247,240,.65), transparent 70%);
+    background-attachment:fixed;
+  }
+}
+.app{
+  position:relative;max-width:430px;margin:0 auto;min-height:100dvh;
+  background-color:var(--bg);
+  background-image:
+    radial-gradient(240px 220px at right -50px top 54px, rgba(255,230,236,.65), transparent 72%),
+    radial-gradient(260px 240px at left -70px top 210px, rgba(239,233,255,.7), transparent 72%);
+  background-repeat:no-repeat;
+  overflow-x:hidden;
+}
+@media (min-width:720px){
+  .app{
+    height:calc(100dvh - 52px);min-height:660px;overflow-y:auto;overflow-x:hidden;
+    border-radius:38px;
+    box-shadow:0 0 0 1px rgba(90,66,166,.10), 0 40px 80px -36px rgba(90,66,166,.45);
+    scrollbar-width:thin;scrollbar-color:var(--lav-300) transparent;
+  }
+}
+
+/* ---------------- glass masthead ---------------- */
+.topbar{
+  position:sticky;top:0;z-index:40;padding:8px var(--pad) 10px;
+  background:rgba(250,249,255,.80);
+  -webkit-backdrop-filter:blur(18px) saturate(1.35);backdrop-filter:blur(18px) saturate(1.35);
+  border-bottom:1px solid rgba(30,30,46,.07);
+}
+.topbar__row{display:flex;align-items:center;justify-content:space-between;gap:10px;height:46px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-height:44px}
+.brand__seal{
+  flex:0 0 32px;width:32px;height:32px;border-radius:11px;
+  background:linear-gradient(140deg,#B79CED 0%,#FF8FAB 100%);color:#fff;
+  display:grid;place-items:center;font-family:var(--font-display);font-weight:600;font-size:15px;line-height:1;
+  box-shadow:0 8px 16px -8px rgba(124,92,196,.65), inset 0 0 0 1px rgba(255,255,255,.55);
+}
+.brand__text{display:flex;flex-direction:column;gap:2px}
+.brand__name{font-family:var(--font-display);font-weight:600;font-size:18px;letter-spacing:.12em;line-height:1}
+.brand__sub{font-family:var(--font-label);font-size:8px;font-weight:700;letter-spacing:.22em;color:var(--ink-faint);line-height:1.3}
+.topbar__date{
+  font-family:var(--font-label);font-size:10.5px;font-weight:600;letter-spacing:.1em;color:var(--ink-soft);
+  padding:5px 9px;border:1px solid var(--hair);border-radius:999px;background:rgba(255,255,255,.66);
+  font-variant-numeric:tabular-nums;line-height:1.3;
+}
+.backbtn{
+  display:none;flex:0 0 44px;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.9);
+  background:rgba(255,255,255,.82);align-items:center;justify-content:center;padding:0;
+  box-shadow:0 8px 18px -12px rgba(90,66,166,.5);
+}
+.backbtn svg{width:20px;height:20px}
+.topbar__title{display:none;font-family:var(--font-display);font-weight:600;font-size:17px;letter-spacing:.06em}
+.topbar__spacer{display:none;flex:0 0 44px}
+.app.is-theme .brand{display:none}
+.app.is-theme .topbar__date{display:none}
+.app.is-theme .backbtn{display:inline-flex}
+.app.is-theme .topbar__title{display:block}
+.app.is-theme .topbar__spacer{display:block}
+
+.langbar{
+  display:flex;align-items:center;gap:2px;margin-top:8px;height:40px;padding:3px;
+  border:1px solid var(--hair);border-radius:999px;background:rgba(255,255,255,.72);
+  box-shadow:0 8px 20px -16px rgba(90,66,166,.45);
+}
+.langbar button{
+  flex:1 1 0;min-width:0;height:34px;border:0;border-radius:999px;background:transparent;
+  font-family:var(--font-label);font-size:12.5px;font-weight:600;letter-spacing:.01em;color:var(--ink-soft);padding:0 2px;white-space:nowrap;
+  display:inline-flex;align-items:center;justify-content:center;position:relative;
+}
+/* keep a 44px touch target without changing the visual pill height */
+.langbar button::after{content:"";position:absolute;inset:-5px -1px}
+.langbar button[aria-pressed="true"]{
+  background:var(--grad-pill);color:var(--ink);font-weight:700;
+  box-shadow:inset 0 0 0 1px rgba(183,156,237,.5), 0 4px 10px -6px rgba(124,92,196,.5);
+}
+@media (max-width:359px){ .topbar__date{display:none} }
+
+/* ---------------- buttons ---------------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;border-radius:var(--r-btn);
+  min-height:44px;padding:0 18px;font-family:var(--font-label);font-size:14px;font-weight:600;letter-spacing:.01em;
+  text-decoration:none;border:1px solid transparent;background:transparent;color:var(--ink);
+  white-space:nowrap;line-height:1.2;transition:transform .12s ease,filter .15s ease,box-shadow .15s ease;
+}
+.btn:active{transform:scale(.98)}
+.btn-grad{
+  background:var(--grad-cta);color:#fff;
+  box-shadow:0 14px 24px -14px rgba(154,79,194,.7), inset 0 1px 0 rgba(255,255,255,.28);
+}
+.btn-grad:hover{filter:brightness(1.06)}
+.btn.is-soon{background:linear-gradient(120deg,#B9B4D6 0%,#A99CD0 100%);color:#fff;box-shadow:0 10px 18px -14px rgba(90,66,166,.55), inset 0 1px 0 rgba(255,255,255,.25)}
+.pcard__site{overflow:hidden;text-overflow:ellipsis}
+
+/* ---------------- quick story bar ---------------- */
+.quick{padding:14px 0 0}
+.quick__scroll{
+  display:flex;gap:5px;overflow-x:auto;padding:2px var(--pad) 6px;
+  scrollbar-width:none;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity;
+}
+.quick__scroll::-webkit-scrollbar{display:none}
+.qitem{
+  flex:0 0 66px;scroll-snap-align:start;display:flex;flex-direction:column;align-items:center;gap:6px;
+  border:0;background:none;padding:0;min-height:44px;
+}
+.qitem__ring{width:58px;height:58px;border-radius:50%;padding:2.5px;background:var(--ring,#EFE9FF);display:block;box-shadow:0 8px 16px -10px rgba(90,66,166,.4)}
+.qitem__inner{display:block;width:100%;height:100%;border-radius:50%;background:#fff;padding:2.5px}
+.qitem__img{width:100%;height:100%;border-radius:50%;object-fit:cover}
+.qitem__label{font-family:var(--font-label);font-size:10px;font-weight:600;letter-spacing:.02em;color:var(--ink-soft);line-height:1.25;text-align:center;max-width:66px}
+
+.orn{display:flex;align-items:center;gap:10px;margin:8px var(--pad) 0;color:var(--champagne)}
+.orn::before,.orn::after{content:"";flex:1;height:1px}
+.orn::before{background:linear-gradient(90deg,transparent,rgba(201,169,106,.6))}
+.orn::after{background:linear-gradient(90deg,rgba(201,169,106,.6),transparent)}
+.orn span{font-size:8px;line-height:1;letter-spacing:0}
+
+/* ---------------- hero (cover feature) ---------------- */
+.hero{
+  position:relative;display:block;margin:14px var(--pad) 0;padding:9px;border-radius:var(--r-hero);
+  text-decoration:none;color:var(--ink);
+  background:linear-gradient(140deg,#FBEBDA 0%,#FFE6EC 46%,#EFE9FF 100%);
+  box-shadow:var(--shadow-hero);
+}
+.hero__frame{position:relative;border-radius:var(--r-frame);overflow:hidden;background:#fff;box-shadow:0 1px 0 rgba(30,30,46,.04)}
+.hero__media{position:relative;display:block;aspect-ratio:16/12;overflow:hidden}
+.hero__media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 55%}
+.hero__media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,.10) 0%,rgba(255,255,255,0) 34%,rgba(255,240,245,.45) 100%)}
+.hero__glass{
+  position:absolute;top:12px;left:12px;display:inline-flex;align-items:center;gap:6px;padding:6px 11px;border-radius:999px;
+  background:rgba(255,255,255,.74);-webkit-backdrop-filter:blur(12px) saturate(1.3);backdrop-filter:blur(12px) saturate(1.3);
+  border:1px solid rgba(255,255,255,.9);font-size:12px;font-weight:600;letter-spacing:.04em;color:var(--ink);
+  box-shadow:0 8px 18px -10px rgba(60,40,100,.45);
+}
+.hero__glass::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--rose-400)}
+.hero__arrow{
+  position:absolute;top:12px;right:12px;width:36px;height:36px;border-radius:50%;
+  background:rgba(255,255,255,.80);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);
+  border:1px solid rgba(255,255,255,.92);display:grid;place-items:center;color:var(--ink);font-size:15px;line-height:1;
+  box-shadow:0 8px 18px -10px rgba(60,40,100,.4);
+}
+.hero__panel{
+  position:relative;margin:-30px 12px 12px;padding:15px 15px 15px;border-radius:22px;
+  background:rgba(255,255,255,.80);-webkit-backdrop-filter:blur(18px) saturate(1.35);backdrop-filter:blur(18px) saturate(1.35);
+  border:1px solid rgba(255,255,255,.94);
+  box-shadow:0 16px 34px -20px rgba(90,66,166,.45);
+}
+.hero__micro{display:block;font-family:var(--font-label);font-size:9px;font-weight:700;letter-spacing:.2em;color:var(--rose-700);margin-bottom:6px}
+.hero h1{font-family:var(--font-display);font-weight:600;font-size:28px;line-height:1.32;letter-spacing:.01em;margin:0 0 8px;text-wrap:balance}
+.hero p{font-size:14.5px;line-height:1.62;margin:0 0 14px;color:var(--ink-soft)}
+.hero .btn{min-height:44px;padding:0 20px;font-size:14px}
+
+/* ---------------- editor's note ---------------- */
+.note{display:flex;flex-direction:column;align-items:center;gap:6px;margin:20px var(--pad) 0;text-align:center}
+.note__rule{display:flex;align-items:center;gap:10px;width:100%;color:var(--champagne)}
+.note__rule::before,.note__rule::after{content:"";flex:1;height:1px}
+.note__rule::before{background:linear-gradient(90deg,transparent,rgba(201,169,106,.6))}
+.note__rule::after{background:linear-gradient(90deg,rgba(201,169,106,.6),transparent)}
+.note__mark{font-size:8px;line-height:1}
+.note__micro{font-family:var(--font-display);font-style:italic;font-weight:500;font-size:12.5px;letter-spacing:.1em;color:var(--ink-faint);margin-top:2px}
+.note p{margin:0;font-family:var(--font-display);font-size:15.5px;line-height:1.7;color:var(--ink-soft);max-width:30ch;text-wrap:balance}
+
+/* ---------------- sections ---------------- */
+.section{padding:28px var(--pad) 0}
+.section__head{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:14px}
+.section__eyebrow{display:block;font-family:var(--font-label);font-size:9px;font-weight:700;letter-spacing:.22em;color:var(--ink-faint);margin-bottom:5px}
+.section__title{font-family:var(--font-display);font-weight:600;font-size:23px;line-height:1.3;margin:0;letter-spacing:.01em}
+.section__link{
+  border:0;background:none;padding:10px 0;min-height:44px;font-size:13px;color:var(--ink-soft);
+  text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px;text-decoration-color:rgba(30,30,46,.25);white-space:nowrap;
+}
+.top-badge{
+  font-family:var(--font-display);font-style:italic;font-size:13.5px;font-weight:600;letter-spacing:.03em;
+  color:var(--lav-700);background:var(--lav-100);border:1px solid rgba(183,156,237,.5);border-radius:999px;padding:5px 12px;line-height:1.3;white-space:nowrap;
+}
+
+/* pastel tint utilities */
+.is-rose{--tint:#FFF3F6;--line:#FBD0DC;--inkc:#A23358;--strip:linear-gradient(90deg,#FF8FAB,#B79CED);--sh:0 20px 34px -24px rgba(194,69,108,.45)}
+.is-mint{--tint:#EFFBF7;--line:#C2EEE2;--inkc:#1C7D67;--strip:linear-gradient(90deg,#5CC8A8,#B3D4F2);--sh:0 20px 34px -24px rgba(28,125,103,.42)}
+.is-peach{--tint:#FFF8F1;--line:#F7DCBE;--inkc:#8E5A28;--strip:linear-gradient(90deg,#F4D3B4,#FF8FAB);--sh:0 20px 34px -24px rgba(176,118,63,.42)}
+.is-sky{--tint:#F1F8FF;--line:#CBE4FC;--inkc:#2F67A8;--strip:linear-gradient(90deg,#74B9FF,#B79CED);--sh:0 20px 34px -24px rgba(47,103,168,.42)}
+
+/* theme mosaic */
+.mosaic{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.tile{
+  position:relative;display:flex;flex-direction:column;text-align:left;border-radius:var(--r-tile);
+  border:1px solid var(--tile-line,#DFD4FA);background:var(--tile-bg,#EFE9FF);padding:8px;
+  box-shadow:var(--tile-sh,0 20px 32px -24px rgba(124,92,196,.5)), inset 0 1px 0 rgba(255,255,255,.65);
+  min-height:44px;width:100%;text-decoration:none;color:var(--ink);overflow:hidden;
+}
+.tile--lav{--tile-bg:#EFE9FF;--tile-line:#DFD4FA;--tile-ink:#5A42A6;--tile-sh:0 20px 32px -24px rgba(124,92,196,.55)}
+.tile--mint{--tile-bg:#E0F7F0;--tile-line:#C2EEE2;--tile-ink:#1C7D67;--tile-sh:0 20px 32px -24px rgba(28,125,103,.45)}
+.tile--rose{--tile-bg:#FFE6EC;--tile-line:#FBD0DC;--tile-ink:#A23358;--tile-sh:0 20px 32px -24px rgba(194,69,108,.45)}
+.tile--sky{--tile-bg:linear-gradient(135deg,#E3F1FF 0%,#F1F8FF 45%,#FFF5D6 100%);--tile-line:#CBE4FC;--tile-ink:#2F67A8;--tile-sh:0 20px 32px -24px rgba(47,103,168,.45)}
+.tile__media{position:relative;display:block;border-radius:var(--r-media);overflow:hidden;background:#fff}
+.tile__media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.tile__arrow{
+  position:absolute;top:8px;right:8px;width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.85);
+  -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:var(--ink);display:grid;place-items:center;font-size:13px;line-height:1;
+  box-shadow:0 6px 14px -8px rgba(60,40,100,.45);
+}
+.tile__body{display:flex;flex-direction:column;gap:4px;padding:10px 6px 6px;flex:1}
+.tile__row{display:flex;align-items:center;justify-content:space-between;gap:6px}
+.tile__no{font-family:var(--font-display);font-style:italic;font-weight:500;font-size:11.5px;letter-spacing:.06em;color:var(--tile-ink)}
+.tile__count{font-family:var(--font-label);font-size:10px;font-weight:700;letter-spacing:.04em;color:var(--tile-ink);background:rgba(255,255,255,.75);border-radius:999px;padding:2px 8px;line-height:1.4}
+.tile__name{font-family:var(--font-display);font-weight:600;font-size:16.5px;line-height:1.38;text-wrap:balance}
+.tile:not(.tile--wide) .tile__media{height:108px}
+.tile--tall{grid-row:span 2}
+.tile--tall .tile__media{flex:1;height:auto;min-height:150px}
+.tile--tall .tile__name{font-size:18px}
+.tile--wide{grid-column:span 2;flex-direction:row;align-items:stretch;gap:10px}
+.tile--wide .tile__media{flex:0 0 132px;height:116px}
+.tile--wide .tile__body{padding:8px 8px 8px 2px;justify-content:center;gap:5px}
+.tile--wide .tile__name{font-size:17px}
+@media (hover:hover){ .tile:hover .tile__media img{transform:scale(1.045)} }
+
+/* top 4 picks (card grid) */
+.picks{display:grid;grid-template-columns:1fr 1fr;gap:12px;list-style:none;margin:0;padding:0}
+.pick{
+  display:flex;flex-direction:column;background:var(--tint,#FFF3F6);border:1px solid var(--line,#FBD0DC);
+  border-radius:var(--r-card);padding:9px 9px 10px;box-shadow:var(--sh,var(--shadow-card));
+}
+.pick__link{display:flex;flex-direction:column;text-decoration:none;flex:1;color:inherit}
+.pick__media{position:relative;display:block;border-radius:var(--r-media);overflow:hidden;aspect-ratio:4/5;margin-bottom:9px;background:#fff}
+.pick__media img{width:100%;height:100%;object-fit:cover}
+.pick__badge{
+  position:absolute;top:8px;left:8px;display:inline-flex;align-items:center;gap:4px;padding:4px 9px;border-radius:999px;
+  background:rgba(255,255,255,.88);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.95);
+  font-family:var(--font-label);font-size:10.5px;font-weight:700;letter-spacing:.03em;color:var(--inkc,#A23358);line-height:1.3;
+  box-shadow:0 6px 14px -8px rgba(60,40,100,.45);
+}
+.pick__rank{
+  position:absolute;top:8px;right:8px;font-family:var(--font-display);font-style:italic;font-weight:600;font-size:11px;letter-spacing:.04em;
+  color:var(--ink);background:rgba(255,255,255,.88);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
+  border:1px solid rgba(255,255,255,.95);padding:4px 8px;border-radius:999px;line-height:1.3;box-shadow:0 6px 14px -8px rgba(60,40,100,.4);
+}
+.pick__micro{display:block;font-family:var(--font-label);font-size:8.5px;font-weight:700;letter-spacing:.18em;color:var(--inkc,#A23358);margin:0 1px 4px}
+.pick h3{font-family:var(--font-display);font-weight:600;font-size:16px;line-height:1.42;margin:0 1px 5px;min-height:2.84em;text-wrap:balance}
+.pick__reason{font-size:13.5px;line-height:1.6;color:var(--ink-soft);margin:0 1px 11px;flex:1;text-wrap:pretty}
+.pick__btn{width:100%;font-size:13px;padding:0 6px;min-height:44px;margin-top:auto}
+
+/* ---------------- footer ---------------- */
+.foot{
+  padding:30px var(--pad) calc(28px + env(safe-area-inset-bottom, 0px));margin-top:30px;
+  display:flex;flex-direction:column;align-items:center;gap:7px;text-align:center;
+}
+.foot__rule{width:100%;height:1px;background:linear-gradient(90deg,transparent,rgba(201,169,106,.65) 20%,rgba(201,169,106,.65) 80%,transparent);margin-bottom:14px}
+.foot__mark{font-family:var(--font-display);font-weight:600;font-size:15px;letter-spacing:.22em;color:var(--ink)}
+.foot__micro{font-family:var(--font-label);font-size:8px;font-weight:700;letter-spacing:.24em;color:var(--ink-faint);margin-top:-3px}
+.foot__tag{margin:2px 0 0;font-family:var(--font-display);font-size:14.5px;color:var(--ink-soft)}
+.disclosure{font-size:12px;line-height:1.65;color:var(--ink-faint);margin:4px 0 0;max-width:44ch}
+.foot__copy{font-family:var(--font-label);font-size:10px;letter-spacing:.1em;color:var(--ink-faint);margin:2px 0 0}
+.foot--theme{margin-top:26px;padding-top:20px}
+
+/* ---------------- sub-main ---------------- */
+.filters{
+  position:sticky;top:var(--topbar-h);z-index:35;
+  background:linear-gradient(var(--bg) 74%, rgba(250,249,255,0));
+  padding:10px 0 12px;
+}
+.filters__scroll{display:flex;gap:8px;overflow-x:auto;padding:0 var(--pad);scrollbar-width:none;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity}
+.filters__scroll::-webkit-scrollbar{display:none}
+.chip{
+  flex:none;scroll-snap-align:start;min-height:44px;padding:0 15px;border-radius:999px;border:1px solid var(--hair);
+  background:rgba(255,255,255,.86);font-family:var(--font-label);font-size:14px;font-weight:600;letter-spacing:.01em;color:var(--ink-soft);white-space:nowrap;
+  display:inline-flex;align-items:center;gap:6px;
+}
+.chip[aria-pressed="true"]{
+  background:var(--grad-pill);color:var(--ink);border-color:rgba(183,156,237,.55);font-weight:700;
+  box-shadow:0 8px 16px -10px rgba(124,92,196,.5), inset 0 0 0 1px rgba(255,255,255,.5);
+}
+.chip__check{font-family:var(--font-label);font-size:10px;line-height:1;color:var(--rose-700)}
+
+.themehead{
+  position:relative;margin:2px var(--pad) 0;border-radius:26px;overflow:hidden;isolation:isolate;
+  background:var(--th-bg,linear-gradient(135deg,#FFE6EC 0%,#FCE1E7 42%,#EFE9FF 100%));
+  border:1px solid rgba(255,255,255,.9);padding:18px 18px 16px;
+  box-shadow:0 24px 40px -28px rgba(154,79,194,.42), inset 0 1px 0 rgba(255,255,255,.7);
+}
+.themehead::before{
+  content:"";position:absolute;right:-40px;top:-46px;width:160px;height:160px;border-radius:50%;z-index:-1;
+  background:radial-gradient(circle,rgba(255,255,255,.9),rgba(255,255,255,0) 70%);
+}
+.themehead::after{
+  content:"";position:absolute;left:-34px;bottom:30px;width:130px;height:130px;border-radius:50%;z-index:-1;
+  background:radial-gradient(circle,var(--th-blob,rgba(255,143,171,.28)),rgba(255,255,255,0) 70%);
+}
+.themehead__top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:7px}
+.themehead__pill{
+  display:inline-flex;align-items:center;gap:6px;font-family:var(--font-label);font-size:10.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+  padding:5px 11px;border-radius:999px;background:rgba(255,255,255,.82);color:var(--th-ink,#A23358);
+  border:1px solid rgba(255,255,255,.95);box-shadow:0 6px 14px -10px rgba(60,40,100,.4);
+}
+.themehead__pill::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--th-ink,#A23358)}
+.themehead__chapter{font-family:var(--font-display);font-style:italic;font-weight:500;font-size:12.5px;letter-spacing:.06em;color:var(--th-ink,#A23358)}
+.themehead h1{font-family:var(--font-display);font-weight:600;font-size:26px;line-height:1.34;margin:0 0 6px;letter-spacing:.01em;color:var(--ink);text-wrap:balance}
+.themehead p{font-size:14.5px;line-height:1.65;margin:0;color:var(--ink-soft);max-width:34ch}
+.themehead__plate{
+  margin-top:14px;padding:5px;border-radius:20px;background:rgba(255,255,255,.86);
+  border:1px solid rgba(255,255,255,.92);box-shadow:0 16px 28px -20px rgba(90,66,166,.5);
+}
+.themehead__plate img{width:100%;height:116px;object-fit:cover;border-radius:15px}
+
+.results{
+  font-family:var(--font-label);font-size:11.5px;font-weight:600;letter-spacing:.08em;color:var(--ink-soft);
+  margin:16px var(--pad) 10px;display:flex;align-items:center;gap:10px;
+}
+.results::after{content:"";flex:1;height:1px;background:var(--hair)}
+
+.plist{display:flex;flex-direction:column;gap:16px;padding:0 var(--pad);list-style:none;margin:0}
+.pcard{
+  position:relative;background:var(--surface);border:1px solid var(--line,#ECE9F6);border-radius:24px;overflow:hidden;
+  box-shadow:var(--sh,var(--shadow-card));padding:10px 10px 0;
+}
+.pcard::before{content:"";position:absolute;left:26px;right:26px;top:0;height:3px;border-radius:0 0 4px 4px;background:var(--strip,linear-gradient(90deg,#FF8FAB,#B79CED))}
+.pcard__media{position:relative;aspect-ratio:16/10;background:var(--tint,#FFF3F6);border-radius:18px;overflow:hidden}
+.pcard__media img{width:100%;height:100%;object-fit:cover}
+.pcard__badge{
+  position:absolute;top:12px;left:12px;display:inline-flex;align-items:center;gap:4px;padding:4px 10px;border-radius:999px;
+  background:rgba(255,255,255,.88);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.95);
+  font-family:var(--font-label);font-size:10.5px;font-weight:700;letter-spacing:.03em;color:var(--inkc,#A23358);line-height:1.3;
+  box-shadow:0 6px 14px -8px rgba(60,40,100,.45);
+}
+.pcard__no{
+  position:absolute;top:12px;right:12px;font-family:var(--font-display);font-style:italic;font-weight:600;font-size:11px;letter-spacing:.04em;
+  color:var(--ink);background:rgba(255,255,255,.88);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
+  border:1px solid rgba(255,255,255,.95);padding:4px 9px;border-radius:999px;line-height:1.3;box-shadow:0 6px 14px -8px rgba(60,40,100,.4);
+}
+.pcard__body{padding:14px 8px 14px}
+.pcard__micro{display:block;font-family:var(--font-label);font-size:8.5px;font-weight:700;letter-spacing:.18em;color:var(--inkc,#A23358);margin-bottom:5px}
+.pcard h3{font-family:var(--font-display);font-weight:600;font-size:20px;line-height:1.4;margin:0 0 6px;letter-spacing:.005em;text-wrap:balance}
+.pcard__reason{font-size:15.5px;line-height:1.65;color:var(--ink-soft);margin:0 0 4px}
+.pcard__foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:12px;padding-top:12px;border-top:1px solid var(--hair)}
+.pcard__site{display:inline-flex;align-items:center;gap:7px;font-family:var(--font-label);font-size:13px;font-weight:600;color:var(--ink-soft);letter-spacing:.02em;min-width:0;white-space:nowrap}
+.pcard__site::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--inkc,#5CC8A8);flex:none}
+.pcard__foot .btn{flex:none}
+
+/* ---------------- modal sheet ---------------- */
+.backdrop{position:fixed;inset:0;z-index:60;background:rgba(30,24,48,.48);opacity:0;pointer-events:none;transition:opacity .25s ease;-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
+.backdrop.is-open{opacity:1;pointer-events:auto}
+.sheet{
+  position:fixed;left:50%;bottom:0;z-index:61;width:min(430px,100%);max-height:88dvh;overflow-y:auto;
+  background:var(--bg);border-radius:30px 30px 0 0;box-shadow:0 -24px 60px -24px rgba(60,40,120,.5);
+  transform:translate(-50%,105%);transition:transform .34s cubic-bezier(.2,.8,.2,1);
+  padding-bottom:max(22px, env(safe-area-inset-bottom, 22px));overscroll-behavior:contain;
+}
+.sheet.is-open{transform:translate(-50%,0)}
+.sheet__grab{width:44px;height:4px;border-radius:999px;background:rgba(30,30,46,.18);margin:10px auto 0}
+.sheet__media{position:relative;margin:12px 16px 0;border-radius:20px;overflow:hidden;aspect-ratio:16/10;background:#fff}
+.sheet__media img{width:100%;height:100%;object-fit:cover}
+.sheet__badge{
+  position:absolute;top:12px;left:12px;display:inline-flex;align-items:center;gap:4px;padding:4px 10px;border-radius:999px;
+  background:rgba(255,255,255,.88);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.95);
+  font-family:var(--font-label);font-size:10.5px;font-weight:700;letter-spacing:.03em;color:var(--inkc,#A23358);line-height:1.3;
+}
+.sheet__close{
+  position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.9);
+  background:rgba(255,255,255,.84);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:var(--ink);
+  font-size:16px;display:grid;place-items:center;line-height:1;box-shadow:0 6px 16px -8px rgba(60,40,100,.4);
+}
+.sheet__body{padding:16px 20px 0}
+.sheet__site{font-family:var(--font-label);font-size:10.5px;font-weight:700;letter-spacing:.14em;color:var(--ink-faint);margin:0 0 6px;text-transform:uppercase}
+.sheet h2{font-family:var(--font-display);font-weight:600;font-size:23px;line-height:1.36;margin:0 0 8px;letter-spacing:.005em}
+.sheet__reason{font-size:15.5px;line-height:1.7;color:var(--ink-soft);margin:0 0 16px}
+.sheet__sub{font-family:var(--font-display);font-size:16px;font-weight:600;margin:0 0 8px;letter-spacing:.02em}
+.sheet__list{list-style:none;margin:0 0 18px;padding:0;display:flex;flex-direction:column;gap:8px}
+.sheet__list li{position:relative;padding-left:18px;font-size:15px;line-height:1.6;color:var(--ink-soft)}
+.sheet__list li::before{content:"";position:absolute;left:2px;top:.62em;width:6px;height:6px;border-radius:50%;background:var(--rose-400)}
+.sheet__list strong{color:var(--ink)}
+.sheet__cta{width:100%;min-height:52px;font-size:15.5px}
+.sheet__note{font-size:12px;line-height:1.6;color:var(--ink-faint);margin:10px 0 0;text-align:center}
+
+/* ---------------- toast ---------------- */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,16px);z-index:70;max-width:min(360px,calc(100vw - 40px));
+  background:var(--ink);color:#fff;font-size:13.5px;line-height:1.5;padding:12px 18px;border-radius:16px;
+  opacity:0;pointer-events:none;transition:opacity .2s ease,transform .2s ease;text-align:center;box-shadow:0 14px 30px -10px rgba(30,24,48,.55);
+}
+.toast.is-show{opacity:1;transform:translate(-50%,0)}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{transition-duration:.01ms !important;animation-duration:.01ms !important;scroll-behavior:auto !important}
+}
+</style>
+</head>
+<body>
+<div class="app" id="app">
+
+  <header class="topbar">
+    <div class="topbar__row">
+      <button class="backbtn" id="backBtn" type="button" aria-label="戻る">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+      </button>
+      <a class="brand" href="#home" id="brandLink">
+        <span class="brand__seal" aria-hidden="true">픽</span>
+        <span class="brand__text">
+          <span class="brand__name">SEOUL PICK</span>
+          <span class="brand__sub" aria-hidden="true">IN-FLIGHT SELECTION</span>
+        </span>
+      </a>
+      <span class="topbar__title" id="topbarTitle">テーマ</span>
+      <span class="topbar__date" aria-hidden="true">DEC 2026</span>
+      <span class="topbar__spacer" aria-hidden="true"></span>
+    </div>
+    <div class="langbar" role="group" aria-label="Language" id="langbar">
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      <button type="button" data-lang="ja" aria-pressed="true">日本語</button>
+      <button type="button" data-lang="zh-TW" aria-pressed="false">繁體中文</button>
+      <button type="button" data-lang="fr" aria-pressed="false">FR</button>
+      <button type="button" data-lang="de" aria-pressed="false">DE</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HOME ============ -->
+    <section id="view-home" class="view" aria-label="Home">
+
+      <!-- quick category story bar -->
+      <nav class="quick" aria-label="Quick categories">
+        <div class="quick__scroll" id="quickScroll" role="region" aria-label="Quick categories" tabindex="0">
+          <button class="qitem" type="button" data-goto="kbeauty">
+            <span class="qitem__ring" style="--ring:linear-gradient(135deg,#FFB3C6 0%,#FF8FAB 50%,#B79CED 100%)"><span class="qitem__inner"><img class="qitem__img" src="assets/kbeauty-3.jpg" alt="" loading="lazy"></span></span>
+            <span class="qitem__label">K-Beauty</span>
+          </button>
+          <button class="qitem" type="button" data-goto="tours">
+            <span class="qitem__ring" style="--ring:linear-gradient(135deg,#9EE4CD 0%,#5CC8A8 50%,#B3D4F2 100%)"><span class="qitem__inner"><img class="qitem__img" src="assets/seoul-winter.jpg" alt="" loading="lazy"></span></span>
+            <span class="qitem__label">Ski &amp; Tour</span>
+          </button>
+          <button class="qitem" type="button" data-goto="flights">
+            <span class="qitem__ring" style="--ring:linear-gradient(135deg,#B3D4F2 0%,#74B9FF 50%,#DFD4FA 100%)"><span class="qitem__inner"><img class="qitem__img" src="assets/flight.jpg" alt="" loading="lazy"></span></span>
+            <span class="qitem__label">Flights</span>
+          </button>
+          <button class="qitem" type="button" data-goto="esim">
+            <span class="qitem__ring" style="--ring:linear-gradient(135deg,#FFE39A 0%,#F4D3B4 50%,#FFB3C6 100%)"><span class="qitem__inner"><img class="qitem__img" src="assets/esim-kr.svg" alt="" loading="lazy"></span></span>
+            <span class="qitem__label">eSIM</span>
+          </button>
+          <button class="qitem" type="button" data-goto="esim">
+            <span class="qitem__ring" style="--ring:linear-gradient(135deg,#C9B4F5 0%,#B79CED 50%,#FF8FAB 100%)"><span class="qitem__inner"><img class="qitem__img" src="assets/wh-starter.jpg" alt="" loading="lazy"></span></span>
+            <span class="qitem__label">Working Holiday</span>
+          </button>
+        </div>
+        <div class="orn" aria-hidden="true"><span>✦</span></div>
+      </nav>
+
+      <!-- cover feature -->
+      <a class="hero" href="#theme/tours" id="heroLink">
+        <div class="hero__frame">
+          <div class="hero__media">
+            <img id="heroImg" src="assets/seoul-winter.jpg" alt="">
+            <span class="hero__glass"><span data-i18n="kicker"></span></span>
+            <span class="hero__arrow" aria-hidden="true">→</span>
+          </div>
+          <div class="hero__panel">
+            <span class="hero__micro">IN-FLIGHT EXCLUSIVE · WINTER 2026</span>
+            <h1 data-i18n="heroTitle"></h1>
+            <p data-i18n="heroDesc"></p>
+            <span class="btn btn-grad"><span data-i18n="heroCta"></span><span aria-hidden="true">→</span></span>
+          </div>
+        </div>
+      </a>
+
+      <!-- editor's note -->
+      <div class="note">
+        <div class="note__rule" aria-hidden="true"><span class="note__mark">✦</span></div>
+        <span class="note__micro" aria-hidden="true">Editor’s Note</span>
+        <p data-i18n="note"></p>
+      </div>
+
+      <!-- theme collections -->
+      <section class="section" aria-labelledby="themesTitle">
+        <div class="section__head">
+          <div>
+            <span class="section__eyebrow" aria-hidden="true">THE COLLECTION</span>
+            <h2 class="section__title" id="themesTitle" data-i18n="themesTitle"></h2>
+          </div>
+          <button class="section__link" type="button" data-goto="all" data-i18n="themesAll"></button>
+        </div>
+        <div class="mosaic" id="mosaic"></div>
+      </section>
+
+      <!-- top 4 picks -->
+      <section class="section" aria-labelledby="topTitle">
+        <div class="section__head">
+          <div>
+            <span class="section__eyebrow" aria-hidden="true">DUTY-FREE SELECTION</span>
+            <h2 class="section__title" id="topTitle" data-i18n="topTitle"></h2>
+          </div>
+          <span class="top-badge" aria-hidden="true">TOP 4</span>
+        </div>
+        <ul class="picks" id="picks" role="list"></ul>
+      </section>
+
+      <footer class="foot">
+        <div class="foot__rule" aria-hidden="true"></div>
+        <div class="foot__mark">SEOUL PICK</div>
+        <div class="foot__micro" aria-hidden="true">IN-FLIGHT SELECTION · WINTER 2026</div>
+        <p class="foot__tag" data-i18n="footer"></p>
+        <p class="disclosure" data-i18n="disclosure"></p>
+        <p class="foot__copy">© 2026 SEOUL PICK</p>
+      </footer>
+    </section>
+
+    <!-- ============ SUB-MAIN ============ -->
+    <section id="view-theme" class="view" aria-label="Theme" hidden>
+      <div class="filters" id="filters" role="group" aria-label="Category"></div>
+      <div class="themehead" id="themehead"></div>
+      <p class="results" id="results" aria-live="polite"></p>
+      <ul class="plist" id="plist" role="list"></ul>
+      <footer class="foot foot--theme">
+        <div class="foot__rule" aria-hidden="true"></div>
+        <div class="foot__micro" aria-hidden="true">IN-FLIGHT SELECTION · WINTER 2026</div>
+        <p class="disclosure" data-i18n="disclosure"></p>
+        <p class="foot__copy">© 2026 SEOUL PICK</p>
+      </footer>
+    </section>
+  </main>
+</div>
+
+<div class="backdrop" id="backdrop"></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetHeading" aria-hidden="true" tabindex="-1"></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<noscript><p style="padding:20px">このプロトタイプは JavaScript を有効にすると表示されます。</p></noscript>
+
+<script>
+(function(){
+  'use strict';
+
+  /* ---------------- data ---------------- */
+  var CATS = [
+    {id:'all', label:'All'},
+    {id:'kbeauty', label:'K-Beauty'},
+    {id:'tours', label:'Tours & Pass'},
+    {id:'flights', label:'Flights & Stay'},
+    {id:'esim', label:'eSIM & Gear'}
+  ];
+
+  var THEMES = {
+    all: {
+      cover:'assets/hero.jpg', tileImg:'assets/hero.jpg',
+      title:{ja:'すべてのセレクト', en:'All Picks', 'zh-TW':'全部精選', fr:'Toutes les sélections', de:'Alle Empfehlungen'},
+      tile:{ja:'すべてのセレクト', en:'All Picks', 'zh-TW':'全部精選', fr:'Toutes les sélections', de:'Alle Empfehlungen'},
+      desc:{ja:'旅、ビューティ、移動の道具。編集部のいま推したいものを、ひとつに。', en:'Travel, beauty and gear for the road — everything our editors are recommending right now.', 'zh-TW':'旅行、美妝、移動小物。編輯部現在最推薦的，都在這裡。', fr:'Voyage, beauté, équipements — tout ce que la rédaction recommande en ce moment.', de:'Reise, Beauty und Ausrüstung – alles, was unsere Redaktion gerade empfiehlt.'}
+    },
+    kbeauty: {
+      cover:'assets/kbeauty-4.jpg', tileImg:'assets/kbeauty-3.jpg',
+      title:{ja:'オリヤン K-ビューティ\nベスト', en:'Olive Young K-Beauty Best', 'zh-TW':'Olive Young K-Beauty 必買', fr:'Le meilleur K-Beauty d’Olive Young', de:'Olive Young K-Beauty Best'},
+      tile:{ja:'オリヤン\nK-ビューティ', en:'Olive Young\nK-Beauty Best', 'zh-TW':'Olive Young\nK-Beauty 必買', fr:'K-Beauty\nOlive Young', de:'Olive Young\nK-Beauty Best'},
+      desc:{ja:'韓国でいま売れているスキンケアと\nメイクを、編集部の目で厳選。', en:'The skincare and makeup flying off Korean shelves right now — hand-picked by our editors.', 'zh-TW':'嚴選韓國現在最熱賣的保養與彩妝。', fr:'Les soins et le maquillage qui s’arrachent en Corée, choisis par la rédaction.', de:'Pflege und Make-up, die in Korea gerade weggehen – von unserer Redaktion ausgewählt.'}
+    },
+    tours: {
+      cover:'assets/seoul-winter.jpg', tileImg:'assets/seoul-winter.jpg',
+      title:{ja:'冬のソウル・スキー＆\nツアー', en:'Winter Seoul, Ski & Tours', 'zh-TW':'冬日首爾・滑雪＆行程', fr:'Séoul en hiver, ski & excursions', de:'Winter in Seoul, Ski & Touren'},
+      tile:{ja:'冬のソウル・\nスキー', en:'Winter Seoul\n& Ski', 'zh-TW':'冬日首爾\n滑雪', fr:'Hiver à Séoul\n& ski', de:'Winter in Seoul\n& Ski'},
+      desc:{ja:'ソウルの灯りから江原道の雪まで。冬だけの体験を集めました。', en:'From Seoul’s lights to the snow of Gangwon — winter-only experiences, gathered in one place.', 'zh-TW':'從首爾燈火到江原道的雪。收集只屬於冬天的體驗。', fr:'Des lumières de Séoul à la neige du Gangwon — les expériences réservées à l’hiver.', de:'Von Seouls Lichtern bis zum Schnee in Gangwon – Erlebnisse, die es nur im Winter gibt.'}
+    },
+    flights: {
+      cover:'assets/flight.jpg', tileImg:'assets/transit.jpg',
+      title:{ja:'航空券・ホテル・\n交通パス', en:'Flights, Hotels & Transit', 'zh-TW':'機票・住宿・交通卡', fr:'Vols, hôtels & transports', de:'Flüge, Hotels & Verkehr'},
+      tile:{ja:'航空券・eSIM・交通パス', en:'Flights, eSIM\n& Transit', 'zh-TW':'機票・eSIM・交通卡', fr:'Vols, eSIM\n& transports', de:'Flüge, eSIM\n& Verkehr'},
+      desc:{ja:'日本から一番近い海外、韓国へ。移動と滞在の「ちょうどいい」を比較。', en:'Korea is the closest trip abroad from Japan. Compare the just-right flight and stay.', 'zh-TW':'韓國是離日本最近的海外。比較移動與住宿的「剛剛好」。', fr:'La Corée, à deux heures de vol. Comparez le bon vol et le bon séjour.', de:'Korea liegt so nah wie kein anderes Land. Flug und Aufenthalt einfach vergleichen.'}
+    },
+    esim: {
+      cover:'assets/wh-starter.jpg', tileImg:'assets/wh-starter.jpg',
+      title:{ja:'ワーホリ2週間\nスターター', en:'Working Holiday 2-Week Starter', 'zh-TW':'打工度假兩週起步', fr:'PVT : les 2 premières semaines', de:'Work & Travel: die ersten 2 Wochen'},
+      tile:{ja:'ワーホリ 2週間\nスターター', en:'Working Holiday\nStarter Kit', 'zh-TW':'打工度假\n兩週起步', fr:'PVT : 2 premières\nsemaines', de:'Work & Travel\nStarter'},
+      desc:{ja:'着いた瞬間からつながる。eSIMと空港パスで、最初の2週間を軽やかに。', en:'Online the moment you land. An eSIM and an airport pass make the first two weeks light.', 'zh-TW':'落地就能上網。用eSIM與機場通行券，輕鬆展開最初的兩週。', fr:'Connecté dès l’atterrissage. Une eSIM et un pass aéroport pour des deux premières semaines légères.', de:'Vom ersten Moment an verbunden. Mit eSIM und Flughafen-Pass durch die ersten zwei Wochen.'}
+    }
+  };
+
+  var THEME_PAL = {
+    all:     {bg:'linear-gradient(135deg,#EFE9FF 0%,#FFE6EC 55%,#FFF5D6 100%)', ink:'#5A42A6', blob:'rgba(183,156,237,.30)'},
+    kbeauty: {bg:'linear-gradient(135deg,#FFE6EC 0%,#FFF1F4 38%,#EFE9FF 100%)', ink:'#A23358', blob:'rgba(255,143,171,.30)'},
+    tours:   {bg:'linear-gradient(135deg,#E0F7F0 0%,#EFFBF7 40%,#E3F1FF 100%)', ink:'#1C7D67', blob:'rgba(92,200,168,.28)'},
+    flights: {bg:'linear-gradient(135deg,#E3F1FF 0%,#F1F8FF 40%,#FFF5D6 100%)', ink:'#2F67A8', blob:'rgba(116,185,255,.28)'},
+    esim:    {bg:'linear-gradient(135deg,#EFE9FF 0%,#FBEBDA 55%,#FFE6EC 100%)', ink:'#5A42A6', blob:'rgba(183,156,237,.28)'}
+  };
+
+  var THEME_NO = {all:'ALL', kbeauty:'NO. 03', tours:'NO. 02', flights:'NO. 04', esim:'NO. 01'};
+  var THEME_CHAPTER = {all:'COMPLETE EDITION', kbeauty:'CHAPTER 03', tours:'CHAPTER 02', flights:'CHAPTER 04', esim:'CHAPTER 01'};
+  var CAT_CLASS = {kbeauty:'is-rose', tours:'is-mint', flights:'is-sky', esim:'is-peach'};
+
+  var PRODUCTS = [
+    {id:'kb-serum', cat:'kbeauty', img:'assets/kbeauty-2.jpg', badge:'5% OFF', site:'Olive Young', status:'coming_soon',
+      title:{ja:'美容液＆リップ\nティント デュオ', en:'Serum & Lip Tint Duo', 'zh-TW':'精華液＆唇釉雙件組', fr:'Duo sérum & teint de lèvres', de:'Serum & Lip-Tint Duo'},
+      reason:{ja:'うるおいと色づきを、ひとつのポーチに。冬の乾燥に。', en:'Glow and a wash of color in one small pouch — made for dry winter days.', 'zh-TW':'保濕與好氣色，一袋搞定。專為乾燥冬日準備。', fr:'Éclat et couleur dans une seule trousse, pensé pour l’hiver sec.', de:'Glow und Farbe in einer kleinen Tasche – für trockene Wintertage.'}},
+    {id:'kb-cushion', cat:'kbeauty', img:'assets/kbeauty-3.jpg', badge:'10% OFF', site:'Olive Young', status:'coming_soon',
+      title:{ja:'デューイ クッション\nファンデーション', en:'Dewy Cushion Foundation', 'zh-TW':'水光氣墊粉餅', fr:'Fond de teint cushion éclat', de:'Dewy Cushion Foundation'},
+      reason:{ja:'塗った瞬間、内側から発光するようなツヤ。軽いのに落ちにくい。', en:'A lit-from-within glow in one tap — feather-light, yet it stays put.', 'zh-TW':'輕拍一下，透出由內而外的光澤。輕盈薄透又持妝。', fr:'Un éclat venu de l’intérieur en un tapotement — léger, mais tenace.', de:'Ein Leuchten von innen mit einem Tupfer – federleicht und doch haltbar.'}},
+    {id:'kb-moist', cat:'kbeauty', img:'assets/kbeauty-1.jpg', badge:'NEW', site:'Olive Young', status:'coming_soon',
+      title:{ja:'モイスチャー\nスキンケア 3点セット', en:'Moisture Skincare 3-Piece Set', 'zh-TW':'保濕保養三件組', fr:'Rituel hydratant – 3 pièces', de:'Feuchtigkeits-Set – 3 Teile'},
+      reason:{ja:'洗顔後これだけ。乾燥する夜のための、シンプル保湿ライン。', en:'After cleansing, this is all it takes — a simple routine for dry nights.', 'zh-TW':'洗臉後就靠這一組。為乾燥夜晚準備的簡單保濕組合。', fr:'Après le nettoyage, rien de plus : une routine simple pour les nuits sèches.', de:'Nach der Reinigung ist das alles – eine schlichte Pflege für trockene Nächte.'}},
+    {id:'kb-mask', cat:'kbeauty', img:'assets/kbeauty-4.jpg', badge:{ja:'限定セット', en:'Limited set', 'zh-TW':'限定組', fr:'Coffret limité', de:'Limited Set'}, site:'Olive Young', status:'coming_soon',
+      title:{ja:'デイリー シートマスク 10枚入り', en:'Daily Sheet Mask, 10-Pack', 'zh-TW':'日常補水面膜 10入', fr:'Masques en feuille du quotidien (x10)', de:'Tägliche Sheet-Mask, 10er-Pack'},
+      reason:{ja:'夜10分で、明日の肌を仕込む。毎日使えるうるおいマスク。', en:'Ten minutes tonight, brighter skin tomorrow. An everyday hydrating mask.', 'zh-TW':'睡前10分鐘，為明天的肌膚打好底。天天都能用的補水面膜。', fr:'Dix minutes le soir, une peau plus fraîche demain. Le masque hydratant de tous les jours.', de:'Zehn Minuten am Abend, strahlendere Haut am Morgen. Die Feuchtigkeitsmaske für jeden Tag.'}},
+    {id:'tour-night', cat:'tours', img:'assets/tour-night.jpg', badge:{ja:'人気プラン', en:'Top picks', 'zh-TW':'熱門行程', fr:'Top activités', de:'Top-Touren'}, site:'Klook', status:'live',
+      links:{default:'https://klook.tpo.lu/xvTw9IAZ'},
+      title:{ja:'ソウル 人気アクティビティ\n＆ツアー', en:'Seoul Tours\n& Activities', 'zh-TW':'首爾人氣活動\n＆行程', fr:'Activités & excursions\nà Séoul', de:'Seoul Aktivitäten\n& Touren'},
+      reason:{ja:'Nソウルタワーに漢江の夜景、冬のイルミネーションまで。ソウルの楽しみ方をまとめて比較。', en:'From N Seoul Tower to Han River night views and winter lights — compare Seoul’s best experiences in one place.', 'zh-TW':'從 N首爾塔、漢江夜景到冬季燈飾，一次比較首爾最好玩的體驗。', fr:'De la N Seoul Tower aux lumières du fleuve Han, comparez le meilleur de Séoul au même endroit.', de:'Von der N Seoul Tower über Lichter am Han bis zur Winterillumination – Seouls Highlights an einem Ort vergleichen.'}},
+    {id:'tour-busan', cat:'tours', img:'assets/busan-sky.jpg', badge:{ja:'4時間入場', en:'4-hour entry', 'zh-TW':'4小時入場', fr:'Accès 4 h', de:'4-Stunden-Zugang'}, site:'Klook', status:'live',
+      links:{default:'https://klook.tpo.lu/ZRlcTpqd'},
+      title:{ja:'釜山 センタムシティ\nスパランド 入場チケット', en:'Busan Centum City\nSpa Land Ticket', 'zh-TW':'釜山 Centum City\nSpa Land 汗蒸幕門票', fr:'Billet Spa Land\nCentum City, Busan', de:'Spa Land Centum City\nTicket, Busan'},
+      reason:{ja:'海雲台のとなりのセンタムシティで、お風呂とチムジルバン。4時間ゆったり入れる入場券。', en:'Baths and jjimjilbang saunas at Centum City, right next to Haeundae — a four-hour entry ticket.', 'zh-TW':'就在海雲台旁的 Centum City，泡湯加汗蒸幕。可悠閒入場4小時的門票。', fr:'Bains et saunas jjimjilbang à Centum City, tout près de Haeundae — un billet de quatre heures.', de:'Bäder und Jjimjilbang-Saunen in Centum City, direkt bei Haeundae – ein Ticket für vier Stunden.'}},
+    {id:'tour-jeonju', cat:'tours', img:'assets/jeonju.jpg', badge:{ja:'2時間レンタル', en:'2-hour rental', 'zh-TW':'2小時租借', fr:'Location 2 h', de:'2-Stunden-Verleih'}, site:'Klook', status:'live',
+      links:{default:'https://klook.tpo.lu/G1lgm9TZ', en:'https://klook.tpo.lu/KJPTCIhw'},
+      title:{ja:'全州 韓屋村\n韓服レンタル', en:'Jeonju Hanok Village\nHanbok Rental', 'zh-TW':'全州韓屋村\n韓服租借', fr:'Location de hanbok\nà Jeonju Hanok Village', de:'Hanbok-Verleih\nin Jeonju Hanok Village'},
+      reason:{ja:'韓屋の屋根並みに映える韓服を2時間レンタル。ヘアセット付きで、写真旅がもっと楽しみに。', en:'A two-hour hanbok rental with hair styling, right in the hanok alleys of Jeonju.', 'zh-TW':'在韓屋巷弄裡租一套韓服兩小時，含髮飾造型，拍照更有味道。', fr:'Deux heures de location de hanbok avec coiffure, au cœur des ruelles de Jeonju.', de:'Zwei Stunden Hanbok-Verleih mit Haarstyling, mitten in den Gassen von Jeonju.'}},
+    {id:'tour-ski', cat:'tours', img:'assets/seoul-ski.jpg', badge:{ja:'日帰りツアー', en:'Day tour', 'zh-TW':'一日遊', fr:'Excursion', de:'Tagestour'}, site:'Klook', status:'live',
+      links:{default:'https://klook.tpo.lu/2X45kwLt'},
+      title:{ja:'ソウル発 エリシアン江村\nスキー日帰りツアー', en:'Elysian Gangchon\nSki Day Tour from Seoul', 'zh-TW':'首爾出發 伊利希安江村\n滑雪一日遊', fr:'Excursion ski d’une journée\nà Elysian Gangchon', de:'Elysian Gangchon\nSki-Tagestour ab Seoul'},
+      reason:{ja:'ソウルからバスで約1時間。スキーもスノーボードも、はじめてでも安心の日帰りツアー。', en:'About an hour from Seoul. A day tour with gear for first-time skiers and snowboarders.', 'zh-TW':'首爾市區搭車約1小時。附裝備的滑雪一日遊，第一次玩雪也不怕。', fr:'À environ une heure de Séoul : excursion d’une journée avec équipement, idéale pour débuter.', de:'Rund eine Stunde von Seoul entfernt: Tagestour mit Ausrüstung – auch für Anfänger.'}},
+    {id:'flight-icn', cat:'flights', img:'assets/flight.jpg', badge:{ja:'最安値比較', en:'Best fare', 'zh-TW':'最低價比較', fr:'Meilleur tarif', de:'Bester Preis'}, site:'Trip.com', status:'live',
+      links:{
+        ja:'https://jp.trip.com/flights/showfarefirst?dcity=tyo&acity=sel&ddate=2026-12-25&rdate=2026-12-27&triptype=rt&class=y&quantity=1&locale=ja-JP&curr=JPY&Allianceid=11735382&SID=338476755&trip_sub1=&trip_sub3=D22236272',
+        en:'https://www.trip.com/flights/showfarefirst?dcity=sea&acity=sel&ddate=2026-12-25&rdate=2026-12-27&triptype=rt&class=y&quantity=1&locale=en-US&curr=USD&Allianceid=11735382&SID=338476755&trip_sub1=&trip_sub3=D22236272',
+        'zh-TW':'https://tw.trip.com/flights/showfarefirst?dcity=tpe&acity=sel&ddate=2026-12-25&rdate=2026-12-28&triptype=rt&locale=zh-TW&curr=TWD&Allianceid=11735382&SID=338476755&trip_sub3=D22236272',
+        fr:'https://fr.trip.com/flights/showfarefirst?dcity=par&acity=sel&ddate=2026-12-25&rdate=2026-12-27&triptype=rt&class=y&quantity=1&locale=fr-FR&curr=EUR&Allianceid=11735382&SID=338476755&trip_sub1=&trip_sub3=D22236272',
+        de:'https://de.trip.com/flights/showfarefirst?dcity=fra&acity=sel&ddate=2026-12-25&rdate=2026-12-27&triptype=rt&class=y&quantity=1&locale=de-DE&curr=EUR&Allianceid=11735382&SID=338476755&trip_sub1=&trip_sub3=D22236272'
+      },
+      title:{ja:'東京 → ソウル\n航空券を比較', en:'Seattle → Seoul\nFlights', 'zh-TW':'台北 → 首爾\n機票比價', fr:'Paris → Séoul\nVols', de:'Frankfurt → Seoul\nFlüge'},
+      reason:{ja:'直行便もLCCもまとめて比較。週末発の安い日を早めに見つけよう。', en:'Compare nonstop and one-stop fares at a glance, and spot the cheaper dates early.', 'zh-TW':'直飛、轉機一次比價，早點找到週末出發的便宜機票。', fr:'Comparez vols directs et avec escale, et repérez tôt les dates les moins chères.', de:'Direktflüge und Umsteigeverbindungen vergleichen und günstige Termine früh finden.'}},
+    {id:'stay-myeongdong', cat:'flights', img:'assets/hotel-myeongdong.jpg', badge:{ja:'宿泊予約', en:'Book a stay', 'zh-TW':'訂房', fr:'Hébergement', de:'Unterkunft'}, site:'Trip.com', status:'live',
+      links:{
+        ja:'https://jp.trip.com/hotels/seoul-hotels-list-274/?checkin=2027-03-01&checkout=2027-03-15&adult=1&crn=1&locale=ja-JP&curr=JPY&Allianceid=11735382&SID=338476755&trip_sub3=D22236272',
+        en:'https://www.trip.com/hotels/seoul-hotels-list-274/?checkin=2027-03-01&checkout=2027-03-15&adult=1&crn=1&locale=en-US&curr=USD&Allianceid=11735382&SID=338476755&trip_sub3=D22236272',
+        'zh-TW':'https://tw.trip.com/hotels/seoul-hotels-list-274/?checkin=2027-03-01&checkout=2027-03-15&adult=1&crn=1&locale=zh-TW&curr=TWD&Allianceid=11735382&SID=338476755&trip_sub3=D22236272',
+        fr:'https://fr.trip.com/hotels/seoul-hotels-list-274/?checkin=2027-03-01&checkout=2027-03-15&adult=1&crn=1&locale=fr-FR&curr=EUR&Allianceid=11735382&SID=338476755&trip_sub3=D22236272',
+        de:'https://de.trip.com/hotels/seoul-hotels-list-274/?checkin=2027-03-01&checkout=2027-03-15&adult=1&crn=1&locale=de-DE&curr=EUR&Allianceid=11735382&SID=338476755&trip_sub3=D22236272'
+      },
+      title:{ja:'ソウル ホテル\n明洞・東大門・江南', en:'Seoul Hotels\nMyeongdong · Dongdaemun · Gangnam', 'zh-TW':'首爾住宿\n明洞・東大門・江南', fr:'Hôtels à Séoul\nMyeongdong · Dongdaemun · Gangnam', de:'Hotels in Seoul\nMyeongdong · Dongdaemun · Gangnam'},
+      reason:{ja:'明洞を拠点に、エリア別でホテルを比較。口コミと駅からの距離で選べます。', en:'Base yourself in Myeongdong and compare hotels by area, reviews and distance from the station.', 'zh-TW':'以明洞為據點，依區域比較飯店，用評價和離車站的距離來挑。', fr:'Prenez Myeongdong comme base et comparez les hôtels par quartier, avis et proximité du métro.', de:'Mit Myeongdong als Basis: Hotels nach Viertel, Bewertungen und Bahnhofsnähe vergleichen.'}},
+    {id:'esim-kr', cat:'esim', img:'assets/esim-kr.svg', badge:{ja:'QRで簡単', en:'Instant QR', 'zh-TW':'掃碼即用', fr:'QR instantané', de:'QR-Code'}, site:'Saily', status:'live',
+      links:{default:'https://saily.tpo.lu/1rpqyJjr'},
+      title:{ja:'韓国 eSIM\nおすすめデータプラン', en:'Korea eSIM\nData Plans', 'zh-TW':'韓國 eSIM\n上網方案', fr:'eSIM Corée\nForfaits données', de:'Korea eSIM\nDatentarife'},
+      reason:{ja:'着陸したらすぐつながる。QRを読み込むだけ、空港のWi-Fi待ちなし。', en:'Online the moment you land — scan one QR and skip the airport Wi-Fi queue.', 'zh-TW':'落地立刻上網。掃一下QR碼，不用再等機場Wi-Fi。', fr:'Connecté dès l’atterrissage — un QR à scanner, plus de file au Wi-Fi de l’aéroport.', de:'Vom ersten Moment an online – ein QR-Code und Schluss mit der Wi-Fi-Schlange am Flughafen.'}},
+    {id:'pass-wowpass', cat:'esim', img:'assets/transit.jpg', badge:{ja:'空港で受取', en:'Airport pickup', 'zh-TW':'機場領取', fr:'Retrait aéroport', de:'Abholung Flughafen'}, site:'Klook', status:'live',
+      links:{default:'https://klook.tpo.lu/JjCzImUM'},
+      title:{ja:'WOWPASS プリペイドカード\n韓国・空港受取', en:'WOWPASS Prepaid Card\nKorea · Airport Pickup', 'zh-TW':'WOWPASS 預付卡\n韓國・機場領取', fr:'Carte prépayée WOWPASS\nCorée · Retrait aéroport', de:'WOWPASS Prepaid-Karte\nKorea · Abholung Flughafen'},
+      reason:{ja:'両替もT-moneyも一枚に。仁川空港や明洞駅で受け取れる、旅の支払いカード。', en:'Currency exchange and T-money in one card — pick it up at Incheon Airport or Myeongdong Station.', 'zh-TW':'換匯和 T-money 一張搞定，可在仁川機場或明洞站領取。', fr:'Change et T-money réunis sur une carte, à retirer à l’aéroport d’Incheon ou à Myeongdong.', de:'Geldwechsel und T-money in einer Karte – abholbar am Flughafen Incheon oder in Myeongdong.'}},
+    {id:'esim-wh', cat:'esim', img:'assets/wh-starter.jpg', badge:{ja:'30日プラン', en:'30-day plan', 'zh-TW':'30天方案', fr:'Forfait 30 j', de:'30-Tage-Tarif'}, site:{ja:'Saily', en:'Saily', 'zh-TW':'Airalo', fr:'Saily', de:'Saily'}, status:'live',
+      links:{default:'https://saily.tpo.lu/EvH8JcV9', 'zh-TW':'https://tp.media/r?campaign_id=541&marker=823165&p=8310&sub_id=tw-ski-xmas-esim-kr&trs=618114&u=https%3A%2F%2Fairalo.com%2Fzh-TW%2Fsouth-korea-esim'},
+      title:{ja:'ワーホリ 2週間\nスターター eSIM', en:'Working Holiday 2-Week Starter eSIM', 'zh-TW':'打工度假兩週起步 eSIM', fr:'eSIM « 2 premières semaines » PVT', de:'Work & Travel Starter eSIM (2 Wochen)'},
+      reason:{ja:'入国初日から使えるデータプラン。初めての一人暮らしの味方に。', en:'A data plan that works from day one — a quiet helper for your first solo stay.', 'zh-TW':'入境第一天就能用的上網方案。初次獨居的好幫手。', fr:'Un forfait données actif dès le premier jour — un allié pour votre premier séjour seul.', de:'Ein Datentarif ab dem ersten Tag – ein leiser Helfer für den ersten Alleinaufenthalt.'}},
+    {id:'amz-gear', cat:'esim', img:'assets/wh-starter.jpg', badge:{ja:'近日公開', en:'Coming soon', 'zh-TW':'即將推出', fr:'Bientôt', de:'Bald verfügbar'}, site:'Amazon', status:'coming_soon',
+      title:{ja:'Amazon 旅の準備リスト\n出発前にそろえたい小物', en:'Amazon Travel Essentials', 'zh-TW':'Amazon 旅行必備清單', fr:'Essentiels de voyage Amazon', de:'Amazon Reise-Essentials'},
+      reason:{ja:'変換プラグ、モバイルバッテリー、圧縮袋など、出発前にそろえたい旅の小物をまとめて。', en:'Travel adapters, power banks, packing cubes — the small things to sort out before you fly.', 'zh-TW':'轉接頭、行動電源、壓縮袋，出發前想準備好的旅行小物都在這裡。', fr:'Adaptateurs, batteries externes, sacs de compression : les petits indispensables avant de partir.', de:'Reiseadapter, Powerbanks, Packwürfel – die kleinen Dinge, die vor dem Abflug bereit sein sollten.'}}
+  ];
+
+  var TOP4 = ['kb-serum','tour-night','esim-kr','flight-icn'];
+
+  var T = {
+    ja: {
+      heroAlt:'雪の降るソウルの古宮と赤い枝',
+      kicker:'冬号 特集', heroTitle:'冬のソウル、光の散歩。',
+      heroDesc:'市場の灯りから古宮の雪まで。編集部が今週歩いた、冬だけのソウル5景。',
+      heroCta:'特集を見る', note:'編集部が毎朝、韓国から届ける旅と美のセレクト。',
+      themesTitle:'テーマコレクション', themesAll:'すべて見る', topTitle:'今日の人気おすすめ',
+      picks:'{n}選', ctaHome:'公式サイトで確認', ctaCard:'公式サイトで見る →', ctaSoon:'準備中 (Coming Soon)',
+      disclosure:'※ 本ページにはアフィリエイト広告が含まれます。商品の価格・在庫・条件は各公式サイトでご確認ください。',
+      footer:'韓国の「いま」を、毎日ひとつ。', crumb:'テーマ', back:'戻る',
+      results:'{n}件のおすすめ', sheetTitle:'おすすめポイント', offer:'特典', category:'カテゴリー', close:'閉じる',
+      noteShort:'※ アフィリエイト広告を含みます。価格・条件は公式サイトでご確認ください。',
+      toast:'この商品のリンクは近日公開予定です', siteNote:'掲載サイト',
+      tips:{kbeauty:'韓国の定番コスメストアの公式価格で。セール時期は在庫が早く動きます。', tours:'予約前に集合場所とガイドの言語を確認すると安心です。', flights:'出発日の2〜3週間前に比較すると、週末発の安い便が見つかりやすいです。', esim:'アクティベーションは着陸後でOK。日本で事前にQRを保存しておきましょう。'}
+    },
+    en: {
+      heroAlt:'A snowy Seoul palace with red branches in winter',
+      kicker:'Winter Issue', heroTitle:'Seoul in winter, a walk through light.',
+      heroDesc:'From market lights to snow on palace roofs — five winter-only Seoul scenes our editors walked this week.',
+      heroCta:'Open the feature', note:'Travel and beauty picks from Korea, chosen each morning by our editors.',
+      themesTitle:'Theme Collections', themesAll:'View all', topTitle:'Today’s Popular Picks',
+      picks:'{n} picks', ctaHome:'Check official site', ctaCard:'View on official site →', ctaSoon:'Coming Soon',
+      disclosure:'Affiliate disclosure: this page contains affiliate links. Prices, availability and terms are confirmed on each official site.',
+      footer:'One piece of Korea’s now, every day.', crumb:'Theme', back:'Back',
+      results:'{n} picks', sheetTitle:'Why we picked it', offer:'Offer', category:'Category', close:'Close',
+      noteShort:'Includes affiliate links. Prices and terms are confirmed on the official site.',
+      toast:'The link for this item is coming soon.', siteNote:'Listed site',
+      tips:{kbeauty:'Official Olive Young price. Bestsellers move fast during sale weeks.', tours:'Check the meeting point and guide language before you book.', flights:'Compare two to three weeks ahead for cheaper weekend departures.', esim:'Activate after landing — save the QR code before you fly.'}
+    },
+    'zh-TW': {
+      heroAlt:'冬日雪景中的首爾古宮與紅枝',
+      kicker:'冬季特輯', heroTitle:'冬日首爾，循光散步。',
+      heroDesc:'從市場燈火到古宮積雪。編輯部本週親走的五個冬日首爾風景。',
+      heroCta:'看特輯', note:'編輯部每天早晨從韓國挑選的旅行與美好選物。',
+      themesTitle:'主題選集', themesAll:'查看全部', topTitle:'今日人氣推薦',
+      picks:'{n}選', ctaHome:'前往官網確認', ctaCard:'前往官網查看 →', ctaSoon:'即將推出 (Coming Soon)',
+      disclosure:'※ 本頁面含有聯盟行銷連結。商品價格、庫存與條件請以各官網為準。',
+      footer:'每天，一個韓國的「現在」。', crumb:'主題', back:'返回',
+      results:'{n}件推薦', sheetTitle:'推薦理由', offer:'優惠', category:'類別', close:'關閉',
+      noteShort:'※ 含聯盟行銷連結。價格與條件請以官網為準。',
+      toast:'此商品的連結即將上線', siteNote:'刊登網站',
+      tips:{kbeauty:'以 Olive Young 官網價格為準，特賣週人氣商品很快就會售完。', tours:'預訂前確認集合地點與導覽語言會更安心。', flights:'出發前2～3週比較，較容易找到週末出發的便宜航班。', esim:'落地後再開通即可，出發前先把QR碼存好。'}
+    },
+    fr: {
+      heroAlt:'Un palais enneigé de Séoul et ses branches rouges en hiver',
+      kicker:'Édition hiver', heroTitle:'Séoul en hiver, une promenade dans la lumière.',
+      heroDesc:'Des lumières du marché à la neige sur les palais : cinq scènes de Séoul à vivre uniquement en hiver, parcourues par notre rédaction.',
+      heroCta:'Voir le dossier', note:'Voyage et beauté venus de Corée, choisis chaque matin par la rédaction.',
+      themesTitle:'Collections thématiques', themesAll:'Tout voir', topTitle:'Les coups de cœur du jour',
+      picks:'{n} choix', ctaHome:'Voir sur le site officiel', ctaCard:'Voir sur le site →', ctaSoon:'Bientôt disponible',
+      disclosure:'Liens d’affiliation : cette page en contient. Prix, disponibilité et conditions sont confirmés sur chaque site officiel.',
+      footer:'Un morceau de la Corée d’aujourd’hui, chaque jour.', crumb:'Thème', back:'Retour',
+      results:'{n} choix', sheetTitle:'Pourquoi nous l’avons choisi', offer:'Offre', category:'Catégorie', close:'Fermer',
+      noteShort:'Contient des liens d’affiliation. Prix et conditions sur le site officiel.',
+      toast:'Le lien de ce produit arrive bientôt.', siteNote:'Site partenaire',
+      tips:{kbeauty:'Prix officiel Olive Young. Les best-sellers partent vite en période de soldes.', tours:'Vérifiez le point de rendez-vous et la langue du guide avant de réserver.', flights:'Comparez deux à trois semaines à l’avance pour les départs du week-end.', esim:'Activez après l’atterrissage — enregistrez le QR code avant de partir.'}
+    },
+    de: {
+      heroAlt:'Ein verschneiter Seoul-Palast mit roten Zweigen im Winter',
+      kicker:'Winterausgabe', heroTitle:'Seoul im Winter – ein Spaziergang durchs Licht.',
+      heroDesc:'Von den Lichtern des Marktes bis zum Schnee auf den Palästen: fünf Seoul-Momente nur im Winter, diese Woche von unserer Redaktion erlaufen.',
+      heroCta:'Zur Story', note:'Reise und Schönheit aus Korea, jeden Morgen von unserer Redaktion ausgewählt.',
+      themesTitle:'Themen-Kollektionen', themesAll:'Alle ansehen', topTitle:'Heutige Empfehlungen',
+      picks:'{n} Tipps', ctaHome:'Auf offizieller Seite prüfen', ctaCard:'Auf der Website ansehen →', ctaSoon:'Demnächst verfügbar',
+      disclosure:'Hinweis: Diese Seite enthält Affiliate-Links. Preise, Verfügbarkeit und Bedingungen stehen auf der jeweiligen offiziellen Seite.',
+      footer:'Jeden Tag ein Stück Korea von heute.', crumb:'Thema', back:'Zurück',
+      results:'{n} Empfehlungen', sheetTitle:'Warum wir es empfehlen', offer:'Angebot', category:'Kategorie', close:'Schließen',
+      noteShort:'Enthält Affiliate-Links. Preise und Bedingungen auf der offiziellen Seite.',
+      toast:'Der Link zu diesem Produkt folgt in Kürze.', siteNote:'Angebot von',
+      tips:{kbeauty:'Zum offiziellen Olive Young Preis. Bestseller sind in Aktionswochen schnell weg.', tours:'Vor der Buchung Treffpunkt und Sprache des Guides prüfen.', flights:'Zwei bis drei Wochen vorher vergleichen – so finden sich günstige Wochenendflüge.', esim:'Nach der Landung aktivieren – QR-Code vor dem Abflug speichern.'}
+    }
+  };
+
+  /* ---------------- helpers ---------------- */
+  var state = { lang:'ja', view:'home', category:'kbeauty', lastFocus:null };
+  var $ = function(sel, root){ return (root||document).querySelector(sel); };
+  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function esc(s){
+    return String(s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; });
+  }
+  function L(o){ return typeof o === 'string' ? o : (o[state.lang] != null ? o[state.lang] : o.en); }
+  function Lb(o){ return esc(L(o)).replace(/\n/g, '<br>'); }
+  function t(){ return T[state.lang]; }
+  function byId(id){ for(var i=0;i<PRODUCTS.length;i++){ if(PRODUCTS[i].id===id) return PRODUCTS[i]; } return null; }
+  function linkFor(p){ if (!p || !p.links) return ''; return typeof p.links === 'string' ? p.links : (p.links[state.lang] || p.links['default'] || ''); }
+  function isSoon(p){ return p.status === 'coming_soon' || !linkFor(p); }
+  function outLink(p, cls, label, aria){
+    return '<a class="' + cls + '" href="' + esc(linkFor(p)) + '" target="_blank" rel="sponsored noopener noreferrer" aria-label="' + esc(aria) + '">' + esc(label) + '</a>';
+  }
+  function soonBtn(p, cls, label){
+    return '<button type="button" class="' + cls + ' is-soon" data-coming="' + p.id + '" aria-label="' + esc(label + ' — ' + L(p.title).replace(/\n/g, ' ')) + '">' + esc(label) + '</button>';
+  }
+  function catLabel(id){ for(var i=0;i<CATS.length;i++){ if(CATS[i].id===id) return CATS[i].label; } return id; }
+  function no2(n){ return n < 10 ? '0' + n : '' + n; }
+
+  var app = document.getElementById('app');
+  var viewHome = document.getElementById('view-home');
+  var viewTheme = document.getElementById('view-theme');
+  var mosaic = document.getElementById('mosaic');
+  var picks = document.getElementById('picks');
+  var filters = document.getElementById('filters');
+  var themehead = document.getElementById('themehead');
+  var results = document.getElementById('results');
+  var plist = document.getElementById('plist');
+  var sheet = document.getElementById('sheet');
+  var backdrop = document.getElementById('backdrop');
+  var toastEl = document.getElementById('toast');
+  var heroImg = document.getElementById('heroImg');
+  var langbar = document.getElementById('langbar');
+  var topbarTitle = document.getElementById('topbarTitle');
+  var backBtn = document.getElementById('backBtn');
+  var heroLink = document.getElementById('heroLink');
+  var brandLink = document.getElementById('brandLink');
+  var quickScroll = document.getElementById('quickScroll');
+  var toastTimer = null;
+
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('is-show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('is-show'); }, 2300);
+  }
+
+  function scrollTop(){
+    if (app.scrollHeight > app.clientHeight + 4) app.scrollTop = 0;
+    window.scrollTo(0, 0);
+  }
+
+  /* ---------------- render ---------------- */
+  function applyStatic(){
+    var tr = t();
+    document.documentElement.lang = state.lang === 'zh-TW' ? 'zh-Hant' : state.lang;
+    document.title = (state.lang === 'ja' ? 'SEOUL PICK — 韓国トラベル＆K-ビューティ セレクト'
+      : state.lang === 'zh-TW' ? 'SEOUL PICK — 韓國旅行＆K-Beauty 選物'
+      : state.lang === 'fr' ? 'SEOUL PICK — Voyage en Corée & K-Beauty'
+      : state.lang === 'de' ? 'SEOUL PICK — Korea Reise & K-Beauty'
+      : 'SEOUL PICK — Korea Travel & K-Beauty Select');
+    var nodes = document.querySelectorAll('[data-i18n]');
+    for (var i=0;i<nodes.length;i++){ nodes[i].textContent = tr[nodes[i].getAttribute('data-i18n')] || ''; }
+    heroImg.alt = tr.heroAlt;
+    topbarTitle.textContent = tr.crumb;
+    backBtn.setAttribute('aria-label', tr.back);
+    var btns = langbar.querySelectorAll('button');
+    for (var j=0;j<btns.length;j++){ btns[j].setAttribute('aria-pressed', btns[j].getAttribute('data-lang') === state.lang ? 'true' : 'false'); }
+  }
+
+  function renderHome(){
+    var tr = t();
+    var order = [
+      {cat:'esim', cls:'tile tile--tall tile--lav'},
+      {cat:'tours', cls:'tile tile--mint'},
+      {cat:'kbeauty', cls:'tile tile--rose'},
+      {cat:'flights', cls:'tile tile--wide tile--sky'}
+    ];
+    mosaic.innerHTML = order.map(function(x){
+      var th = THEMES[x.cat];
+      var n = PRODUCTS.filter(function(p){ return p.cat === x.cat; }).length;
+      return '<button type="button" class="' + x.cls + '" data-goto="' + x.cat + '">' +
+        '<span class="tile__media"><img src="' + th.tileImg + '" alt="" loading="lazy">' +
+        '<span class="tile__arrow" aria-hidden="true">→</span></span>' +
+        '<span class="tile__body"><span class="tile__row"><span class="tile__no">' + esc(THEME_NO[x.cat] || '') + '</span>' +
+        '<span class="tile__count">' + esc(tr.picks.replace('{n}', n)) + '</span></span>' +
+        '<span class="tile__name">' + Lb(th.tile) + '</span></span></button>';
+    }).join('');
+
+    picks.innerHTML = TOP4.map(function(id, i){
+      var p = byId(id);
+      var cls = CAT_CLASS[p.cat] || 'is-rose';
+      var aria = esc(tr.ctaHome + ' — ' + L(p.title).replace(/\n/g, ' '));
+      return '<li class="pick ' + cls + '">' +
+        '<a class="pick__link" href="#product-' + p.id + '" data-product="' + p.id + '">' +
+          '<span class="pick__media"><img src="' + p.img + '" alt="" loading="lazy">' +
+          '<span class="pick__badge">' + esc(L(p.badge)) + '</span>' +
+          '<span class="pick__rank">NO. ' + no2(i+1) + '</span></span>' +
+          '<span class="pick__micro">DUTY-FREE PICK</span>' +
+          '<h3>' + Lb(p.title) + '</h3>' +
+          '<p class="pick__reason">' + esc(L(p.reason)) + '</p>' +
+        '</a>' +
+        (isSoon(p) ? soonBtn(p, 'btn btn-grad pick__btn', tr.ctaSoon) : outLink(p, 'btn btn-grad pick__btn', tr.ctaHome, tr.ctaHome + ' — ' + L(p.title).replace(/\n/g, ' '))) +
+      '</li>';
+    }).join('');
+  }
+
+  function renderTheme(cat){
+    var tr = t();
+    if (!THEMES[cat]) cat = 'all';
+    state.category = cat;
+    filters.innerHTML = '<div class="filters__scroll" role="group" aria-label="' + esc(tr.category) + '" tabindex="0">' +
+      CATS.map(function(c){
+        var on = c.id === cat;
+        return '<button type="button" class="chip" data-cat="' + c.id + '" aria-pressed="' + (on ? 'true' : 'false') + '">' +
+          (on ? '<span class="chip__check" aria-hidden="true">✓</span>' : '') + esc(c.label) + '</button>';
+      }).join('') + '</div>';
+
+    var th = THEMES[cat];
+    var pal = THEME_PAL[cat] || THEME_PAL.all;
+    themehead.setAttribute('style', '--th-bg:' + pal.bg + ';--th-ink:' + pal.ink + ';--th-blob:' + pal.blob);
+    themehead.innerHTML =
+      '<div class="themehead__top"><span class="themehead__pill">' + esc(catLabel(cat)) + '</span>' +
+      '<span class="themehead__chapter">' + esc(THEME_CHAPTER[cat] || 'EDITION') + '</span></div>' +
+      '<h1>' + Lb(th.title) + '</h1><p>' + Lb(th.desc) + '</p>' +
+      '<div class="themehead__plate"><img src="' + th.cover + '" alt="" loading="lazy"></div>';
+
+    var list = cat === 'all' ? PRODUCTS : PRODUCTS.filter(function(p){ return p.cat === cat; });
+    results.textContent = tr.results.replace('{n}', list.length);
+    plist.innerHTML = list.map(function(p, i){
+      var cls = CAT_CLASS[p.cat] || 'is-rose';
+      var aria = esc(tr.ctaCard.replace(/→/g, '').trim() + ' — ' + L(p.title).replace(/\n/g, ' '));
+      return '<li class="pcard ' + cls + '">' +
+        '<div class="pcard__media"><img src="' + p.img + '" alt="" loading="lazy">' +
+        '<span class="pcard__badge">' + esc(L(p.badge)) + '</span>' +
+        '<span class="pcard__no">NO. ' + no2(i+1) + '</span></div>' +
+        '<div class="pcard__body">' +
+          '<span class="pcard__micro">DUTY-FREE PICK</span>' +
+          '<h3>' + Lb(p.title) + '</h3>' +
+          '<p class="pcard__reason">' + esc(L(p.reason)) + '</p>' +
+          '<div class="pcard__foot">' +
+            '<span class="pcard__site">' + esc(L(p.site)) + '</span>' +
+            (isSoon(p) ? soonBtn(p, 'btn btn-grad', tr.ctaSoon) : outLink(p, 'btn btn-grad', tr.ctaCard, tr.ctaCard.replace(/→/g, '').trim() + ' — ' + L(p.title).replace(/\n/g, ' '))) +
+          '</div>' +
+        '</div></li>';
+    }).join('');
+  }
+
+  /* ---------------- navigation ---------------- */
+  function go(view, cat, push){
+    state.view = view;
+    if (view === 'theme'){ renderTheme(cat || 'all'); }
+    viewHome.hidden = view !== 'home';
+    viewTheme.hidden = view !== 'theme';
+    app.classList.toggle('is-theme', view === 'theme');
+    scrollTop();
+    if (push !== false){
+      try { history.replaceState(null, '', view === 'theme' ? '#theme/' + state.category : '#home'); } catch(e){}
+    }
+  }
+
+  function openSheet(id){
+    var p = byId(id);
+    if (!p) return;
+    var tr = t();
+    var cls = CAT_CLASS[p.cat] || 'is-rose';
+    state.lastFocus = document.activeElement;
+    sheet.innerHTML =
+      '<div class="sheet__grab" aria-hidden="true"></div>' +
+      '<div class="sheet__media ' + cls + '"><img src="' + p.img + '" alt="">' +
+        '<span class="sheet__badge">' + esc(L(p.badge)) + '</span>' +
+        '<button type="button" class="sheet__close" data-close aria-label="' + esc(tr.close) + '">✕</button></div>' +
+      '<div class="sheet__body ' + cls + '">' +
+        '<p class="sheet__site">' + esc(tr.siteNote) + ' · ' + esc(L(p.site)) + '</p>' +
+        '<h2 id="sheetHeading">' + Lb(p.title) + '</h2>' +
+        '<p class="sheet__reason">' + esc(L(p.reason)) + '</p>' +
+        '<h3 class="sheet__sub">' + esc(tr.sheetTitle) + '</h3>' +
+        '<ul class="sheet__list">' +
+          '<li>' + esc(tr.tips[p.cat]) + '</li>' +
+          '<li>' + esc(tr.offer) + ': <strong>' + esc(L(p.badge)) + '</strong> — ' + esc(L(p.site)) + '</li>' +
+          '<li>' + esc(tr.category) + ': ' + esc(catLabel(p.cat)) + '</li>' +
+        '</ul>' +
+        (isSoon(p) ? soonBtn(p, 'btn btn-grad sheet__cta', tr.ctaSoon) : outLink(p, 'btn btn-grad sheet__cta', tr.ctaCard, tr.ctaCard.replace(/→/g, '').trim() + ' — ' + L(p.title).replace(/\n/g, ' '))) +
+        '<p class="sheet__note">' + esc(tr.noteShort) + '</p>' +
+      '</div>';
+    sheet.classList.add('is-open');
+    backdrop.classList.add('is-open');
+    sheet.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+    app.style.overflowY = 'hidden';
+    var closeBtn = sheet.querySelector('[data-close]');
+    if (closeBtn) closeBtn.focus();
+  }
+
+  function closeSheet(){
+    sheet.classList.remove('is-open');
+    backdrop.classList.remove('is-open');
+    sheet.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+    app.style.overflowY = '';
+    if (state.lastFocus && state.lastFocus.focus) { try { state.lastFocus.focus(); } catch(e){} }
+    state.lastFocus = null;
+  }
+
+  /* ---------------- events ---------------- */
+  document.addEventListener('click', function(e){
+    var el = e.target.closest ? e.target.closest('[data-lang],[data-goto],[data-cat],[data-product],[data-close],[data-coming]') : null;
+    if (!el) return;
+
+    if (el.hasAttribute('data-lang')){
+      state.lang = el.getAttribute('data-lang');
+      applyStatic(); renderHome(); if (state.view === 'theme') renderTheme(state.category);
+      if (sheet.classList.contains('is-open') && sheet.getAttribute('data-pid')) openSheet(sheet.getAttribute('data-pid'));
+      return;
+    }
+    if (el.hasAttribute('data-goto')){
+      e.preventDefault();
+      go('theme', el.getAttribute('data-goto'));
+      return;
+    }
+    if (el.hasAttribute('data-cat')){
+      var cat = el.getAttribute('data-cat');
+      renderTheme(cat);
+      try { history.replaceState(null, '', '#theme/' + cat); } catch(err){}
+      return;
+    }
+    if (el.hasAttribute('data-product')){
+      e.preventDefault();
+      var pid = el.getAttribute('data-product');
+      openSheet(pid);
+      sheet.setAttribute('data-pid', pid);
+      return;
+    }
+    if (el.hasAttribute('data-close')){ closeSheet(); return; }
+    if (el.hasAttribute('data-coming')){
+      e.preventDefault();
+      toast(t().toast);
+      return;
+    }
+  });
+
+  backdrop.addEventListener('click', closeSheet);
+
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' && sheet.classList.contains('is-open')) closeSheet();
+    if (e.key === 'Tab' && sheet.classList.contains('is-open')){
+      var f = sheet.querySelectorAll('button, [href], [tabindex]:not([tabindex="-1"])');
+      if (!f.length) return;
+      var first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first){ e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last){ e.preventDefault(); first.focus(); }
+    }
+    if ((e.key === 'Enter' || e.key === ' ') && document.activeElement && document.activeElement.classList && document.activeElement.classList.contains('pick__link')){
+      e.preventDefault(); document.activeElement.click();
+    }
+  });
+
+  /* horizontal scroll regions: arrow keys scroll (UI Pattern Atlas — Horizontal Scroll) */
+  [quickScroll, filters].forEach(function(region){
+    if (!region) return;
+    region.addEventListener('keydown', function(e){
+      if (e.key === 'ArrowRight' || e.key === 'ArrowLeft'){
+        var inner = region.classList.contains('filters') ? region.querySelector('.filters__scroll') : region;
+        if (!inner) return;
+        e.preventDefault();
+        inner.scrollBy({ left: e.key === 'ArrowRight' ? 72 : -72, behavior: reduceMotion ? 'auto' : 'smooth' });
+      }
+    });
+  });
+
+  heroLink.addEventListener('click', function(e){ e.preventDefault(); go('theme', 'tours'); });
+  brandLink.addEventListener('click', function(e){ e.preventDefault(); go('home'); });
+  backBtn.addEventListener('click', function(){ go('home'); });
+
+  /* ---------------- boot ---------------- */
+  function boot(){
+    var h = location.hash || '';
+    var m = h.match(/^#theme\/([a-z]+)$/);
+    applyStatic(); renderHome();
+    if (m && THEMES[m[1]]) go('theme', m[1], false);
+    else { state.view = 'home'; viewHome.hidden = false; viewTheme.hidden = true; }
+  }
+  boot();
+})();
+</script>
+</body>
+</html>
