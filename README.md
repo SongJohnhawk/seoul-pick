@@ -14,7 +14,7 @@ static `index.html` — no build step, no server, no tracking scripts.
 | Path | Description |
 | --- | --- |
 | `index.html` | Single-page app: CSS + JS inline, images from `assets/` (relative paths, ready for GitHub Pages). |
-| `assets/` | 15 local images/photos (travel scenes, K-beauty stills, eSIM illustration). |
+| `assets/` | 23 local images/photos (travel scenes, K-beauty & premium stills, eSIM illustration). |
 
 ## Screens & behaviour
 
@@ -40,10 +40,10 @@ static `index.html` — no build step, no server, no tracking scripts.
 - **Trip.com** (flights & hotels) — partner tracking parameters are kept in every link.
 - **Klook / Saily / Airalo** via Travelpayouts — short links (`klook.tpo.lu/…`,
   `saily.tpo.lu/…`, `tp.media/r?…`).
-- **Olive Young Global** (K-Beauty 4 items) — official affiliate short links
+- **Olive Young Global** (K-Beauty 8 items — 4 bestsellers + 4 high-value picks: THOME The Glow Signature Set, medicube AGE-R Booster Pro 2nd Gen / Mini Plus, VT PDRN Essence 100 Double Set) — official affiliate short links
   `https://global.oliveyoung.com/if/rd?su=…` tied to reward code `HANDLERONE86`
   (30-day cookie), applied as `links.default` for all five languages.
-- **Amazon** (2 travel-gear items: `amz-gear` travel adapter, `amz-pack` packing cubes) —
+- **Amazon** (6 items: `amz-gear` travel adapter, `amz-pack` packing cubes, plus high-value `amz-booster` medicube AGE-R Booster Pro, `amz-power` Anker 25,000mAh 165W Power Bank, `amz-pouch` Peak Design Tech Pouch, `amz-bose` Bose QuietComfort Headphones 2nd Gen) —
   US links `https://www.amazon.com/dp/<ASIN>?tag=maisonseoulbe-20` for en/zh-TW/fr/de,
   Japan links `https://www.amazon.co.jp/dp/<ASIN>?tag=maisonseouljp-22` for ja
   (linked store via OneLink; store ID `maisonseouljp-22`).
@@ -100,7 +100,7 @@ Gemini, Perplexity) can read and cite the site without running JavaScript:
 | `robots.txt` | Explicit `Allow: /` for Googlebot, Google-Extended, Bingbot, Applebot, Yeti, Y!J-BRW, OAI-SearchBot, GPTBot, ChatGPT-User, ClaudeBot, Claude-SearchBot, Claude-User, PerplexityBot, GoogleOther + `Sitemap:` line |
 | `sitemap.xml` | Homepage + `llms.txt`, `llms-full.txt`, `index.md` |
 | `llms.txt` | Concise llms.txt v2.1 index: site purpose, collections, TOP 4, key facts, short FAQ, sources |
-| `llms-full.txt` | Full catalog (15 picks, Japanese + English names & reasons, official partner links), 7 FAQs, editorial criteria |
+| `llms-full.txt` | Full catalog (23 picks, Japanese + English names & reasons, official partner links), 7 FAQs, editorial criteria |
 | `index.md` | Clean Markdown version of the homepage (`<link rel="alternate" type="text/markdown">`) |
 | `assets/og-cover.jpg`, `assets/logo.svg` | Open Graph / Twitter card image (1200×630) and Organization logo |
 
@@ -108,11 +108,11 @@ Inside `index.html`:
 
 - **Head** — canonical, `hreflang="ja"` + `x-default`, description, Open Graph (5 locales), Twitter card,
   `rel="describedby"` → `llms.txt`, `rel="alternate" type="text/markdown"` → `index.md`.
-- **JSON-LD** — `WebSite` + `Organization` (`@graph`), `ItemList` of all 15 `Product` items
+- **JSON-LD** — `WebSite` + `Organization` (`@graph`), `ItemList` of all 23 `Product` items
   (name, image, description, category, brand where named, official partner link), `FAQPage` (7 Q&As).
   **No `offers` / `price` keys** — prices are never hard-coded (Amazon/affiliate policy).
 - **Static Editorial Guide & FAQ** — visible section at the bottom of the home view (no JS needed):
-  editorial criteria, full 15-item catalog with links, 7-question FAQ, sources. Localized in all
+  editorial criteria, full 23-item catalog with links, 7-question FAQ, sources. Localized in all
   5 languages via `data-i18n` keys (`guideTitle` … `guideSourceNote`) and re-rendered in JS with
   `renderGuide()`.
 - **Language bar** — `translate="no"` + `class="notranslate"` on the container and each button so
