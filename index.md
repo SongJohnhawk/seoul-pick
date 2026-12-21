@@ -10,7 +10,7 @@
 
 SEOUL PICK（ソウルピック）は、日本から一番近い海外・韓国ソウルを楽しむための旅とK-ビューティの編集部セレクトショップです。航空券・ホテル・eSIM・交通カードから、オリーブヤングで買えるコスメ、冬のソウル・スキーツアーまで、公式の提携リンクで厳選して紹介しています。
 
-最終更新: 2026年12月19日 ・ 編集: SEOUL PICK 編集部 ・ 対応言語: 日本語 / English / 繁體中文 / Français / Deutsch
+最終更新: 2026年12月21日 ・ 編集: SEOUL PICK 編集部 ・ 対応言語: 日本語 / English / 繁體中文 / Français / Deutsch
 
 ### 選定基準（編集部の3つのルール）
 
@@ -62,22 +62,22 @@ SEOUL PICK（ソウルピック）は、日本から一番近い海外・韓国�
 - Shipping (ja): 配送：韓国から60か国以上（米国50州・DCを除く）
 - Shipping (en): Ships to: 60+ countries from Korea (excl. U.S.)
 
-### THOME ザ・グロウ シグネチャー セット（THOME The Glow Signature Set）
+### celimax ザ・ヴィータA レチナールショット ブースター（celimax The Vita A Retinal Shot Booster）
 - Category: K-Beauty — オリーブヤング 公式
-- Offer / badge: コラーゲンアンプル付き
-- Why we picked it (ja): サロン級の超音波ケアを自宅で。うるおいとツヤにアプローチする、THOMEのフラッグシップ・ホームケアセット。
-- Why we picked it (en): Clinic-style ultrasound care at home — THOME’s signature home beauty set pairs the glow device with a collagen ampoule for deep hydration and a dewy finish.
-- Official partner link: https://global.oliveyoung.com/if/rd?su=6MBG2NSO
+- Offer / badge: レチナール美容液
+- Why we picked it (ja): 日本でも人気上位のレチナール美容液。レチナール・マトリキシル・パンテノール配合で、毛穴まわりのキメとハリをケアする15mlセット。
+- Why we picked it (en): A Japan top-ranked retinal serum with retinal, Matrixyl and panthenol — refines the look of pores and skin texture, and helps firm the skin. 15 ml set.
+- Official partner link: https://global.oliveyoung.com/if/rd?su=8BLTZ5K2
 - Listed site: Olive Young Global
 - Shipping (ja): 配送：韓国から60か国以上（米国50州・DCを除く）
 - Shipping (en): Ships to: 60+ countries from Korea (excl. U.S.)
 
-### medicube AGE-R ブースター プロ 2nd Gen（medicube AGE-R Booster Pro 2nd Gen）
+### Dr. Althea 345 リリーフクリーム 2本セット（Dr. Althea 345 Relief Cream Set）
 - Category: K-Beauty — オリーブヤング 公式
-- Offer / badge: 2色展開
-- Why we picked it (ja): 韓国で話題の美顔器「AGE-R」第2世代。うるおい・ハリ・毛穴ケアからマスクの吸収まで、1台で多角的にケアするデイリー美顔器。
-- Why we picked it (en): The second-generation AGE-R Booster Pro — glow, firming, volumizing and pore care, plus mask absorption boost, in one daily device.
-- Official partner link: https://global.oliveyoung.com/if/rd?su=M7T8HD7M
+- Offer / badge: 2本＋美容液付き
+- Why we picked it (ja): 2026オリーブヤングアワード受賞。ナイアシンアミド・セラミド・カマシアエキスで、乾燥や赤みが気になる肌をしっとり落ち着かせる鎮静クリーム。50ml×2＋美容液15ml付き。
+- Why we picked it (en): A 2026 Olive Young Awards winner — niacinamide, ceramide and Camassia extract soothe and moisturise skin stressed by dryness or redness. Two 50 ml tubes plus a 15 ml serum.
+- Official partner link: https://global.oliveyoung.com/if/rd?su=S1KIJVJQ
 - Listed site: Olive Young Global
 - Shipping (ja): 配送：韓国から60か国以上（米国50州・DCを除く）
 - Shipping (en): Ships to: 60+ countries from Korea (excl. U.S.)
@@ -146,11 +146,11 @@ SEOUL PICK（ソウルピック）は、日本から一番近い海外・韓国�
 - Why we picked it (ja): 直行便もLCCもまとめて比較。週末発の安い日を早めに見つけよう。
 - Why we picked it (en): Compare nonstop and one-stop fares at a glance, and spot the cheaper dates early.
 - Official partner links:
-  - ja: https://jp.trip.com/flights/showfarefirst?dcity=tyo&acity=sel&ddate=2026-12-25&rdate=2026-12-27&triptype=rt&class=y&quantity=1&locale=ja-JP&curr=JPY&Allianceid=11735382&SID=338476755&trip_sub1=&trip_sub3=D22236272
-  - en: https://www.trip.com/flights/showfarefirst?dcity=sea&acity=sel&ddate=2026-12-25&rdate=2026-12-27&triptype=rt&class=y&quantity=1&locale=en-US&curr=USD&Allianceid=11735382&SID=338476755&trip_sub1=&trip_sub3=D22236272
-  - zh-TW: https://tw.trip.com/flights/showfarefirst?dcity=tpe&acity=sel&ddate=2026-12-25&rdate=2026-12-28&triptype=rt&locale=zh-TW&curr=TWD&Allianceid=11735382&SID=338476755&trip_sub3=D22236272
-  - fr: https://fr.trip.com/flights/showfarefirst?dcity=par&acity=sel&ddate=2026-12-25&rdate=2026-12-27&triptype=rt&class=y&quantity=1&locale=fr-FR&curr=EUR&Allianceid=11735382&SID=338476755&trip_sub1=&trip_sub3=D22236272
-  - de: https://de.trip.com/flights/showfarefirst?dcity=fra&acity=sel&ddate=2026-12-25&rdate=2026-12-27&triptype=rt&class=y&quantity=1&locale=de-DE&curr=EUR&Allianceid=11735382&SID=338476755&trip_sub1=&trip_sub3=D22236272
+  - ja: https://jp.trip.com/flights/showfarefirst?dcity=tyo&acity=sel&ddate=2027-01-15&rdate=2027-01-18&triptype=rt&class=y&quantity=1&locale=ja-JP&curr=JPY&Allianceid=11735382&SID=338476755&trip_sub1=&trip_sub3=D22236272
+  - en: https://www.trip.com/flights/showfarefirst?dcity=sea&acity=sel&ddate=2027-01-15&rdate=2027-01-18&triptype=rt&class=y&quantity=1&locale=en-US&curr=USD&Allianceid=11735382&SID=338476755&trip_sub1=&trip_sub3=D22236272
+  - zh-TW: https://tw.trip.com/flights/showfarefirst?dcity=tpe&acity=sel&ddate=2027-01-15&rdate=2027-01-19&triptype=rt&locale=zh-TW&curr=TWD&Allianceid=11735382&SID=338476755&trip_sub3=D22236272
+  - fr: https://fr.trip.com/flights/showfarefirst?dcity=par&acity=sel&ddate=2027-01-15&rdate=2027-01-18&triptype=rt&class=y&quantity=1&locale=fr-FR&curr=EUR&Allianceid=11735382&SID=338476755&trip_sub1=&trip_sub3=D22236272
+  - de: https://de.trip.com/flights/showfarefirst?dcity=fra&acity=sel&ddate=2027-01-15&rdate=2027-01-18&triptype=rt&class=y&quantity=1&locale=de-DE&curr=EUR&Allianceid=11735382&SID=338476755&trip_sub1=&trip_sub3=D22236272
 - Listed site: Trip.com
 
 ### ソウル ホテル 明洞・東大門・江南（Seoul Hotels Myeongdong · Dongdaemun · Gangnam）
@@ -284,10 +284,10 @@ A. 初めてなら明洞を拠点にすると観光もショッピングも移�
 A. 東京→ソウルは直行便もLCCもまとめて比較できます。週末発の安い便は見つかりやすいので、出発日の2〜3週間前にTrip.comで比較するのがおすすめです。
 
 ### Q. オリーブヤングで買うべき韓国コスメは何ですか？
-A. SEOUL PICKでは、アヌア PDRN セラム、JUNGSAEMMOOL クッション、Centellian24 マデカクリーム、MEDIHEAL マスクの定番4点に加え、THOME ザ・グロウ シグネチャー セット、medicube AGE-R ブースター プロ 2nd Gen／ミニ プラス、VT PDRN エッセンス 100 ダブルセットまで、Olive Young Globalの公式サイトで買える8点を厳選しています。
+A. SEOUL PICKでは、アヌア PDRN セラム、JUNGSAEMMOOL クッション、Centellian24 マデカクリーム、MEDIHEAL マスクの定番4点に加え、celimax レチナールショット タイトニング ブースター、Dr. Althea 345 リリーフクリーム、medicube AGE-R ブースター プロ ミニ プラス、VT PDRN エッセンス 100 ダブルセットまで、Olive Young Globalの公式サイトで買える8点を厳選しています。
 
 ### Q. 冬のソウルやワーホリ向けのおすすめはありますか？
-A. 冬はソウル発エリシアン江村スキー日帰りツアーやソウル市内ツアー＆アクティビティ、釜山センタムシティのスパランド入場チケットがおすすめです。ワーホリ・長期滞在なら、30日プランのSaily eSIM（ワーホリ2週間スターター）とBAGAILパッキングキューブ、ユニバーサル変換プラグに加え、Ankerの大容量モバイルバッテリー、Peak Designテックポーチ、Bose QuietComfortヘッドホン、medicube AGE-R ブースター プロ、THOME ザ・グロウ シグネチャー セットも候補に。
+A. 冬はソウル発エリシアン江村スキー日帰りツアーやソウル市内ツアー＆アクティビティ、釜山センタムシティのスパランド入場チケットがおすすめです。ワーホリ・長期滞在なら、30日プランのSaily eSIM（ワーホリ2週間スターター）とBAGAILパッキングキューブ、ユニバーサル変換プラグに加え、Ankerの大容量モバイルバッテリー、Peak Designテックポーチ、Bose QuietComfortヘッドホン、celimax レチナールショット ブースター、Dr. Althea 345 リリーフクリームも候補に。
 
 ## 参照・出典
 
