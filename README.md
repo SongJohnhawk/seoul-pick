@@ -5,26 +5,35 @@
 A mobile-first, single-page select shop for visitors to Korea, in five languages:
 **English (EN) · 日本語 (JA) · 繁體中文 (ZH-TW) · Français (FR) · Deutsch (DE)**.
 
-Inspired by an in-flight duty-free catalogue: a glass masthead, a pastel quick-category
-story bar, theme collections, and a "Duty-Free Selection" of picks. Everything runs in one
-static `index.html` — no build step, no server, no tracking scripts.
+Editorial design (Juice-1 system): a white page with black ink, hairline rules and a bronze
+accent (`#7b6856`); Libre Baskerville serif headings with Arimo sans body (Gelasio for Klook);
+a full-bleed Seoul-dusk hero, a deep-teal feature banner, square-corner cards with fine-line
+outline CTAs (`Book Now →` / `Buy Now →`), sliding black tab indicators and a horizontal
+Activities carousel. Everything runs in one static `index.html` — no build step, no server,
+no tracking scripts.
 
 ## What's inside
 
 | Path | Description |
 | --- | --- |
 | `index.html` | Single-page app: CSS + JS inline, images from `assets/` (relative paths, ready for GitHub Pages). |
-| `assets/` | 23 local images/photos (travel scenes, K-beauty & premium stills, eSIM illustration). |
+| `assets/` | Local images/photos — product photos (travel scenes, K-beauty & Amazon stills, eSIM art) plus 3 editorial shots for the hero, K-Beauty category card and Centellian24 banner. |
 
 ## Screens & behaviour
 
-- **Home** — glass masthead with 5-language switch · quick category story bar · hero cover ·
-  Editor's Note · **THE COLLECTION** theme mosaic (Working Holiday, Ski & Tour, K-Beauty,
-  Flights & Stay) · **DUTY-FREE SELECTION TOP 4** · footer with affiliate disclosure.
-- **Sub-main (theme)** — sticky filter chips (All / K-Beauty / Tours & Pass / Flights & Stay /
-  eSIM & Gear) · chapter banner · product cards with pastel category strips.
-- **Product detail** — bottom sheet with photo, badge, why-we-picked-it, three tips, and the
-  outbound CTA.
+- **Home** — announcement strip (partner-link notice) · full-bleed Seoul-dusk hero with the
+  5-language switch, brand lockup, hero CTA and section nav · serif mission statement ·
+  **Category Navigation** (4 image cards → theme view) · **Editor's Picks TOP 4** ·
+  **Travel & Stay** (All / Flights / Hotel tabs) · **Activities** carousel (Next button,
+  arrow-key scroll) · **Centellian24** feature banner (opens that pick) · **K-Beauty Bestsellers**
+  (Olive Young Global shipping note, copyable promo code `HANDLERONE86`, brand tabs) ·
+  **Travel Essentials** (All / Saily·Airalo / Klook / Amazon tabs) · **Editorial Guide & FAQ**
+  (static, crawlable) · **Shipping** facts · black footer (language, explore, guide, disclosure).
+- **Sub-main (theme)** — black sticky topbar (back, brand, language row) · filter chips
+  (All / K-Beauty / Tours & Pass / Flights & Stay / eSIM & Gear) · serif chapter heading ·
+  product card grid (2 columns on mobile, 4 on desktop).
+- **Product detail** — bottom sheet with photo, badge, why-we-picked-it, tips, and the
+  outbound CTA. Deep links like `#kb-retinal` open the theme view with that product's sheet.
 - **Language switch** — every label, product title, tip and CTA swaps instantly.
   Default language: 日本語.
 - **Affiliate links** — live products open their real affiliate URL in a new tab
@@ -61,17 +70,19 @@ Each product carries `kind: 'shop' | 'book'`. Live CTAs follow it in all five la
 | `shop` | K-Beauty, Amazon, eSIM | 今すぐ購入 → | Buy Now → | 立即購買 → | Acheter → | Jetzt kaufen → |
 | `book` | Flights, hotels, Klook tours/passes, WOWPASS | 今すぐ予約 → | Book Now → | 立即預訂 → | Réserver → | Jetzt buchen → |
 
-Home TOP 4 buttons use the same wording without the arrow. `coming_soon` products keep the
+Every card CTA shows the wording plus a `→` arrow. `coming_soon` products keep the
 **準備中 (Coming Soon)** button + toast.
 
 ## Accessibility & specs
 
-- Reference width 390px; fluid from 320–430px; on ≥720px the page sits in a centered
-  430px mobile frame.
-- Body text 16px, touch targets ≥44px, 3px focus ring, `prefers-reduced-motion` support,
-  arrow-key scrolling for horizontal regions, focus-trapped bottom sheet.
-- Hash routes for testing: `#home`, `#theme/kbeauty`, `#theme/tours`, `#theme/flights`,
-  `#theme/esim`, `#theme/all`.
+- Mobile-first: the base layout is built for 390px (2-column card grid, stacked category cards,
+  horizontal Activities carousel, full-width hero) and expands fluidly up to a 1440px desktop
+  layout (4-column grids, 2×2 category cards, 32px side margin).
+- Touch targets ≥44px for CTAs and card buttons, visible focus ring, `prefers-reduced-motion`
+  support, arrow-key scrolling for horizontal regions, focus-trapped bottom sheet.
+- Hash routes: `#home`, `#theme/kbeauty`, `#theme/tours`, `#theme/flights`, `#theme/esim`,
+  `#theme/all`, and product anchors `#<product-id>` (e.g. `#kb-retinal`, `#kb-althea`,
+  `#amz-gear`, `#amz-pack`, `#flight-icn`) which open the theme view with that product's sheet.
 
 ## Updating a product
 
