@@ -1124,10 +1124,10 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
 
         <nav aria-label="Primary navigation">
           <ul class="hero-nav">
-            <li><a href="#k-beauty" class="u-link" data-i18n="navKbeauty"></a></li>
-            <li><a href="#travel" class="u-link" data-i18n="navTravel"></a></li>
-            <li><a href="#activities" class="u-link" data-i18n="navTours"></a></li>
             <li><a href="#essentials" class="u-link" data-i18n="navEsim"></a></li>
+            <li><a href="#activities" class="u-link" data-i18n="navTours"></a></li>
+            <li><a href="#travel" class="u-link" data-i18n="navTravel"></a></li>
+            <li><a href="#k-beauty" class="u-link" data-i18n="navKbeauty"></a></li>
             <li><a href="#guide" class="u-link" data-i18n="navGuide"></a></li>
           </ul>
         </nav>
@@ -1139,27 +1139,30 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       <p class="mission-text" data-i18n="note"></p>
     </section>
 
-    <!-- Category Navigation -->
-    <section class="editorial-section category-section" aria-labelledby="themesTitle">
+    <!-- Travel Essentials — Start Here (eSIM / Klook / WOWPASS) -->
+    <section class="editorial-section essentials-section" id="essentials" aria-labelledby="gearTitle">
       <div class="container">
-        <p class="section-label" data-i18n="catLabel"></p>
+        <p class="section-label" data-i18n="gearLabel"></p>
         <div class="section-hairline" aria-hidden="true"></div>
         <div class="section-heading-row">
-          <h2 class="section-heading" id="themesTitle" data-i18n="themesTitle"></h2>
+          <h2 class="section-heading" id="gearTitle" data-i18n="gearTitle"></h2>
         </div>
-        <div class="category-grid" id="mosaic"></div>
+        <ul class="cards-grid-4 picks-grid" id="essGrid" role="list"></ul>
       </div>
     </section>
 
-    <!-- Editor's Picks (TOP4) -->
-    <section class="editorial-section picks-section" aria-labelledby="topTitle">
+    <!-- Activities -->
+    <section class="editorial-section activities-section" id="activities" aria-labelledby="activitiesTitle">
       <div class="container">
-        <p class="section-label" data-i18n="topLabel"></p>
+        <p class="section-label" data-i18n="actLabel"></p>
         <div class="section-hairline" aria-hidden="true"></div>
         <div class="section-heading-row">
-          <h2 class="section-heading" id="topTitle" data-i18n="topTitle"></h2>
+          <h2 class="section-heading" id="activitiesTitle" data-i18n="actTitle"></h2>
+          <button type="button" class="next-btn" id="passesNextBtn" data-i18n="nextLabel">Next</button>
         </div>
-        <ul class="cards-grid-4 picks-grid" id="picks" role="list"></ul>
+        <div class="passes-viewport" id="quickScroll" role="region" aria-label="Activities" tabindex="0">
+          <ul class="passes-track" id="passesTrack" role="list"></ul>
+        </div>
       </div>
     </section>
 
@@ -1181,18 +1184,27 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       </div>
     </section>
 
-    <!-- Activities -->
-    <section class="editorial-section activities-section" id="activities" aria-labelledby="activitiesTitle">
+    <!-- Editor's Picks (TOP4) -->
+    <section class="editorial-section picks-section" aria-labelledby="topTitle">
       <div class="container">
-        <p class="section-label" data-i18n="actLabel"></p>
+        <p class="section-label" data-i18n="topLabel"></p>
         <div class="section-hairline" aria-hidden="true"></div>
         <div class="section-heading-row">
-          <h2 class="section-heading" id="activitiesTitle" data-i18n="actTitle"></h2>
-          <button type="button" class="next-btn" id="passesNextBtn" data-i18n="nextLabel">Next</button>
+          <h2 class="section-heading" id="topTitle" data-i18n="topTitle"></h2>
         </div>
-        <div class="passes-viewport" id="quickScroll" role="region" aria-label="Activities" tabindex="0">
-          <ul class="passes-track" id="passesTrack" role="list"></ul>
+        <ul class="cards-grid-4 picks-grid" id="picks" role="list"></ul>
+      </div>
+    </section>
+
+    <!-- Category Navigation -->
+    <section class="editorial-section category-section" aria-labelledby="themesTitle">
+      <div class="container">
+        <p class="section-label" data-i18n="catLabel"></p>
+        <div class="section-hairline" aria-hidden="true"></div>
+        <div class="section-heading-row">
+          <h2 class="section-heading" id="themesTitle" data-i18n="themesTitle"></h2>
         </div>
+        <div class="category-grid" id="mosaic"></div>
       </div>
     </section>
 
@@ -1243,16 +1255,13 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       </div>
     </section>
 
-    <!-- Travel Essentials (eSIM & Gear) -->
-    <section class="editorial-section" id="essentials" aria-labelledby="gearTitle">
+    <!-- Travel Gear (Amazon) -->
+    <section class="editorial-section" id="gear" aria-labelledby="amzTitle">
       <div class="container">
-        <p class="section-label" data-i18n="gearLabel"></p>
+        <p class="section-label" data-i18n="amzLabel"></p>
         <div class="section-hairline" aria-hidden="true"></div>
         <div class="section-heading-row">
-          <h2 class="section-heading" id="gearTitle" data-i18n="gearTitle"></h2>
-          <div class="brand-tab-bar" id="gearTabs" role="tablist" aria-label="Travel Essentials Partner" data-slider-group="gear">
-            <div class="tab-slider" aria-hidden="true"></div>
-          </div>
+          <h2 class="section-heading" id="amzTitle" data-i18n="amzTitle"></h2>
         </div>
         <ul class="cards-grid-4" id="gearGrid" role="list"></ul>
       </div>
@@ -1633,7 +1642,8 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
 
   ];
 
-  var TOP4 = ['kb-serum','tour-night','esim-kr','flight-icn'];
+  var TOP4 = ['esim-kr','tour-night','flight-icn','kb-serum'];
+  var START_ESSENTIALS = ['esim-kr','tour-night','pass-wowpass','esim-wh'];
 
   var T = {
     ja: {
@@ -1655,7 +1665,7 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       navKbeauty:'K-ビューティ',
       navTravel:'航空券・ホテル',
       navTours:'ツアー',
-      navEsim:'eSIM・旅の道具',
+      navEsim:'旅の必需品',
       navGuide:'ガイド',
       catLabel:'カテゴリー',
       topLabel:'編集部のイチオシ',
@@ -1674,8 +1684,10 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       promoShip:'Olive Young Global — 韓国から60か国以上へ配送（米国50州・DCを除く）',
       promoLabel:'パートナー優待コード',
       promoToast:'プロモコードをコピーしました: {code}',
-      gearLabel:'旅の道具・eSIM',
-      gearTitle:'旅に必携のアイテム',
+      gearLabel:'まずはここから',
+      gearTitle:'旅の必需品 — eSIM・WOWPASS・Klook',
+      amzLabel:'旅の道具 — Amazon',
+      amzTitle:'旅に役立つガジェット',
       shipLabel:'配送について',
       shipTitle:'配送は各公式パートナーが行います',
       shipLead:'SEOUL PICK は各公式サイトへの提携リンクを紹介するセレクトショップです。配送・送料・条件はパートナーごとに異なります。',
@@ -1739,7 +1751,7 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       navKbeauty:'K-Beauty',
       navTravel:'Flights & Stay',
       navTours:'Tours',
-      navEsim:'eSIM & Gear',
+      navEsim:'Travel Essentials',
       navGuide:'Guide',
       catLabel:'Category Navigation',
       topLabel:'Editor’s Picks',
@@ -1758,8 +1770,10 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       promoShip:'EN & U.S.: Amazon US (ships within the U.S.) · Other languages: Olive Young Global — ships from Korea to 60+ countries, excl. US 50 states & DC',
       promoLabel:'Olive Young Global promo code',
       promoToast:'Promo code copied: {code}',
-      gearLabel:'Travel Essentials',
-      gearTitle:'Must-Have Travel Essentials',
+      gearLabel:'Start Here',
+      gearTitle:'Travel Essentials — eSIM, WOWPASS & Klook',
+      amzLabel:'Travel Gear — Amazon',
+      amzTitle:'Handy Travel Gadgets on Amazon',
       shipLabel:'Shipping',
       shipTitle:'Shipping is handled by each official partner',
       shipLead:'SEOUL PICK is an editorial select shop linking to official partner sites. Shipping, rates and terms vary by partner.',
@@ -1823,7 +1837,7 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       navKbeauty:'K-Beauty',
       navTravel:'機票住宿',
       navTours:'行程',
-      navEsim:'eSIM 與旅物',
+      navEsim:'旅行必備',
       navGuide:'指南',
       catLabel:'分類導覽',
       topLabel:'編輯精選',
@@ -1842,8 +1856,10 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       promoShip:'Olive Young Global — 韓國寄送60多國（美國50州・DC除外）',
       promoLabel:'合作優惠碼',
       promoToast:'已複製優惠碼：{code}',
-      gearLabel:'旅行必備',
-      gearTitle:'旅行必備好物',
+      gearLabel:'先從這裡開始',
+      gearTitle:'旅行必備 — eSIM、WOWPASS 與 Klook',
+      amzLabel:'旅行裝備 — Amazon',
+      amzTitle:'實用的旅行小物',
       shipLabel:'配送說明',
       shipTitle:'配送由各官方合作夥伴負責',
       shipLead:'SEOUL PICK 是連結至各官方網站的選物店，配送、運費與條件依各合作夥伴而異。',
@@ -1907,7 +1923,7 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       navKbeauty:'K-Beauty',
       navTravel:'Vols & séjour',
       navTours:'Activités',
-      navEsim:'eSIM & équipement',
+      navEsim:'Essentiels de voyage',
       navGuide:'Guide',
       catLabel:'Catégories',
       topLabel:'Choix de la rédaction',
@@ -1926,8 +1942,10 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       promoShip:'Olive Young Global — Livraison depuis la Corée vers 60+ pays (hors États-Unis)',
       promoLabel:'Code partenaire',
       promoToast:'Code copié : {code}',
-      gearLabel:'Essentiels de voyage',
-      gearTitle:'Les indispensables du voyage',
+      gearLabel:'À commencer ici',
+      gearTitle:'Essentiels de voyage — eSIM, WOWPASS & Klook',
+      amzLabel:'Équipement — Amazon',
+      amzTitle:'Les gadgets pratiques pour le voyage',
       shipLabel:'Livraison',
       shipTitle:'La livraison est assurée par chaque partenaire officiel',
       shipLead:'SEOUL PICK est une sélection éditoriale qui renvoie vers les sites partenaires officiels. La livraison, les frais et les conditions varient selon le partenaire.',
@@ -1991,7 +2009,7 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       navKbeauty:'K-Beauty',
       navTravel:'Flüge & Hotel',
       navTours:'Touren',
-      navEsim:'eSIM & Zubehör',
+      navEsim:'Reise-Essentials',
       navGuide:'Guide',
       catLabel:'Kategorien',
       topLabel:'Redaktions-Tipps',
@@ -2010,8 +2028,10 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       promoShip:'Olive Young Global — Versand aus Korea in 60+ Länder (ohne USA)',
       promoLabel:'Partner-Rabattcode',
       promoToast:'Code kopiert: {code}',
-      gearLabel:'Reise-Essentials',
-      gearTitle:'Unverzichtbares Reisezubehör',
+      gearLabel:'Hier starten',
+      gearTitle:'Reise-Essentials – eSIM, WOWPASS & Klook',
+      amzLabel:'Reisezubehör — Amazon',
+      amzTitle:'Praktische Reise-Gadgets',
       shipLabel:'Versand',
       shipTitle:'Der Versand erfolgt durch die jeweiligen offiziellen Partner',
       shipLead:'SEOUL PICK ist ein redaktioneller Select-Shop mit Links zu offiziellen Partnerseiten. Versand, Kosten und Bedingungen unterscheiden sich je nach Partner.',
@@ -2135,8 +2155,8 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
   var passesNextBtn = document.getElementById('passesNextBtn');
   var kbGrid = document.getElementById('kbGrid');
   var kbTabs = document.getElementById('kbTabs');
+  var essGrid = document.getElementById('essGrid');
   var gearGrid = document.getElementById('gearGrid');
-  var gearTabs = document.getElementById('gearTabs');
   var bannerBox = document.getElementById('bannerBox');
   var heroEl = $('.hero');
   var toastTimer = null;
@@ -2258,11 +2278,10 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
     ['all',''], ['anua','Anua'], ['jungsaemmool','JUNGSAEMMOOL'], ['centellian24','Centellian24'],
     ['mediheal','MEDIHEAL'], ['celimax','celimax'], ['dralthea','Dr. Althea'], ['medicube','medicube'], ['vt','VT']
   ];
-  var GEAR_TABS = [['all',''], ['saily','Saily / Airalo'], ['klook','Klook'], ['amz','Amazon']];
 
   function renderHome(){
     var tr = t();
-    var order = ['kbeauty','tours','flights','esim'];
+    var order = ['esim','tours','flights','kbeauty'];
     mosaic.innerHTML = order.map(function(cat){
       var th = THEMES[cat];
       var n = PRODUCTS.filter(function(p){ return p.cat === cat; }).length;
@@ -2277,11 +2296,20 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       return p ? cardHTML(p, { media:'card-media-studio', cls:'pick-card' }) : '';
     }).join('');
 
+    renderEssentials();
     renderTravel();
     renderPasses();
     renderKbeauty();
     renderGear();
     updateAllSliders();
+  }
+
+  function renderEssentials(){
+    if (!essGrid) return;
+    essGrid.innerHTML = START_ESSENTIALS.map(function(id){
+      var p = byId(id);
+      return p ? cardHTML(p, { media:'card-media-studio', cls:'pick-card' }) : '';
+    }).join('');
   }
 
   function renderTravel(){
@@ -2294,7 +2322,8 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
 
   function renderPasses(){
     if (!passesTrack) return;
-    var list = PRODUCTS.filter(function(p){ return p.cat === 'tours'; });
+    /* tour-night is featured in the Travel Essentials section above */
+    var list = PRODUCTS.filter(function(p){ return p.cat === 'tours' && p.id !== 'tour-night'; });
     passesTrack.innerHTML = list.map(function(p){ return cardHTML(p, { media:'card-media-pass', cls:'pass-card' }); }).join('');
   }
 
@@ -2313,17 +2342,9 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
   }
 
   function renderGear(){
-    if (!gearTabs || !gearGrid) return;
-    var tr = t();
-    gearTabs.innerHTML = '<div class="tab-slider" aria-hidden="true"></div>' + GEAR_TABS.map(function(b){
-      var on = state.gear === b[0];
-      var label = b[0] === 'all' ? tr.tabAll : b[1];
-      return '<button type="button" class="brand-tab' + (on ? ' is-active' : '') + (b[0] === 'all' ? '' : ' notranslate') + '" role="tab" aria-selected="' + (on ? 'true' : 'false') + '" data-gear="' + b[0] + '"' + (b[0] === 'all' ? '' : ' translate="no"') + '>' + esc(label) + '</button>';
-    }).join('');
-    var list = PRODUCTS.filter(function(p){ return p.cat === 'esim'; });
-    if (state.gear !== 'all') list = list.filter(function(p){ return siteKey(p) === state.gear; });
+    if (!gearGrid) return;
+    var list = PRODUCTS.filter(function(p){ return p.cat === 'esim' && siteKey(p) === 'amz'; });
     gearGrid.innerHTML = list.map(function(p){ return cardHTML(p, { media:'card-media-studio' }); }).join('');
-    updateTabSlider(gearTabs);
   }
 
   function renderTheme(cat){
@@ -2408,7 +2429,7 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
 
   /* ---------------- events ---------------- */
   document.addEventListener('click', function(e){
-    var el = e.target.closest ? e.target.closest('[data-lang],[data-goto],[data-cat],[data-product],[data-close],[data-coming],[data-travel],[data-kb],[data-gear],[data-promo],[data-home]') : null;
+    var el = e.target.closest ? e.target.closest('[data-lang],[data-goto],[data-cat],[data-product],[data-close],[data-coming],[data-travel],[data-kb],[data-promo],[data-home]') : null;
     if (!el) return;
 
     if (el.hasAttribute('data-lang')){
@@ -2468,14 +2489,6 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       for (var b=0;b<kbs.length;b++){ var onK = kbs[b] === el; kbs[b].classList.toggle('is-active', onK); kbs[b].setAttribute('aria-selected', onK ? 'true' : 'false'); }
       updateTabSlider(kbTabs);
       renderKbeauty();
-      return;
-    }
-    if (el.hasAttribute('data-gear')){
-      state.gear = el.getAttribute('data-gear');
-      var gs = gearTabs.querySelectorAll('[data-gear]');
-      for (var c=0;c<gs.length;c++){ var onG = gs[c] === el; gs[c].classList.toggle('is-active', onG); gs[c].setAttribute('aria-selected', onG ? 'true' : 'false'); }
-      updateTabSlider(gearTabs);
-      renderGear();
       return;
     }
   });
