@@ -3,7 +3,7 @@
 > SEOUL PICK（ソウルピック）is a multilingual editorial select shop for Korea travel & K-beauty: flights and hotels (Trip.com), tours and transit passes (Klook), Korea eSIM (Saily / Airalo), the WOWPASS prepaid card, Olive Young Global K-beauty picks, and Amazon travel gear. Curated in 5 languages: 日本語 (default), English, 繁體中文, Français, Deutsch. No prices are stored here — prices, stock and terms are confirmed on each official site.
 
 - Site: https://songjohnhawk.github.io/seoul-pick/
-- Last updated: 2026-12-19
+- Last updated: 2026-12-23
 - Languages: ja (default), en, zh-TW, fr, de — one URL; the header language bar switches language
 - Owner: SEOUL PICK Editorial · https://github.com/SongJohnhawk/seoul-pick
 - Affiliate disclosure: 本ページにはアフィリエイト広告が含まれます。As an Amazon Associate, we earn from qualifying purchases.
@@ -40,6 +40,7 @@
 - WOWPASS combines currency exchange and T-money; pick up at Incheon Airport or Myeongdong Station.
 - Saily Korea eSIM activates after landing by scanning one QR code.
 - Olive Young Global ships K-beauty bestsellers from Korea to 60+ countries — excluding the 50 U.S. states and D.C. (U.S. shoppers use us.oliveyoung.com); all 8 picks (Anua, JUNGSAEMMOOL, Centellian24, MEDIHEAL, celimax, Dr. Althea, medicube, VT) can be shipped to every destination in its shipping-location list (checked 2026-12-19; celimax and Dr. Althea re-checked 2026-12-21).
+- Language-split K-beauty links (checked 2026-12-23): the English (EN) view links the 8 K-beauty picks to verified Amazon US listings (`maisonseoulbe-20`, official brand store or Amazon fulfillment) where an exact match exists; Japanese, Traditional Chinese, French and German views keep the Olive Young Global links (`HANDLERONE86`).
 - Elysian Gangchon ski day tour is about 1 hour by bus from Seoul and includes gear.
 - Jeonju Hanok Village hanbok rental is 2 hours with hair styling.
 - Busan Centum City Spa Land tickets are 4-hour entries, next to Haeundae.

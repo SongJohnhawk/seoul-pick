@@ -3,14 +3,14 @@
 > SEOUL PICK（ソウルピック）は、韓国トラベル＆K-ビューティの編集部セレクトショップ。ソウル旅行の航空券・ホテル・eSIM・WOWPASS交通カード、オリーブヤングの韓国コスメ、冬のソウル・スキーツアーを公式提携リンクで厳選して紹介します（日本語・English・繁體中文・Français・Deutsch）。
 
 - URL: https://songjohnhawk.github.io/seoul-pick/
-- Last updated: 2026-12-19
+- Last updated: 2026-12-23
 - Languages: 日本語 / English / 繁體中文 / Français / Deutsch
 
 ## 旅の準備ガイド＆よくある質問
 
 SEOUL PICK（ソウルピック）は、日本から一番近い海外・韓国ソウルを楽しむための旅とK-ビューティの編集部セレクトショップです。航空券・ホテル・eSIM・交通カードから、オリーブヤングで買えるコスメ、冬のソウル・スキーツアーまで、公式の提携リンクで厳選して紹介しています。
 
-最終更新: 2026年12月21日 ・ 編集: SEOUL PICK 編集部 ・ 対応言語: 日本語 / English / 繁體中文 / Français / Deutsch
+最終更新: 2026年12月23日 ・ 編集: SEOUL PICK 編集部 ・ 対応言語: 日本語 / English / 繁體中文 / Français / Deutsch
 
 ### 選定基準（編集部の3つのルール）
 
@@ -27,80 +27,96 @@ SEOUL PICK（ソウルピック）は、日本から一番近い海外・韓国�
 - Offer / badge: 2本セット
 - Why we picked it (ja): PDRN・ヒアルロン酸・コラーゲンをカプセルに。うるおいとツヤを、朝晩のケアに。
 - Why we picked it (en): PDRN, hyaluronic acid and collagen in smart capsules — deep moisture and a healthy glow, morning and night.
-- Official partner link: https://global.oliveyoung.com/if/rd?su=VXQMO8VE
+- Official partner links:
+  - default: https://global.oliveyoung.com/if/rd?su=VXQMO8VE
+  - en: https://www.amazon.com/dp/B0DLB58CWR?tag=maisonseoulbe-20
 - Listed site: Olive Young Global
 - Shipping (ja): 配送：韓国から60か国以上（米国50州・DCを除く）
-- Shipping (en): Ships to: 60+ countries from Korea (excl. U.S.)
+- Shipping (en): Ships to: U.S. via Amazon.com (ships from Amazon)
 
 ### JUNGSAEMMOOL スキン ヌーダー クッション（JUNGSAEMMOOL Essential Skin Nuder Cushion）
 - Category: K-Beauty — オリーブヤング 公式
 - Offer / badge: リフィル付き
 - Why we picked it (ja): オリーブヤング アワードのクッション1位。軽くて密着、内側からツヤめく素肌感が続く。
 - Why we picked it (en): Olive Young Awards’ No.1 cushion — light, seamless, with a lit-from-within glow that lasts.
-- Official partner link: https://global.oliveyoung.com/if/rd?su=H8E1O0PB
+- Official partner links:
+  - default: https://global.oliveyoung.com/if/rd?su=H8E1O0PB
+  - en: https://www.amazon.com/dp/B0GL8SKDBN?tag=maisonseoulbe-20
 - Listed site: Olive Young Global
 - Shipping (ja): 配送：韓国から60か国以上（米国50州・DCを除く）
-- Shipping (en): Ships to: 60+ countries from Korea (excl. U.S.)
+- Shipping (en): Ships to: U.S. via Amazon.com (ships from Amazon)
 
 ### Centellian24 マデカクリーム タイムリバース（Centellian24 Madeca Cream Time Reverse）
 - Category: K-Beauty — オリーブヤング 公式
 - Offer / badge: 2個セット
 - Why we picked it (ja): マデカソサイドのうるおいで、揺らいだ肌をやさしくケア。敏感肌のためのリペアクリーム。
 - Why we picked it (en): Madecassoside-rich care for sensitive skin — a soothing cream that calms and helps skin recover.
-- Official partner link: https://global.oliveyoung.com/if/rd?su=KU8DX6TA
+- Official partner links:
+  - default: https://global.oliveyoung.com/if/rd?su=KU8DX6TA
+  - en: https://www.amazon.com/dp/B0GDQWJ658?tag=maisonseoulbe-20
 - Listed site: Olive Young Global
 - Shipping (ja): 配送：韓国から60か国以上（米国50州・DCを除く）
-- Shipping (en): Ships to: 60+ countries from Korea (excl. U.S.)
+- Shipping (en): Ships to: U.S. via Amazon.com (ships from Amazon)
 
-### メディヒール エッセンシャル マスク 10+1枚セット（MEDIHEAL Essential Mask Sheet 10+1 Set）
+### メディヒール エッセンシャル マスク 10+1枚セット（MEDIHEAL Madecassoside Essential Mask 10ea）
 - Category: K-Beauty — オリーブヤング 公式
 - Offer / badge: 10+1枚
 - Why we picked it (ja): グローバルでいちばん売れるシートマスク。乾燥が気になる日に、うるおいを10+1枚で。
-- Why we picked it (en): The global No.1 sheet mask — a daily dose of moisture, with one extra sheet in the set.
-- Official partner link: https://global.oliveyoung.com/if/rd?su=QQ7KVGC2
+- Why we picked it (en): The global No.1 sheet mask — a daily dose of moisture in a 10-sheet pack.
+- Official partner links:
+  - default: https://global.oliveyoung.com/if/rd?su=QQ7KVGC2
+  - en: https://www.amazon.com/dp/B0DJ1D917P?tag=maisonseoulbe-20
 - Listed site: Olive Young Global
 - Shipping (ja): 配送：韓国から60か国以上（米国50州・DCを除く）
-- Shipping (en): Ships to: 60+ countries from Korea (excl. U.S.)
+- Shipping (en): Ships to: U.S. via Amazon.com (ships from Amazon)
 
 ### celimax ザ・ヴィータA レチナールショット ブースター（celimax The Vita A Retinal Shot Booster）
 - Category: K-Beauty — オリーブヤング 公式
 - Offer / badge: レチナール美容液
 - Why we picked it (ja): 日本でも人気上位のレチナール美容液。レチナール・マトリキシル・パンテノール配合で、毛穴まわりのキメとハリをケアする15mlセット。
-- Why we picked it (en): A Japan top-ranked retinal serum with retinal, Matrixyl and panthenol — refines the look of pores and skin texture, and helps firm the skin. 15 ml set.
-- Official partner link: https://global.oliveyoung.com/if/rd?su=8BLTZ5K2
+- Why we picked it (en): A Japan top-ranked retinal serum with retinal, Matrixyl and panthenol — refines the look of pores and skin texture, and helps firm the skin. 15 ml bottle.
+- Official partner links:
+  - default: https://global.oliveyoung.com/if/rd?su=8BLTZ5K2
+  - en: https://www.amazon.com/dp/B0DK4Y2YP3?tag=maisonseoulbe-20
 - Listed site: Olive Young Global
 - Shipping (ja): 配送：韓国から60か国以上（米国50州・DCを除く）
-- Shipping (en): Ships to: 60+ countries from Korea (excl. U.S.)
+- Shipping (en): Ships to: U.S. via Amazon.com (ships from Amazon)
 
-### Dr. Althea 345 リリーフクリーム 2本セット（Dr. Althea 345 Relief Cream Set）
+### Dr. Althea 345 リリーフクリーム 2本セット（Dr. Althea 345 Relief Cream 2-Pack）
 - Category: K-Beauty — オリーブヤング 公式
 - Offer / badge: 2本＋美容液付き
 - Why we picked it (ja): 2026オリーブヤングアワード受賞。ナイアシンアミド・セラミド・カマシアエキスで、乾燥や赤みが気になる肌をしっとり落ち着かせる鎮静クリーム。50ml×2＋美容液15ml付き。
-- Why we picked it (en): A 2026 Olive Young Awards winner — niacinamide, ceramide and Camassia extract soothe and moisturise skin stressed by dryness or redness. Two 50 ml tubes plus a 15 ml serum.
-- Official partner link: https://global.oliveyoung.com/if/rd?su=S1KIJVJQ
+- Why we picked it (en): A 2026 Olive Young Awards winner — niacinamide, ceramide and Camassia extract soothe and moisturise skin stressed by dryness or redness. Two 50 ml tubes.
+- Official partner links:
+  - default: https://global.oliveyoung.com/if/rd?su=S1KIJVJQ
+  - en: https://www.amazon.com/dp/B0FMDRCHXV?tag=maisonseoulbe-20
 - Listed site: Olive Young Global
 - Shipping (ja): 配送：韓国から60か国以上（米国50州・DCを除く）
-- Shipping (en): Ships to: 60+ countries from Korea (excl. U.S.)
+- Shipping (en): Ships to: U.S. via Amazon.com (ships from Amazon)
 
 ### medicube AGE-R ブースター プロ ミニ プラス（medicube AGE-R Booster Pro Mini Plus）
 - Category: K-Beauty — オリーブヤング 公式
 - Offer / badge: ベストセラー・2色
 - Why we picked it (ja): AGE-Rシリーズのベストセラー、コンパクトなミニプラス。手に取りやすいサイズで、毎日のうるおいケアとツヤ肌習慣に。
 - Why we picked it (en): The compact bestseller from the AGE-R line — a handy mini device for a daily glow and hydration routine.
-- Official partner link: https://global.oliveyoung.com/if/rd?su=LN8VE2WY
+- Official partner links:
+  - default: https://global.oliveyoung.com/if/rd?su=LN8VE2WY
+  - en: https://www.amazon.com/dp/B0GCY2WFDV?tag=maisonseoulbe-20
 - Listed site: Olive Young Global
 - Shipping (ja): 配送：韓国から60か国以上（米国50州・DCを除く）
-- Shipping (en): Ships to: 60+ countries from Korea (excl. U.S.)
+- Shipping (en): Ships to: U.S. via Amazon.com (ships from Amazon)
 
-### VT PDRN エッセンス 100 30mL ダブルセット（VT PDRN Essence 100 30mL Double Set）
+### VT PDRN エッセンス 100 30mL ダブルセット（VT PDRN Essence 100 30 ml）
 - Category: K-Beauty — オリーブヤング 公式
 - Offer / badge: リードルショット付き
 - Why we picked it (ja): PDRNエッセンス100の30mLが2本と、リードルショット100のミニサイズ付き。うるおいとツヤを、朝晩のケアに。
-- Why we picked it (en): Two 30 mL bottles of PDRN Essence 100 plus a mini Reedle Shot 100 — a double set for daily moisture and a glassy glow.
-- Official partner link: https://global.oliveyoung.com/if/rd?su=CW8984NL
+- Why we picked it (en): A 30 mL bottle of PDRN Essence 100 — a daily essence for moisture and a glassy glow.
+- Official partner links:
+  - default: https://global.oliveyoung.com/if/rd?su=CW8984NL
+  - en: https://www.amazon.com/dp/B0CRKPZ9PQ?tag=maisonseoulbe-20
 - Listed site: Olive Young Global
 - Shipping (ja): 配送：韓国から60か国以上（米国50州・DCを除く）
-- Shipping (en): Ships to: 60+ countries from Korea (excl. U.S.)
+- Shipping (en): Ships to: U.S. via Amazon.com (ships from Amazon)
 
 ## ツアー＆パス — Klook
 

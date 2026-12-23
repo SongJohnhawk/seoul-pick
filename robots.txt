@@ -1,6 +1,6 @@
 # SEOUL PICK — https://songjohnhawk.github.io/seoul-pick/
 # Search engines and AI answer engines are welcome to crawl and cite this site.
-# Last updated: 2026-12-19
+# Last updated: 2026-12-23
 
 User-agent: *
 Allow: /
