@@ -70,8 +70,8 @@
  "@context": "https://schema.org",
  "@type": "ItemList",
  "@id": "https://songjohnhawk.github.io/seoul-pick/events/#festivals",
- "name": "SEOUL PICK Festival Calendar (37 festivals)",
- "numberOfItems": 37,
+ "name": "SEOUL PICK Festival Calendar (39 festivals)",
+ "numberOfItems": 39,
  "itemListElement": [
   {
    "@type": "ListItem",
@@ -479,6 +479,28 @@
     "image": "https://songjohnhawk.github.io/seoul-pick/events/img/times-square-ball.jpg",
     "url": "https://songjohnhawk.github.io/seoul-pick/events/?mode=outbound&lang=en#event-times-square-ball"
    }
+  },
+  {
+   "@type": "ListItem",
+   "position": 38,
+   "item": {
+    "@type": "Thing",
+    "name": "Cathay International Chinese New Year Night Parade",
+    "description": "Illuminated floats, lion dances and international troupes parade through Tsim Sha Tsui on Lunar New Year's night.",
+    "image": "https://songjohnhawk.github.io/seoul-pick/events/img/hongkong-cny-parade.jpg",
+    "url": "https://songjohnhawk.github.io/seoul-pick/events/?mode=outbound&lang=en#event-hongkong-cny-parade"
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 39,
+   "item": {
+    "@type": "Thing",
+    "name": "Hong Kong Chinese New Year Fireworks Display",
+    "description": "A huge Lunar New Year fireworks display over Victoria Harbour on the second night — best seen from the Tsim Sha Tsui promenade.",
+    "image": "https://songjohnhawk.github.io/seoul-pick/events/img/hongkong-cny-fireworks.jpg",
+    "url": "https://songjohnhawk.github.io/seoul-pick/events/?mode=outbound&lang=en#event-hongkong-cny-fireworks"
+   }
   }
  ]
 }
@@ -695,6 +717,7 @@ img{display:block;max-width:100%}
   <div class="wrap ev-foot__row">
     <p class="ev-foot__brand notranslate" translate="no">SEOUL PICK</p>
     <p class="ev-foot__note" id="evFootNote"></p>
+    <p class="ev-foot__note" style="margin-top:2px">Hong Kong photos: “Night Parade” by Michael Elleray (CC BY 2.0) · “Lunar New Year fireworks display in Hong Kong 2026” by TYC (CC BY-SA 4.0) · via Wikimedia Commons.</p>
     <div class="ev-foot__links">
       <a href="../" id="evFootHome">SEOUL PICK</a>
       <a href="../#guide" id="evFootGuide"></a>
@@ -740,19 +763,21 @@ img{display:block;max-width:100%}
 <li><a href="?mode=outbound&amp;lang=ko#event-paris-christmas-market">파리 샹젤리제 크리스마스 마켓 (Paris Champs-Élysées Christmas Market)</a> — 파리 · 2027.11.20 – 2028.1.3 / Paris · Nov 20, 2027 – Jan 3, 2028</li>
 <li><a href="?mode=outbound&amp;lang=ko#event-coachella">코첼라 밸리 뮤직 앤드 아츠 페스티벌 (Coachella Valley Music & Arts Festival)</a> — 인디오 · 캘리포니아 · 2027.4.9 – 18 / Indio, California · Apr 9 – 18, 2027</li>
 <li><a href="?mode=outbound&amp;lang=ko#event-ultra-miami">마이애미 울트라 뮤직 페스티벌 (Ultra Music Festival Miami)</a> — 마이애미 · 2027.3.26 – 28 / Miami · Mar 26 – 28, 2027</li>
-<li><a href="?mode=outbound&amp;lang=ko#event-times-square-ball">뉴욕 타임스스퀘어 볼드롭 (Times Square New Year’s Eve Ball Drop)</a> — 뉴욕 · 타임스스퀘어 · 2027.12.31 – 2028.1.1 / New York · Times Square · Dec 31, 2027 – Jan 1, 2028</li></ul></div></noscript>
+<li><a href="?mode=outbound&amp;lang=ko#event-times-square-ball">뉴욕 타임스스퀘어 볼드롭 (Times Square New Year’s Eve Ball Drop)</a> — 뉴욕 · 타임스스퀘어 · 2027.12.31 – 2028.1.1 / New York · Times Square · Dec 31, 2027 – Jan 1, 2028</li>
+<li><a href="?mode=outbound&amp;lang=ko#event-hongkong-cny-parade">홍콩 춘절 야간 퍼레이드 (국제 중국 신년 야간 퍼레이드) (Cathay International Chinese New Year Night Parade)</a> — 홍콩 · 침사추이 · 2027.2.6 / Hong Kong · Tsim Sha Tsui · Feb 6, 2027</li>
+<li><a href="?mode=outbound&amp;lang=ko#event-hongkong-cny-fireworks">홍콩 춘절 빅토리아하버 불꽃놀이 (Hong Kong Chinese New Year Fireworks Display)</a> — 홍콩 · 빅토리아하버 · 2027.2.7 / Hong Kong · Victoria Harbour · Feb 7, 2027</li></ul></div></noscript>
 
 <script>
 (function(){
   'use strict';
   var LANGS = ['en','ja','ko','zh-TW','fr','de'];
-  var REGION_ORDER = { inbound:['seoul','busan','jeju','region'], outbound:['japan','taiwan','europe','usa'] };
+  var REGION_ORDER = { inbound:['seoul','busan','jeju','region'], outbound:['japan','taiwan','hongkong','usa','europe'] };
   var UI = {
     en: {
       title:'Seasonal Festival Calendar', sub:'Curated cultural celebrations and bespoke travel arrangements across the year — Korea and beyond.',
       inTab:'To Korea', outTab:'From Korea',
       all:'All', regionLabel:'Region', monthLabel:'Month',
-      regions:{seoul:'Seoul', busan:'Busan', jeju:'Jeju', region:'Gangwon & regions', japan:'Japan', taiwan:'Taiwan', europe:'Europe', usa:'USA'},
+      regions:{seoul:'Seoul', busan:'Busan', jeju:'Jeju', region:'Gangwon & regions', japan:'Japan', taiwan:'Taiwan', hongkong:'Hong Kong', europe:'Europe', usa:'USA'},
       months:['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],
       seasons:{winter:'Winter', spring:'Spring', summer:'Summer', autumn:'Autumn'},
       dday:'D-{n}', live:'On now', ended:'Ended', tbc:'TBC',
@@ -769,7 +794,7 @@ img{display:block;max-width:100%}
       title:'季節のフェスティバルカレンダー', sub:'一年を通じて、韓国と世界各地の文化の祭りを月別・季節別に。旅の手配は公式パートナーで。',
       inTab:'韓国へ', outTab:'韓国から',
       all:'すべて', regionLabel:'地域', monthLabel:'月',
-      regions:{seoul:'ソウル', busan:'釜山', jeju:'済州', region:'江原・地方', japan:'日本', taiwan:'台湾', europe:'ヨーロッパ', usa:'アメリカ'},
+      regions:{seoul:'ソウル', busan:'釜山', jeju:'済州', region:'江原・地方', japan:'日本', taiwan:'台湾', hongkong:'香港', europe:'ヨーロッパ', usa:'アメリカ'},
       months:['1月','2月','3月','4月','5月','6月','7月','8月','9月','10月','11月','12月'],
       seasons:{winter:'冬', spring:'春', summer:'夏', autumn:'秋'},
       dday:'あと{n}日', live:'開催中', ended:'終了', tbc:'予定',
@@ -786,7 +811,7 @@ img{display:block;max-width:100%}
       title:'계절별 축제 캘린더', sub:'월별·시즌별로 모은 국내 축제와 한국에서 떠나는 해외 축제 여행. 항공·숙소·투어·eSIM은 공식 제휴 링크로 바로.',
       inTab:'해외→한국', outTab:'한국→해외',
       all:'전체', regionLabel:'지역', monthLabel:'월',
-      regions:{seoul:'서울', busan:'부산', jeju:'제주', region:'강원·지방', japan:'일본', taiwan:'대만', europe:'유럽', usa:'미국'},
+      regions:{seoul:'서울', busan:'부산', jeju:'제주', region:'강원·지방', japan:'일본', taiwan:'대만', hongkong:'홍콩', europe:'유럽', usa:'미국'},
       months:['1월','2월','3월','4월','5월','6월','7월','8월','9월','10월','11월','12월'],
       seasons:{winter:'겨울', spring:'봄', summer:'여름', autumn:'가을'},
       dday:'D-{n}', live:'진행 중', ended:'종료', tbc:'예정',
@@ -803,7 +828,7 @@ img{display:block;max-width:100%}
       title:'季節節慶日曆', sub:'按月與季節整理韓國及海外節慶，機票、住宿、行程與 eSIM 都以官方合作連結直接前往。',
       inTab:'前往韓國', outTab:'從韓國出發',
       all:'全部', regionLabel:'地區', monthLabel:'月份',
-      regions:{seoul:'首爾', busan:'釜山', jeju:'濟州', region:'江原・地方', japan:'日本', taiwan:'台灣', europe:'歐洲', usa:'美國'},
+      regions:{seoul:'首爾', busan:'釜山', jeju:'濟州', region:'江原・地方', japan:'日本', taiwan:'台灣', hongkong:'香港', europe:'歐洲', usa:'美國'},
       months:['1月','2月','3月','4月','5月','6月','7月','8月','9月','10月','11月','12月'],
       seasons:{winter:'冬季', spring:'春季', summer:'夏季', autumn:'秋季'},
       dday:'倒數{n}天', live:'進行中', ended:'已結束', tbc:'預計',
@@ -820,7 +845,7 @@ img{display:block;max-width:100%}
       title:'Calendrier des festivals', sub:'Les fêtes et festivals à travers l’année, mois par mois et saison par saison — en Corée et au-delà.',
       inTab:'Vers la Corée', outTab:'Depuis la Corée',
       all:'Tout', regionLabel:'Région', monthLabel:'Mois',
-      regions:{seoul:'Séoul', busan:'Busan', jeju:'Jeju', region:'Gangwon & régions', japan:'Japon', taiwan:'Taïwan', europe:'Europe', usa:'États-Unis'},
+      regions:{seoul:'Séoul', busan:'Busan', jeju:'Jeju', region:'Gangwon & régions', japan:'Japon', taiwan:'Taïwan', hongkong:'Hong Kong', europe:'Europe', usa:'États-Unis'},
       months:['Janv.','Févr.','Mars','Avr.','Mai','Juin','Juil.','Août','Sept.','Oct.','Nov.','Déc.'],
       seasons:{winter:'Hiver', spring:'Printemps', summer:'Été', autumn:'Automne'},
       dday:'J-{n}', live:'En cours', ended:'Terminé', tbc:'Prévu',
@@ -837,7 +862,7 @@ img{display:block;max-width:100%}
       title:'Festival-Kalender', sub:'Feste und Festivals im Jahresverlauf, nach Monat und Jahreszeit — in Korea und weltweit.',
       inTab:'Nach Korea', outTab:'Ab Korea',
       all:'Alle', regionLabel:'Region', monthLabel:'Monat',
-      regions:{seoul:'Seoul', busan:'Busan', jeju:'Jeju', region:'Gangwon & Regionen', japan:'Japan', taiwan:'Taiwan', europe:'Europa', usa:'USA'},
+      regions:{seoul:'Seoul', busan:'Busan', jeju:'Jeju', region:'Gangwon & Regionen', japan:'Japan', taiwan:'Taiwan', hongkong:'Hongkong', europe:'Europa', usa:'USA'},
       months:['Jan','Feb','März','Apr','Mai','Juni','Juli','Aug','Sep','Okt','Nov','Dez'],
       seasons:{winter:'Winter', spring:'Frühling', summer:'Sommer', autumn:'Herbst'},
       dday:'noch {n} Tage', live:'Läuft', ended:'Beendet', tbc:'Geplant',

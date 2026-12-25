@@ -1203,6 +1203,51 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
     transform:none !important;opacity:1 !important;clip-path:none !important;
   }
 }
+
+/* ---------------- 2026-12-26: Outbound (ko) travel split + stay regions ---------------- */
+.stay-region-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px}
+@media (min-width:761px){ .stay-region-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:20px} }
+.stay-region-card{display:flex;flex-direction:column;min-width:0;border:1px solid var(--rule);padding:14px 14px 12px;background:#fff}
+.stay-region-name{font-family:var(--font-serif);font-size:20px;line-height:1.15;font-weight:400;letter-spacing:-0.3px}
+@media (min-width:761px){ .stay-region-name{font-size:23px} }
+.stay-region-sub{margin-top:4px;font-family:var(--font-sans);font-size:11px;line-height:1.45;color:#666}
+@media (min-width:761px){ .stay-region-sub{font-size:12px} }
+.stay-region-cities{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.stay-city-link{display:inline-flex;align-items:center;min-height:32px;padding:0 10px;border:1px solid var(--rule);font-family:var(--font-sans);font-size:12px;line-height:1;color:var(--ink);text-decoration:none;background:#fff;transition:border-color 160ms ease,background-color 160ms ease}
+.stay-city-link:hover,.stay-city-link:focus-visible{border-color:var(--ink);background:#f6f4f1}
+.stay-region-all{margin-top:12px;display:inline-flex;align-items:center;gap:4px;font-family:var(--font-sans);font-size:11.5px;color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.ko-flight-lead{margin-top:8px;font-family:var(--font-sans);font-size:11.5px;line-height:1.55;color:#555}
+@media (min-width:761px){ .ko-flight-lead{font-size:13px} }
+.badge-naver{background-color:#03C75A;color:var(--ink-white);font-family:var(--font-sans);font-size:8px;font-weight:700;letter-spacing:-0.2px}
+/* ---------------- Festival slider: centered frame + cinematic hover (Ken Burns) ---------------- */
+.fest-frame{margin-left:auto;margin-right:auto}
+.fest-slide-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1);transform-origin:50% 50%;will-change:transform}
+.fest-frame.is-playing .fest-slide.is-active .fest-slide-img{animation:festKenA 12s ease-in-out infinite alternate}
+.fest-frame.is-playing .fest-slide.is-active:nth-child(2) .fest-slide-img{animation-name:festKenB}
+.fest-frame.is-playing .fest-slide.is-active:nth-child(3) .fest-slide-img{animation-name:festKenC}
+.fest-frame.is-playing .fest-slide.is-active:nth-child(4) .fest-slide-img{animation-name:festKenD}
+.fest-frame.is-playing .fest-slide.is-active:nth-child(5) .fest-slide-img{animation-name:festKenE}
+@keyframes festKenA{0%{transform:scale(1) translate(0,0)}100%{transform:scale(1.12) translate(-2.2%,-1.5%)}}
+@keyframes festKenB{0%{transform:scale(1.1) translate(2%,1%)}100%{transform:scale(1) translate(0,0)}}
+@keyframes festKenC{0%{transform:scale(1.02) translate(-2%,1.5%)}100%{transform:scale(1.13) translate(2%,-1.5%)}}
+@keyframes festKenD{0%{transform:scale(1.12) translate(1.5%,-1.5%)}100%{transform:scale(1) translate(-1.5%,1.5%)}}
+@keyframes festKenE{0%{transform:scale(1.04) translate(0,1.8%)}100%{transform:scale(1.12) translate(0,-1.8%)}}
+.fest-sheen{position:absolute;inset:0;z-index:2;pointer-events:none;opacity:0;background:linear-gradient(115deg,rgba(255,244,214,0) 32%,rgba(255,246,220,.16) 47%,rgba(201,169,110,.10) 55%,rgba(255,244,214,0) 70%);background-size:220% 100%;background-position:120% 0;transition:opacity 300ms ease}
+.fest-frame.is-playing .fest-slide.is-active .fest-sheen{opacity:1;animation:festSheen 7s ease-in-out infinite}
+@keyframes festSheen{0%{background-position:130% 0}60%,100%{background-position:-70% 0}}
+.fest-frame.is-playing::after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;box-shadow:inset 0 0 90px 10px rgba(8,18,13,.42)}
+.fest-progress{position:absolute;left:0;right:0;bottom:0;z-index:4;height:2px;background:rgba(201,169,110,.22);opacity:0;transition:opacity 260ms ease;pointer-events:none}
+.fest-frame.is-playing .fest-progress{opacity:1}
+.fest-progress i{display:block;height:100%;width:100%;background:linear-gradient(90deg,#C9A96E,#F3E2B6);transform:scaleX(0);transform-origin:left center}
+.fest-frame.is-playing .fest-progress i{animation:festBar 12s linear forwards}
+@keyframes festBar{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.fest-slide-region{display:block;margin-bottom:4px;font-family:var(--font-sans);font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#C9A96E}
+@media (min-width:761px){ .fest-slide-region{font-size:12px} }
+@media (prefers-reduced-motion:reduce){
+  .fest-frame.is-playing .fest-slide.is-active .fest-slide-img,
+  .fest-frame.is-playing .fest-slide.is-active .fest-sheen,
+  .fest-frame.is-playing .fest-progress i{animation:none !important}
+}
 </style>
 </head>
 <body>
@@ -1308,6 +1353,7 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
             <div class="fest-slides" id="festSlides"></div>
             <button type="button" class="fest-nav fest-prev" id="festPrev" aria-label="Previous festival">&#8249;</button>
             <button type="button" class="fest-nav fest-next" id="festNext" aria-label="Next festival">&#8250;</button>
+            <div class="fest-progress" aria-hidden="true"><i></i></div>
           </div>
           <div class="fest-dots" id="festDots" role="group" aria-label="Festival slides"></div>
         </div>
@@ -1359,6 +1405,7 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       <div class="container">
         <p class="section-label" data-i18n="travelLabel"></p>
         <div class="section-hairline" aria-hidden="true"></div>
+        <div id="travelInbound">
         <div class="section-heading-row">
           <h2 class="section-heading" id="travelTitle" data-i18n="travelTitle"></h2>
           <div class="tab-bar" id="travelTabs" role="tablist" aria-label="Travel categories" data-slider-group="travel">
@@ -1369,6 +1416,20 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
           </div>
         </div>
         <ul class="cards-grid-4" id="travelGrid" role="list"></ul>
+        </div>
+        <div id="travelKo" hidden>
+          <div class="section-heading-row">
+            <h2 class="section-heading" id="travelKoFlightsTitle" data-i18n="travelKoFlightsTitle"></h2>
+          </div>
+          <p class="ko-flight-lead" data-i18n="travelKoFlightsLead"></p>
+          <ul class="cards-grid-4" id="koFlightGrid" role="list"></ul>
+          <div class="section-hairline" aria-hidden="true" style="margin-top:38px"></div>
+          <div class="section-heading-row">
+            <h2 class="section-heading" id="travelKoStaysTitle" data-i18n="travelKoStaysTitle"></h2>
+          </div>
+          <p class="ko-flight-lead" data-i18n="travelKoStaysLead"></p>
+          <ul class="stay-region-grid" id="koStayGrid" role="list"></ul>
+        </div>
       </div>
     </section>
 
@@ -1397,7 +1458,7 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
     </section>
 
     <!-- Centellian24 Banner -->
-    <section class="banner-section" aria-label="Centellian24 feature">
+    <section class="banner-section" id="bannerSection" aria-label="Centellian24 feature">
       <div class="container">
         <div class="section-hairline" aria-hidden="true"></div>
         <div class="banner-box" id="bannerBox">
@@ -1433,7 +1494,7 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
             </svg>
             <span data-i18n="promoShip"></span>
           </span>
-          <span class="promo-code-wrap">
+          <span class="promo-code-wrap" id="promoCodeWrap">
             <span data-i18n="promoLabel"></span>
             <button type="button" class="promo-code-btn notranslate" translate="no" id="promoCodeBtn" data-promo="HANDLERONE86">HANDLERONE86</button>
           </span>
@@ -1532,9 +1593,9 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
         <h2 class="shipping-heading" id="shippingHeading" data-i18n="shipTitle"></h2>
         <p class="shipping-lead" data-i18n="shipLead"></p>
         <ul class="shipping-list">
-          <li><strong>Olive Young Global</strong><span data-i18n="shipOY"></span></li>
-          <li><strong>Amazon</strong><span data-i18n="shipAmz"></span></li>
-          <li><strong>Trip.com · Klook · Saily</strong><span data-i18n="shipDigital"></span></li>
+          <li><strong id="shipNameOY">Olive Young Global</strong><span data-i18n="shipOY"></span></li>
+          <li id="shipLiAmz"><strong>Amazon</strong><span data-i18n="shipAmz"></span></li>
+          <li><strong id="shipNameDigital">Trip.com · Klook · Saily</strong><span data-i18n="shipDigital"></span></li>
         </ul>
         <a class="shipping-link u-link" href="#guide" data-i18n="shipMore"></a>
       </div>
@@ -1661,7 +1722,7 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
     {id:'all', label:'All', ko:'전체'},
     {id:'kbeauty', label:'K-Beauty', ko:'K-뷰티'},
     {id:'tours', label:'Tours & Pass', ko:'투어 & 패스'},
-    {id:'flights', label:'Flights & Stay', ko:'항공권 · 숙소'},
+    {id:'flights', label:'Flights & Stay', ko:'항공권 · 숙박'},
     {id:'esim', label:'eSIM & Gear', ko:'eSIM · 여행용품'}
   ];
 
@@ -1674,27 +1735,27 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
     },
     kbeauty: {
       cover:'assets/kbeauty-4.jpg', tileImg:'assets/cat-kbeauty.jpg',
-      title:{ja:'オリヤン K-ビューティ\nベスト', en:'Olive Young K-Beauty Best', 'zh-TW':'Olive Young K-Beauty 必買', fr:'Le meilleur K-Beauty d’Olive Young', de:'Olive Young K-Beauty Best', ko:'올리브영 K-뷰티\n베스트'},
-      tile:{ja:'オリヤン\nK-ビューティ', en:'Olive Young\nK-Beauty Best', 'zh-TW':'Olive Young\nK-Beauty 必買', fr:'K-Beauty\nOlive Young', de:'Olive Young\nK-Beauty Best', ko:'올리브영\nK-뷰티'},
-      desc:{ja:'韓国でいま売れているスキンケアと\nメイクを、編集部の目で厳選。', en:'The skincare and makeup flying off Korean shelves right now — hand-picked by our editors.', 'zh-TW':'嚴選韓國現在最熱賣的保養與彩妝。', fr:'Les soins et le maquillage qui s’arrachent en Corée, choisis par la rédaction.', de:'Pflege und Make-up, die in Korea gerade weggehen – von unserer Redaktion ausgewählt.', ko:'한국에서 지금 가장 잘 팔리는 스킨케어와\n메이크업을 편집부가 엄선했습니다.'}
+      title:{ja:'オリヤン K-ビューティ\nベスト', en:'K-Beauty Best on\nAmazon US', 'zh-TW':'Olive Young K-Beauty 必買', fr:'Le meilleur K-Beauty\nsur Amazon US', de:'K-Beauty Best\nauf Amazon US', ko:'네이버 브랜드 커넥트\nK-뷰티 베스트'},
+      tile:{ja:'オリヤン\nK-ビューティ', en:'K-Beauty\nBest', 'zh-TW':'Olive Young\nK-Beauty 必買', fr:'K-Beauty\nAmazon US', de:'K-Beauty\nAmazon US', ko:'네이버\nK-뷰티'},
+      desc:{ja:'韓国でいま売れているスキンケアと\nメイクを、編集部の目で厳選。', en:'The skincare and makeup flying off Korean shelves right now — hand-picked by our editors.', 'zh-TW':'嚴選韓國現在最熱賣的保養與彩妝。', fr:'Les soins et le maquillage qui s’arrachent en Corée, choisis par la rédaction.', de:'Pflege und Make-up, die in Korea gerade weggehen – von unserer Redaktion ausgewählt.', ko:'네이버 브랜드 커넥트에서 지금 가장 잘 팔리는\nK-뷰티를 편집부가 엄선했습니다.'}
     },
     tours: {
       cover:'assets/seoul-winter.jpg', tileImg:'assets/seoul-winter.jpg',
-      title:{ja:'冬のソウル・スキー＆\nツアー', en:'Winter Seoul, Ski & Tours', 'zh-TW':'冬日首爾・滑雪＆行程', fr:'Séoul en hiver, ski & excursions', de:'Winter in Seoul, Ski & Touren', ko:'겨울 서울·스키\n& 투어'},
-      tile:{ja:'冬のソウル・\nスキー', en:'Winter Seoul\n& Ski', 'zh-TW':'冬日首爾\n滑雪', fr:'Hiver à Séoul\n& ski', de:'Winter in Seoul\n& Ski', ko:'겨울 서울\n& 스키'},
-      desc:{ja:'ソウルの灯りから江原道の雪まで。冬だけの体験を集めました。', en:'From Seoul’s lights to the snow of Gangwon — winter-only experiences, gathered in one place.', 'zh-TW':'從首爾燈火到江原道的雪。收集只屬於冬天的體驗。', fr:'Des lumières de Séoul à la neige du Gangwon — les expériences réservées à l’hiver.', de:'Von Seouls Lichtern bis zum Schnee in Gangwon – Erlebnisse, die es nur im Winter gibt.', ko:'서울의 불빛에서 강원도의 눈까지. 겨울에만 즐길 수 있는 체험을 모았습니다.'}
+      title:{ja:'冬のソウル・スキー＆\nツアー', en:'Winter Seoul, Ski & Tours', 'zh-TW':'冬日首爾・滑雪＆行程', fr:'Séoul en hiver, ski & excursions', de:'Winter in Seoul, Ski & Touren', ko:'해외 인기 투어\n& 패스'},
+      tile:{ja:'冬のソウル・\nスキー', en:'Winter Seoul\n& Ski', 'zh-TW':'冬日首爾\n滑雪', fr:'Hiver à Séoul\n& ski', de:'Winter in Seoul\n& Ski', ko:'해외 투어\n& 패스'},
+      desc:{ja:'ソウルの灯りから江原道の雪まで。冬だけの体験を集めました。', en:'From Seoul’s lights to the snow of Gangwon — winter-only experiences, gathered in one place.', 'zh-TW':'從首爾燈火到江原道的雪。收集只屬於冬天的體驗。', fr:'Des lumières de Séoul à la neige du Gangwon — les expériences réservées à l’hiver.', de:'Von Seouls Lichtern bis zum Schnee in Gangwon – Erlebnisse, die es nur im Winter gibt.', ko:'일본·대만의 인기 액티비티와 교통 패스를 Klook에서 한국어로 예약하세요.'}
     },
     flights: {
       cover:'assets/hotel-myeongdong.jpg', tileImg:'assets/flight.jpg',
-      title:{ja:'航空券・ホテル・\n交通パス', en:'Flights, Hotels & Transit', 'zh-TW':'機票・住宿・交通卡', fr:'Vols, hôtels & transports', de:'Flüge, Hotels & Verkehr', ko:'항공권·호텔·\n교통패스'},
-      tile:{ja:'航空券・eSIM・交通パス', en:'Flights, eSIM\n& Transit', 'zh-TW':'機票・eSIM・交通卡', fr:'Vols, eSIM\n& transports', de:'Flüge, eSIM\n& Verkehr', ko:'항공권·eSIM\n& 교통패스'},
-      desc:{ja:'日本から一番近い海外、韓国へ。移動と滞在の「ちょうどいい」を比較。', en:'Korea is the closest trip abroad from Japan. Compare the just-right flight and stay.', 'zh-TW':'韓國是離日本最近的海外。比較移動與住宿的「剛剛好」。', fr:'La Corée, à deux heures de vol. Comparez le bon vol et le bon séjour.', de:'Korea liegt so nah wie kein anderes Land. Flug und Aufenthalt einfach vergleichen.', ko:'한국 여행의 이동과 숙박을 한곳에서 비교. 항공권부터 호텔까지.'}
+      title:{ja:'航空券・ホテル・\n交通パス', en:'Flights, Hotels & Transit', 'zh-TW':'機票・住宿・交通卡', fr:'Vols, hôtels & transports', de:'Flüge, Hotels & Verkehr', ko:'해외 항공권\n& 숙박'},
+      tile:{ja:'航空券・eSIM・交通パス', en:'Flights, eSIM\n& Transit', 'zh-TW':'機票・eSIM・交通卡', fr:'Vols, eSIM\n& transports', de:'Flüge, eSIM\n& Verkehr', ko:'해외 항공권\n& 숙박'},
+      desc:{ja:'日本から一番近い海外、韓国へ。移動と滞在の「ちょうどいい」を比較。', en:'Korea is the closest trip abroad from Japan. Compare the just-right flight and stay.', 'zh-TW':'韓國是離日本最近的海外。比較移動與住宿的「剛剛好」。', fr:'La Corée, à deux heures de vol. Comparez le bon vol et le bon séjour.', de:'Korea liegt so nah wie kein anderes Land. Flug und Aufenthalt einfach vergleichen.', ko:'한국에서 출발하는 해외 항공권과 일본·대만·미주·유럽 숙박을 한곳에서 비교.'}
     },
     esim: {
       cover:'assets/wh-starter.jpg', tileImg:'assets/transit.jpg',
-      title:{ja:'ワーホリ2週間\nスターター', en:'Working Holiday 2-Week Starter', 'zh-TW':'打工度假兩週起步', fr:'PVT : les 2 premières semaines', de:'Work & Travel: die ersten 2 Wochen', ko:'워홀 2주\n스타터'},
-      tile:{ja:'ワーホリ 2週間\nスターター', en:'Working Holiday\nStarter Kit', 'zh-TW':'打工度假\n兩週起步', fr:'PVT : 2 premières\nsemaines', de:'Work & Travel\nStarter', ko:'워홀 2주\n스타터'},
-      desc:{ja:'着いた瞬間からつながる。eSIMと空港パスで、最初の2週間を軽やかに。', en:'Online the moment you land. An eSIM and an airport pass make the first two weeks light.', 'zh-TW':'落地就能上網。用eSIM與機場通行券，輕鬆展開最初的兩週。', fr:'Connecté dès l’atterrissage. Une eSIM et un pass aéroport pour des deux premières semaines légères.', de:'Vom ersten Moment an verbunden. Mit eSIM und Flughafen-Pass durch die ersten zwei Wochen.', ko:'도착하는 순간 연결된다. eSIM과 공항 교통카드로 첫 2주를 가볍게.'}
+      title:{ja:'ワーホリ2週間\nスターター', en:'Working Holiday 2-Week Starter', 'zh-TW':'打工度假兩週起步', fr:'PVT : les 2 premières semaines', de:'Work & Travel: die ersten 2 Wochen', ko:'해외 eSIM\n& 교통 패스'},
+      tile:{ja:'ワーホリ 2週間\nスターター', en:'Working Holiday\nStarter Kit', 'zh-TW':'打工度假\n兩週起步', fr:'PVT : 2 premières\nsemaines', de:'Work & Travel\nStarter', ko:'해외 eSIM\n& 교통 패스'},
+      desc:{ja:'着いた瞬間からつながる。eSIMと空港パスで、最初の2週間を軽やかに。', en:'Online the moment you land. An eSIM and an airport pass make the first two weeks light.', 'zh-TW':'落地就能上網。用eSIM與機場通行券，輕鬆展開最初的兩週。', fr:'Connecté dès l’atterrissage. Une eSIM et un pass aéroport pour des deux premières semaines légères.', de:'Vom ersten Moment an verbunden. Mit eSIM und Flughafen-Pass durch die ersten zwei Wochen.', ko:'도착하는 순간 연결되는 해외 eSIM과 JR 패스 등 교통 패스.'}
     }
   };
 
@@ -1711,44 +1772,44 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
   var CAT_CLASS = {kbeauty:'is-rose', tours:'is-mint', flights:'is-sky', esim:'is-peach'};
 
   var PRODUCTS = [
-    {id:'kb-serum', kind:'shop', cat:'kbeauty', img:'assets/kbeauty-2.jpg', badge:{ja:'2本セット', en:'Single bottle · 30 ml', 'zh-TW':'雙瓶組', fr:'Lot de 2', de:'Doppelpack', ko:'2개입 세트'}, site:{ja:'Olive Young Global', en:'Amazon US', 'zh-TW':'Olive Young Global', fr:'Olive Young Global', de:'Olive Young Global', ko:'Olive Young Global'}, status:'live',
-      links:{default:'https://global.oliveyoung.com/if/rd?su=VXQMO8VE', en:'https://www.amazon.com/dp/B0DLB58CWR?tag=maisonseoulbe-20'},
-      shipping:{ja:'配送：韓国から60か国以上（米国50州・DCを除く）', en:'Ships to: U.S. via Amazon.com (ships from Amazon)', 'zh-TW':'配送：韓國寄送60多國（美國50州・DC除外）', fr:'Livraison : 60+ pays depuis la Corée (hors États-Unis)', de:'Versand: 60+ Länder aus Korea (ohne USA)', ko:'배송: 한국에서 60개국 이상으로 배송(미국 50개 주·DC 제외)'},
+    {id:'kb-serum', kind:'shop', cat:'kbeauty', img:'assets/kbeauty-2.jpg', badge:{ja:'2本セット', en:'Single bottle · 30 ml', 'zh-TW':'雙瓶組', fr:'Lot de 2', de:'Doppelpack', ko:'2개입 세트'}, site:{ja:'Olive Young Global', en:'Amazon US', 'zh-TW':'Olive Young Global', fr:'Amazon US', de:'Amazon US', ko:'Olive Young Global'}, status:'live',
+      links:{default:'https://global.oliveyoung.com/if/rd?su=VXQMO8VE', en:'https://www.amazon.com/dp/B0DLB58CWR?tag=maisonseoulbe-20', fr:'https://www.amazon.com/dp/B0DLB58CWR?tag=maisonseoulbe-20', de:'https://www.amazon.com/dp/B0DLB58CWR?tag=maisonseoulbe-20'},
+      shipping:{ja:'配送：韓国から60か国以上（米国50州・DCを除く）', en:'Ships to: U.S. via Amazon.com (ships from Amazon)', 'zh-TW':'配送：韓國寄送60多國（美國50州・DC除外）', fr:'Expédié par Amazon depuis les États-Unis (Amazon.com)', de:'Versand durch Amazon aus den USA (Amazon.com)', ko:'배송: 한국에서 60개국 이상으로 배송(미국 50개 주·DC 제외)'},
       title:{ja:'アヌア PDRN セラム\nヒアルロン酸カプセル100', en:'Anua PDRN Hyaluronic\nCapsule 100 Serum', 'zh-TW':'Anua PDRN 玻尿酸\n膠囊100精華', fr:'Anua PDRN Sérum\nHyaluronique Capsule 100', de:'Anua PDRN Hyaluron\nKapsel-100-Serum', ko:'아누아 PDRN 히알루론산\n캡슐 100 세럼'},
       reason:{ja:'PDRN・ヒアルロン酸・コラーゲンをカプセルに。うるおいとツヤを、朝晩のケアに。', en:'PDRN, hyaluronic acid and collagen in smart capsules — deep moisture and a healthy glow, morning and night.', 'zh-TW':'把 PDRN、玻尿酸與膠原蛋白包進智慧膠囊。早晚補水，養出健康光澤。', fr:'PDRN, acide hyaluronique et collagène en capsules intelligentes — hydratation profonde et éclat sain, matin et soir.', de:'PDRN, Hyaluronsäure und Kollagen in smarten Kapseln – tiefe Feuchtigkeit und gesunder Glow, morgens und abends.', ko:'PDRN·히알루론산·콜라겐을 스마트 캡슐에. 아침저녁 케어로 깊은 수분과 건강한 윤기를.'}},
-    {id:'kb-cushion', kind:'shop', cat:'kbeauty', img:'assets/kbeauty-3.jpg', badge:{ja:'リフィル付き', en:'Refill included · gift set', 'zh-TW':'附補充蕊', fr:'Recharge incluse', de:'Refill inkl.', ko:'리필 포함'}, site:{ja:'Olive Young Global', en:'Amazon US', 'zh-TW':'Olive Young Global', fr:'Olive Young Global', de:'Olive Young Global', ko:'Olive Young Global'}, status:'live',
-      links:{default:'https://global.oliveyoung.com/if/rd?su=H8E1O0PB', en:'https://www.amazon.com/dp/B0GL8SKDBN?tag=maisonseoulbe-20'},
-      shipping:{ja:'配送：韓国から60か国以上（米国50州・DCを除く）', en:'Ships to: U.S. via Amazon.com (ships from Amazon)', 'zh-TW':'配送：韓國寄送60多國（美國50州・DC除外）', fr:'Livraison : 60+ pays depuis la Corée (hors États-Unis)', de:'Versand: 60+ Länder aus Korea (ohne USA)', ko:'배송: 한국에서 60개국 이상으로 배송(미국 50개 주·DC 제외)'},
+    {id:'kb-cushion', kind:'shop', cat:'kbeauty', img:'assets/kbeauty-3.jpg', badge:{ja:'リフィル付き', en:'Refill included · gift set', 'zh-TW':'附補充蕊', fr:'Recharge incluse', de:'Refill inkl.', ko:'리필 포함'}, site:{ja:'Olive Young Global', en:'Amazon US', 'zh-TW':'Olive Young Global', fr:'Amazon US', de:'Amazon US', ko:'Olive Young Global'}, status:'live',
+      links:{default:'https://global.oliveyoung.com/if/rd?su=H8E1O0PB', en:'https://www.amazon.com/dp/B0GL8SKDBN?tag=maisonseoulbe-20', fr:'https://www.amazon.com/dp/B0GL8SKDBN?tag=maisonseoulbe-20', de:'https://www.amazon.com/dp/B0GL8SKDBN?tag=maisonseoulbe-20'},
+      shipping:{ja:'配送：韓国から60か国以上（米国50州・DCを除く）', en:'Ships to: U.S. via Amazon.com (ships from Amazon)', 'zh-TW':'配送：韓國寄送60多國（美國50州・DC除外）', fr:'Expédié par Amazon depuis les États-Unis (Amazon.com)', de:'Versand durch Amazon aus den USA (Amazon.com)', ko:'배송: 한국에서 60개국 이상으로 배송(미국 50개 주·DC 제외)'},
       title:{ja:'JUNGSAEMMOOL\nスキン ヌーダー クッション', en:'JUNGSAEMMOOL Essential\nSkin Nuder Cushion', 'zh-TW':'JUNGSAEMMOOL\n裸肌氣墊粉餅', fr:'Cushion JUNGSAEMMOOL\nEssential Skin Nuder', de:'JUNGSAEMMOOL Essential\nSkin Nuder Cushion', ko:'JUNGSAEMMOOL\n스킨 누더 쿠션'},
       reason:{ja:'オリーブヤング アワードのクッション1位。軽くて密着、内側からツヤめく素肌感が続く。', en:'Olive Young Awards’ No.1 cushion — light, seamless, with a lit-from-within glow that lasts.', 'zh-TW':'Olive Young 大賞氣墊粉餅第一名。輕薄服貼，由內而外透出持久光澤。', fr:'Le cushion n°1 des Olive Young Awards — léger, fondant, avec un éclat venu de l’intérieur qui tient.', de:'Der Cushion Nr. 1 der Olive Young Awards – federleicht, nahtlos und mit einem Leuchten von innen, das hält.', ko:'올리브영 어워즈 쿠션 1위. 가볍고 밀착되며 안에서부터 은은하게 빛나는 피부 표현이 오래갑니다.'}},
-    {id:'kb-moist', kind:'shop', cat:'kbeauty', img:'assets/kbeauty-1.jpg', badge:{ja:'2個セット', en:'2 × 50 ml + 2 masks', 'zh-TW':'兩件組', fr:'Lot de 2', de:'2er-Pack', ko:'2개 세트'}, site:{ja:'Olive Young Global', en:'Amazon US', 'zh-TW':'Olive Young Global', fr:'Olive Young Global', de:'Olive Young Global', ko:'Olive Young Global'}, status:'live',
-      links:{default:'https://global.oliveyoung.com/if/rd?su=KU8DX6TA', en:'https://www.amazon.com/dp/B0GDQWJ658?tag=maisonseoulbe-20'},
-      shipping:{ja:'配送：韓国から60か国以上（米国50州・DCを除く）', en:'Ships to: U.S. via Amazon.com (ships from Amazon)', 'zh-TW':'配送：韓國寄送60多國（美國50州・DC除外）', fr:'Livraison : 60+ pays depuis la Corée (hors États-Unis)', de:'Versand: 60+ Länder aus Korea (ohne USA)', ko:'배송: 한국에서 60개국 이상으로 배송(미국 50개 주·DC 제외)'},
+    {id:'kb-moist', kind:'shop', cat:'kbeauty', img:'assets/kbeauty-1.jpg', badge:{ja:'2個セット', en:'2 × 50 ml + 2 masks', 'zh-TW':'兩件組', fr:'Lot de 2', de:'2er-Pack', ko:'2개 세트'}, site:{ja:'Olive Young Global', en:'Amazon US', 'zh-TW':'Olive Young Global', fr:'Amazon US', de:'Amazon US', ko:'Olive Young Global'}, status:'live',
+      links:{default:'https://global.oliveyoung.com/if/rd?su=KU8DX6TA', en:'https://www.amazon.com/dp/B0GDQWJ658?tag=maisonseoulbe-20', fr:'https://www.amazon.com/dp/B0GDQWJ658?tag=maisonseoulbe-20', de:'https://www.amazon.com/dp/B0GDQWJ658?tag=maisonseoulbe-20'},
+      shipping:{ja:'配送：韓国から60か国以上（米国50州・DCを除く）', en:'Ships to: U.S. via Amazon.com (ships from Amazon)', 'zh-TW':'配送：韓國寄送60多國（美國50州・DC除外）', fr:'Expédié par Amazon depuis les États-Unis (Amazon.com)', de:'Versand durch Amazon aus den USA (Amazon.com)', ko:'배송: 한국에서 60개국 이상으로 배송(미국 50개 주·DC 제외)'},
       title:{ja:'Centellian24\nマデカクリーム タイムリバース', en:'Centellian24 Madeca Cream\nTime Reverse', 'zh-TW':'Centellian24 積雪草\n修復霜 Time Reverse', fr:'Crème Centellian24\nMadeca Time Reverse', de:'Centellian24 Madeca Cream\nTime Reverse', ko:'Centellian24\n마데카 크림 타임 리버스'},
       reason:{ja:'マデカソサイドのうるおいで、揺らいだ肌をやさしくケア。敏感肌のためのリペアクリーム。', en:'Madecassoside-rich care for sensitive skin — a soothing cream that calms and helps skin recover.', 'zh-TW':'以積雪草苷保濕修護，溫柔安撫不穩定膚況。為敏弱肌設計的修復乳霜。', fr:'Un soin riche en madecassoside pour les peaux sensibles — une crème apaisante qui aide la peau à récupérer.', de:'Pflege mit Madecassosid für empfindliche Haut – eine beruhigende Creme, die der Haut bei der Erholung hilft.', ko:'마데카소사이드의 보습으로 흔들린 피부를 부드럽게 케어. 민감한 피부를 위한 리페어 크림.'}},
-    {id:'kb-mask', kind:'shop', cat:'kbeauty', img:'assets/kbeauty-4.jpg', badge:{ja:'10+1枚', en:'10 sheets', 'zh-TW':'10+1片', fr:'10+1 masques', de:'10+1 Stück', ko:'10+1매'}, site:{ja:'Olive Young Global', en:'Amazon US', 'zh-TW':'Olive Young Global', fr:'Olive Young Global', de:'Olive Young Global', ko:'Olive Young Global'}, status:'live',
-      links:{default:'https://global.oliveyoung.com/if/rd?su=QQ7KVGC2', en:'https://www.amazon.com/dp/B0DJ1D917P?tag=maisonseoulbe-20'},
-      shipping:{ja:'配送：韓国から60か国以上（米国50州・DCを除く）', en:'Ships to: U.S. via Amazon.com (ships from Amazon)', 'zh-TW':'配送：韓國寄送60多國（美國50州・DC除外）', fr:'Livraison : 60+ pays depuis la Corée (hors États-Unis)', de:'Versand: 60+ Länder aus Korea (ohne USA)', ko:'배송: 한국에서 60개국 이상으로 배송(미국 50개 주·DC 제외)'},
+    {id:'kb-mask', kind:'shop', cat:'kbeauty', img:'assets/kbeauty-4.jpg', badge:{ja:'10+1枚', en:'10 sheets', 'zh-TW':'10+1片', fr:'10+1 masques', de:'10+1 Stück', ko:'10+1매'}, site:{ja:'Olive Young Global', en:'Amazon US', 'zh-TW':'Olive Young Global', fr:'Amazon US', de:'Amazon US', ko:'Olive Young Global'}, status:'live',
+      links:{default:'https://global.oliveyoung.com/if/rd?su=QQ7KVGC2', en:'https://www.amazon.com/dp/B0DJ1D917P?tag=maisonseoulbe-20', fr:'https://www.amazon.com/dp/B0DJ1D917P?tag=maisonseoulbe-20', de:'https://www.amazon.com/dp/B0DJ1D917P?tag=maisonseoulbe-20'},
+      shipping:{ja:'配送：韓国から60か国以上（米国50州・DCを除く）', en:'Ships to: U.S. via Amazon.com (ships from Amazon)', 'zh-TW':'配送：韓國寄送60多國（美國50州・DC除外）', fr:'Expédié par Amazon depuis les États-Unis (Amazon.com)', de:'Versand durch Amazon aus den USA (Amazon.com)', ko:'배송: 한국에서 60개국 이상으로 배송(미국 50개 주·DC 제외)'},
       title:{ja:'メディヒール エッセンシャル\nマスク 10+1枚セット', en:'MEDIHEAL Madecassoside\nEssential Mask 10ea', 'zh-TW':'MEDIHEAL 經典保濕\n面膜 10+1片組', fr:'Masques MEDIHEAL\nEssential 10+1', de:'MEDIHEAL Essential\nMask Sheet 10+1 Set', ko:'메디힐 에센셜\n마스크 10+1매 세트'},
       reason:{ja:'グローバルでいちばん売れるシートマスク。乾燥が気になる日に、うるおいを10+1枚で。', en:'The global No.1 sheet mask — a daily dose of moisture in a 10-sheet pack.', 'zh-TW':'全球銷量第一的面膜。每天一片補水，10+1片剛剛好。', fr:'Le masque en feuille n°1 mondial — une dose d’hydratation au quotidien, avec un masque offert.', de:'Die weltweit meistverkaufte Sheet-Mask – tägliche Feuchtigkeit, mit einem Extra-Blatt im Set.', ko:'세계에서 가장 많이 팔리는 시트 마스크. 건조함이 느껴지는 날, 10+1매로 촉촉함을.'}},
-    {id:'kb-retinal', kind:'shop', cat:'kbeauty', img:'assets/kbeauty-retinal.jpg', badge:{ja:'レチナール美容液', en:'Retinal booster', 'zh-TW':'A醇緊緻精華', fr:'Booster rétinal', de:'Retinal-Booster', ko:'레티날 세럼'}, site:{ja:'Olive Young Global', en:'Amazon US', 'zh-TW':'Olive Young Global', fr:'Olive Young Global', de:'Olive Young Global', ko:'Olive Young Global'}, status:'live',
-      links:{default:'https://global.oliveyoung.com/if/rd?su=8BLTZ5K2', en:'https://www.amazon.com/dp/B0DK4Y2YP3?tag=maisonseoulbe-20'},
-      shipping:{ja:'配送：韓国から60か国以上（米国50州・DCを除く）', en:'Ships to: U.S. via Amazon.com (ships from Amazon)', 'zh-TW':'配送：韓國寄送60多國（美國50州・DC除外）', fr:'Livraison : 60+ pays depuis la Corée (hors États-Unis)', de:'Versand: 60+ Länder aus Korea (ohne USA)', ko:'배송: 한국에서 60개국 이상으로 배송(미국 50개 주·DC 제외)'},
+    {id:'kb-retinal', kind:'shop', cat:'kbeauty', img:'assets/kbeauty-retinal.jpg', badge:{ja:'レチナール美容液', en:'Retinal booster', 'zh-TW':'A醇緊緻精華', fr:'Booster rétinal', de:'Retinal-Booster', ko:'레티날 세럼'}, site:{ja:'Olive Young Global', en:'Amazon US', 'zh-TW':'Olive Young Global', fr:'Amazon US', de:'Amazon US', ko:'Olive Young Global'}, status:'live',
+      links:{default:'https://global.oliveyoung.com/if/rd?su=8BLTZ5K2', en:'https://www.amazon.com/dp/B0DK4Y2YP3?tag=maisonseoulbe-20', fr:'https://www.amazon.com/dp/B0DK4Y2YP3?tag=maisonseoulbe-20', de:'https://www.amazon.com/dp/B0DK4Y2YP3?tag=maisonseoulbe-20'},
+      shipping:{ja:'配送：韓国から60か国以上（米国50州・DCを除く）', en:'Ships to: U.S. via Amazon.com (ships from Amazon)', 'zh-TW':'配送：韓國寄送60多國（美國50州・DC除外）', fr:'Expédié par Amazon depuis les États-Unis (Amazon.com)', de:'Versand durch Amazon aus den USA (Amazon.com)', ko:'배송: 한국에서 60개국 이상으로 배송(미국 50개 주·DC 제외)'},
       title:{ja:'celimax ザ・ヴィータA\nレチナールショット ブースター', en:'celimax The Vita A\nRetinal Shot Booster', 'zh-TW':'celimax The Vita A\n視黃醛緊緻精華', fr:'celimax The Vita A\nRetinal Shot Booster', de:'celimax The Vita A\nRetinal Shot Booster', ko:'celimax 더 비타A\n레티날샷 부스터'},
       reason:{ja:'日本でも人気上位のレチナール美容液。レチナール・マトリキシル・パンテノール配合で、毛穴まわりのキメとハリをケアする15mlセット。', en:'A Japan top-ranked retinal serum with retinal, Matrixyl and panthenol — refines the look of pores and skin texture, and helps firm the skin. 15 ml bottle.', 'zh-TW':'在日本同樣名列前茅的 A 醇精華。結合 A 醇、Matrixyl 與泛醇，調理毛孔周圍紋理並提升緊緻感，15mL 組。', fr:'Un sérum au rétinal en tête des ventes au Japon — rétinal, Matrixyl et panthénol pour affiner le grain des pores et raffermir la peau. Coffret 15 ml.', de:'Ein in Japan top geranktes Retinal-Serum mit Retinal, Matrixyl und Panthenol – verfeinert das Porenbild und festigt die Haut. 15-ml-Set.', ko:'한국에서도 인기 상위권인 레티날 세럼. 레티날·마트리실·판테놀 배합으로 모공 주변 결와 탄력을 케어하는 15mL 세트.'}},
-    {id:'kb-althea', kind:'shop', cat:'kbeauty', img:'assets/kbeauty-althea.jpg', badge:{ja:'2本＋美容液付き', en:'2 tubes', 'zh-TW':'雙瓶＋精華', fr:'2 tubes + sérum', de:'2 Tuben + Serum', ko:'2개 + 세럼'}, site:{ja:'Olive Young Global', en:'Amazon US', 'zh-TW':'Olive Young Global', fr:'Olive Young Global', de:'Olive Young Global', ko:'Olive Young Global'}, status:'live',
-      links:{default:'https://global.oliveyoung.com/if/rd?su=S1KIJVJQ', en:'https://www.amazon.com/dp/B0FMDRCHXV?tag=maisonseoulbe-20'},
-      shipping:{ja:'配送：韓国から60か国以上（米国50州・DCを除く）', en:'Ships to: U.S. via Amazon.com (ships from Amazon)', 'zh-TW':'配送：韓國寄送60多國（美國50州・DC除外）', fr:'Livraison : 60+ pays depuis la Corée (hors États-Unis)', de:'Versand: 60+ Länder aus Korea (ohne USA)', ko:'배송: 한국에서 60개국 이상으로 배송(미국 50개 주·DC 제외)'},
+    {id:'kb-althea', kind:'shop', cat:'kbeauty', img:'assets/kbeauty-althea.jpg', badge:{ja:'2本＋美容液付き', en:'2 tubes', 'zh-TW':'雙瓶＋精華', fr:'2 tubes + sérum', de:'2 Tuben + Serum', ko:'2개 + 세럼'}, site:{ja:'Olive Young Global', en:'Amazon US', 'zh-TW':'Olive Young Global', fr:'Amazon US', de:'Amazon US', ko:'Olive Young Global'}, status:'live',
+      links:{default:'https://global.oliveyoung.com/if/rd?su=S1KIJVJQ', en:'https://www.amazon.com/dp/B0FMDRCHXV?tag=maisonseoulbe-20', fr:'https://www.amazon.com/dp/B0FMDRCHXV?tag=maisonseoulbe-20', de:'https://www.amazon.com/dp/B0FMDRCHXV?tag=maisonseoulbe-20'},
+      shipping:{ja:'配送：韓国から60か国以上（米国50州・DCを除く）', en:'Ships to: U.S. via Amazon.com (ships from Amazon)', 'zh-TW':'配送：韓國寄送60多國（美國50州・DC除外）', fr:'Expédié par Amazon depuis les États-Unis (Amazon.com)', de:'Versand durch Amazon aus den USA (Amazon.com)', ko:'배송: 한국에서 60개국 이상으로 배송(미국 50개 주·DC 제외)'},
       title:{ja:'Dr. Althea 345\nリリーフクリーム 2本セット', en:'Dr. Althea 345\nRelief Cream 2-Pack', 'zh-TW':'Dr. Althea 345\n修復舒緩乳霜組', fr:'Dr. Althea 345\nRelief Cream — coffret', de:'Dr. Althea 345\nRelief Cream Set', ko:'Dr. Althea 345\n릴리프 크림 2개 세트'},
       reason:{ja:'2026オリーブヤングアワード受賞。ナイアシンアミド・セラミド・カマシアエキスで、乾燥や赤みが気になる肌をしっとり落ち着かせる鎮静クリーム。50ml×2＋美容液15ml付き。', en:'A 2026 Olive Young Awards winner — niacinamide, ceramide and Camassia extract soothe and moisturise skin stressed by dryness or redness. Two 50 ml tubes.', 'zh-TW':'2026 Olive Young 大賞得主。菸鹼醯胺、神經醯胺與卡馬夏萃取，舒緩並保濕因乾燥或泛紅而不穩定的肌膚。50mL×2 加精華 15mL。', fr:'Lauréat des Olive Young Awards 2026 — niacinamide, céramide et extrait de Camassia apaisent et hydratent les peaux tiraillées par la sécheresse ou les rougeurs. Deux tubes de 50 ml + un sérum de 15 ml.', de:'Gewinner der Olive Young Awards 2026 – Niacinamid, Ceramid und Camassia-Extrakt beruhigen und versorgen trockene oder gerötete Haut mit Feuchtigkeit. Zwei 50-ml-Tuben plus 15-ml-Serum.', ko:'2026 올리브영 어워즈 수상. 나이아신아마이드·세라마이드·카마시아 추출물로 건조함과 붉은기가 걱정되는 피부를 촉촉하게 진정시키는 크림. 50mL×2 + 세럼 15mL.'}},
-    {id:'kb-mini', kind:'shop', cat:'kbeauty', img:'assets/kbeauty-mini.jpg', badge:{ja:'ベストセラー・2色', en:'Bestseller · 2 colors', 'zh-TW':'暢銷款・兩色', fr:'Best-seller · 2 coloris', de:'Bestseller · 2 Farben', ko:'베스트셀러 · 2컬러'}, site:{ja:'Olive Young Global', en:'Amazon US', 'zh-TW':'Olive Young Global', fr:'Olive Young Global', de:'Olive Young Global', ko:'Olive Young Global'}, status:'live',
-      links:{default:'https://global.oliveyoung.com/if/rd?su=LN8VE2WY', en:'https://www.amazon.com/dp/B0GCY2WFDV?tag=maisonseoulbe-20'},
-      shipping:{ja:'配送：韓国から60か国以上（米国50州・DCを除く）', en:'Ships to: U.S. via Amazon.com (ships from Amazon)', 'zh-TW':'配送：韓國寄送60多國（美國50州・DC除外）', fr:'Livraison : 60+ pays depuis la Corée (hors États-Unis)', de:'Versand: 60+ Länder aus Korea (ohne USA)', ko:'배송: 한국에서 60개국 이상으로 배송(미국 50개 주·DC 제외)'},
+    {id:'kb-mini', kind:'shop', cat:'kbeauty', img:'assets/kbeauty-mini.jpg', badge:{ja:'ベストセラー・2色', en:'Bestseller · 2 colors', 'zh-TW':'暢銷款・兩色', fr:'Best-seller · 2 coloris', de:'Bestseller · 2 Farben', ko:'베스트셀러 · 2컬러'}, site:{ja:'Olive Young Global', en:'Amazon US', 'zh-TW':'Olive Young Global', fr:'Amazon US', de:'Amazon US', ko:'Olive Young Global'}, status:'live',
+      links:{default:'https://global.oliveyoung.com/if/rd?su=LN8VE2WY', en:'https://www.amazon.com/dp/B0GCY2WFDV?tag=maisonseoulbe-20', fr:'https://www.amazon.com/dp/B0GCY2WFDV?tag=maisonseoulbe-20', de:'https://www.amazon.com/dp/B0GCY2WFDV?tag=maisonseoulbe-20'},
+      shipping:{ja:'配送：韓国から60か国以上（米国50州・DCを除く）', en:'Ships to: U.S. via Amazon.com (ships from Amazon)', 'zh-TW':'配送：韓國寄送60多國（美國50州・DC除外）', fr:'Expédié par Amazon depuis les États-Unis (Amazon.com)', de:'Versand durch Amazon aus den USA (Amazon.com)', ko:'배송: 한국에서 60개국 이상으로 배송(미국 50개 주·DC 제외)'},
       title:{ja:'medicube AGE-R\nブースター プロ ミニ プラス', en:'medicube AGE-R\nBooster Pro Mini Plus', 'zh-TW':'medicube AGE-R\n水光促滲儀 Mini Plus', fr:'medicube AGE-R\nBooster Pro Mini Plus', de:'medicube AGE-R\nBooster Pro Mini Plus', ko:'medicube AGE-R\n부스터 프로 미니 플러스'},
       reason:{ja:'AGE-Rシリーズのベストセラー、コンパクトなミニプラス。手に取りやすいサイズで、毎日のうるおいケアとツヤ肌習慣に。', en:'The compact bestseller from the AGE-R line — a handy mini device for a daily glow and hydration routine.', 'zh-TW':'AGE-R 系列暢銷款，輕巧的 Mini Plus。隨手好操作，每天都能輕鬆完成水潤發光保養。', fr:'Le best-seller compact de la gamme AGE-R — un mini appareil pratique pour un rituel quotidien éclat et hydratation.', de:'Der kompakte Bestseller der AGE-R-Reihe – ein handliches Mini-Gerät für die tägliche Glow- und Feuchtigkeitspflege.', ko:'AGE-R 시리즈 베스트셀러, 콤팩트한 미니 플러스. 손에 쥐기 좋은 크기로 매일의 수분 케어와 윤기 피부 습관에.'}},
-    {id:'kb-pdrn', kind:'shop', cat:'kbeauty', img:'assets/kbeauty-pdrn.jpg', badge:{ja:'リードルショット付き', en:'Single bottle · 30 ml', 'zh-TW':'附 Reedle Shot', fr:'Avec Reedle Shot', de:'Mit Reedle Shot', ko:'리들샷 포함'}, site:{ja:'Olive Young Global', en:'Amazon US', 'zh-TW':'Olive Young Global', fr:'Olive Young Global', de:'Olive Young Global', ko:'Olive Young Global'}, status:'live',
-      links:{default:'https://global.oliveyoung.com/if/rd?su=CW8984NL', en:'https://www.amazon.com/dp/B0CRKPZ9PQ?tag=maisonseoulbe-20'},
-      shipping:{ja:'配送：韓国から60か国以上（米国50州・DCを除く）', en:'Ships to: U.S. via Amazon.com (ships from Amazon)', 'zh-TW':'配送：韓國寄送60多國（美國50州・DC除外）', fr:'Livraison : 60+ pays depuis la Corée (hors États-Unis)', de:'Versand: 60+ Länder aus Korea (ohne USA)', ko:'배송: 한국에서 60개국 이상으로 배송(미국 50개 주·DC 제외)'},
+    {id:'kb-pdrn', kind:'shop', cat:'kbeauty', img:'assets/kbeauty-pdrn.jpg', badge:{ja:'リードルショット付き', en:'Single bottle · 30 ml', 'zh-TW':'附 Reedle Shot', fr:'Avec Reedle Shot', de:'Mit Reedle Shot', ko:'리들샷 포함'}, site:{ja:'Olive Young Global', en:'Amazon US', 'zh-TW':'Olive Young Global', fr:'Amazon US', de:'Amazon US', ko:'Olive Young Global'}, status:'live',
+      links:{default:'https://global.oliveyoung.com/if/rd?su=CW8984NL', en:'https://www.amazon.com/dp/B0CRKPZ9PQ?tag=maisonseoulbe-20', fr:'https://www.amazon.com/dp/B0CRKPZ9PQ?tag=maisonseoulbe-20', de:'https://www.amazon.com/dp/B0CRKPZ9PQ?tag=maisonseoulbe-20'},
+      shipping:{ja:'配送：韓国から60か国以上（米国50州・DCを除く）', en:'Ships to: U.S. via Amazon.com (ships from Amazon)', 'zh-TW':'配送：韓國寄送60多國（美國50州・DC除外）', fr:'Expédié par Amazon depuis les États-Unis (Amazon.com)', de:'Versand durch Amazon aus den USA (Amazon.com)', ko:'배송: 한국에서 60개국 이상으로 배송(미국 50개 주·DC 제외)'},
       title:{ja:'VT PDRN エッセンス 100\n30mL ダブルセット', en:'VT PDRN Essence 100\n30 ml', 'zh-TW':'VT PDRN 精華 100\n30mL 雙瓶組', fr:'VT PDRN Essence 100\n30 mL — lot de 2', de:'VT PDRN Essence 100\n30-ml-Doppelset', ko:'VT PDRN 에센스 100\n30mL 더블 세트'},
       reason:{ja:'PDRNエッセンス100の30mLが2本と、リードルショット100のミニサイズ付き。うるおいとツヤを、朝晩のケアに。', en:'A 30 mL bottle of PDRN Essence 100 — a daily essence for moisture and a glassy glow.', 'zh-TW':'兩瓶 30mL PDRN 精華 100，再加 Reedle Shot 100 迷你瓶，早晚保養補水透亮。', fr:'Deux flacons de 30 mL de PDRN Essence 100 et un mini Reedle Shot 100 — un lot double pour hydrater et illuminer au quotidien.', de:'Zwei 30-ml-Flaschen PDRN Essence 100 plus ein Mini-Reedle Shot 100 – das Doppelset für tägliche Feuchtigkeit und Glasglow.', ko:'PDRN 에센스 100 30mL 2병에 리들샷 100 미니 사이즈까지. 아침저녁 케어로 촉촉함과 윤기를.'}},
     {id:'tour-night', kind:'book', cat:'tours', img:'assets/tour-night.jpg', badge:{ja:'人気プラン', en:'Top picks', 'zh-TW':'熱門行程', fr:'Top activités', de:'Top-Touren', ko:'인기 플랜'}, site:'Klook', status:'live',
@@ -1832,6 +1893,134 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
   var TOP4 = ['esim-kr','tour-night','flight-icn','kb-serum'];
   var START_ESSENTIALS = ['esim-kr','tour-night','pass-wowpass','esim-wh'];
 
+  /* ---------------- KO outbound catalogue (한국 -> 해외 여행 + 국내 배송 네이버 브랜드 커넥트) ----------------
+     ko view only. Travel services are outbound from Korea (Trip.com flights/hotels, Klook tours/passes,
+     Airalo eSIM). Physical goods are Naver Brand Connect only (domestic shipping, direct_url from
+     work/kbeauty-routine/brandconnect-links.json). No Amazon / Olive Young Global links here. */
+  var KO_PRODUCTS = [
+    {id:'kob-anua-30', brand:'anua', kind:'shop', cat:'kbeauty', img:'lucky/img/anua-30.jpg', badge:'−56%', site:'네이버 브랜드 커넥트', status:'live',
+      links:'https://m.brand.naver.com/anua/products/12286413318?NaPm=ct%3Dmy16v80v%7Cci%3Daffiliate%7Ctr%3Daff%7Ctrx%3D1014480195278208%7Chk%3D8cd4732578a37c93a1e8fd0c60211fd211aa4af7&originChannelInfo=ac%3DUNKNOWN%7Cctid%3D%7Ccid%3D',
+      shipping:'국내 배송 · 네이버 브랜드 커넥트',
+      title:'아누아 PDRN 히알루론산\n캡슐 세럼 30ml×2',
+      reason:'리뷰 2,162 · 1+1 기획. PDRN·히알루론산 캡슐로 촉촉한 물광 피부를.'},
+    {id:'kob-drg-barrier', brand:'drg', kind:'shop', cat:'kbeauty', img:'lucky/img/drg-barrier.jpg', badge:'−59%', site:'네이버 브랜드 커넥트', status:'live',
+      links:'https://m.brand.naver.com/dr-g/products/10107100203?NaPm=ct%3Dmy16vje3%7Cci%3Daffiliate%7Ctr%3Daff%7Ctrx%3D1031345481793472%7Chk%3Dd76626b51cf233415bba9d093bcbfe507a0dc69c&originChannelInfo=ac%3DUNKNOWN%7Cctid%3D%7Ccid%3D',
+      shipping:'국내 배송 · 네이버 브랜드 커넥트',
+      title:'닥터지 더모이스처\n배리어.D 인텐스 크림 100ml×2',
+      reason:'리뷰 13,726 · 10% 적립. 건조한 여행지에서도 든든한 장벽 보습 크림.'},
+    {id:'kob-drg-red', brand:'drg', kind:'shop', cat:'kbeauty', img:'lucky/img/drg-red.jpg', badge:'−52%', site:'네이버 브랜드 커넥트', status:'live',
+      links:'https://m.brand.naver.com/dr-g/products/13658200731?NaPm=ct%3Dmy16vfln%7Cci%3Daffiliate%7Ctr%3Daff%7Ctrx%3D1031345455362592%7Chk%3D7d49f22258d332cd979ad90fbabb1b6078d6a5be&originChannelInfo=ac%3DUNKNOWN%7Cctid%3D%7Ccid%3D',
+      shipping:'국내 배송 · 네이버 브랜드 커넥트',
+      title:'닥터지 레드 블레미쉬\n수딩 크림 EX 70ml×2',
+      reason:'리뷰 16,116 · 8% 적립. 민감해진 피부를 진정시키는 수딩 크림.'},
+    {id:'kob-roundlab', brand:'roundlab', kind:'shop', cat:'kbeauty', img:'lucky/img/roundlab-sun.jpg', badge:'−28%', site:'네이버 브랜드 커넥트', status:'live',
+      links:'https://m.smartstore.naver.com/ss300/products/13278701534?NaPm=ct%3Dmy16vxxm%7Cci%3Daffiliate%7Ctr%3Daff%7Ctrx%3D1031345534612000%7Chk%3D75db4e3f98d6f6ed9c77f4c457b9ccb69cefea7a&originChannelInfo=ac%3DUNKNOWN%7Cctid%3D%7Ccid%3D',
+      shipping:'국내 배송 · 네이버 브랜드 커넥트',
+      title:'라운드랩 자작나무\n수분 선크림 기획',
+      reason:'리뷰 18,757 · 촉촉한 수분 선크림과 톤업 선세럼까지 한 세트.'},
+    {id:'kob-aestura', brand:'aestura', kind:'shop', cat:'kbeauty', img:'lucky/img/aestura-365.jpg', badge:'−34%', site:'네이버 브랜드 커넥트', status:'live',
+      links:'https://m.smartstore.naver.com/ss300/products/13581598987?NaPm=ct%3Dmy16vn6n%7Cci%3Daffiliate%7Ctr%3Daff%7Ctrx%3D1031345508175744%7Chk%3D83293c0ee0ff617cb742882192c63480991d57d1&originChannelInfo=ac%3DUNKNOWN%7Cctid%3D%7Ccid%3D',
+      shipping:'국내 배송 · 네이버 브랜드 커넥트',
+      title:'에스트라 아토베리어\n365 크림 80ml×3',
+      reason:'리뷰 14,820 · 건조한 기내에서도 든든한 보습 장벽 크림.'},
+    {id:'kob-torriden', brand:'torriden', kind:'shop', cat:'kbeauty', img:'lucky/img/torriden-foam.jpg', badge:'−26%', site:'네이버 브랜드 커넥트', status:'live',
+      links:'https://m.brand.naver.com/torriden/products/7631948658?NaPm=ct%3Dmy16uzki%7Cci%3Daffiliate%7Ctr%3Daff%7Ctrx%3D1031344807530560%7Chk%3D7e633726d06c027bda684cd51f59a2528c01c2bb&originChannelInfo=ac%3DUNKNOWN%7Cctid%3D%7Ccid%3D',
+      shipping:'국내 배송 · 네이버 브랜드 커넥트',
+      title:'토리든 다이브인\n저분자 히알루론산 클렌징폼',
+      reason:'리뷰 10,993 · 저분자 히알루론산으로 촉촉하게 씻어내는 폼.'},
+    {id:'kob-innisfree-bha', brand:'innisfree', kind:'shop', cat:'kbeauty', img:'lucky/img/innisfree-bha.jpg', badge:'−50%', site:'네이버 브랜드 커넥트', status:'live',
+      links:'https://m.brand.naver.com/innisfree/products/9457509466?NaPm=ct%3Dmy16v48k%7Cci%3Daffiliate%7Ctr%3Daff%7Ctrx%3D1031345375957120%7Chk%3D667abc72d588d72c005472f3a946b250c8639ff3&originChannelInfo=ac%3DUNKNOWN%7Cctid%3D%7Ccid%3D',
+      shipping:'국내 배송 · 네이버 브랜드 커넥트',
+      title:'이니스프리 화산송이\n바하 모공 폼클렌징 150g×2',
+      reason:'리뷰 93,295 · 제주 화산송이로 모공을 깔끔하게 정돈하는 폼.'},
+    {id:'kob-innisfree-nosebum', brand:'innisfree', kind:'shop', cat:'kbeauty', img:'lucky/img/innisfree-nosebum.jpg', badge:'−45%', site:'네이버 브랜드 커넥트', status:'live',
+      links:'https://m.brand.naver.com/innisfree/products/8714415521?NaPm=ct%3Dmy16w8oi%7Cci%3Daffiliate%7Ctr%3Daff%7Ctrx%3D1031345561067392%7Chk%3Def0745395187254b873adfc2f02aadecdb6ece45&originChannelInfo=ac%3DUNKNOWN%7Cctid%3D%7Ccid%3D',
+      shipping:'국내 배송 · 네이버 브랜드 커넥트',
+      title:'이니스프리 노세범\n미네랄 피지조절 팩트',
+      reason:'리뷰 6,792 · 산뜻한 매트 피니시로 여행 중 번들거림을 잡아주는 팩트.'},
+    {id:'kot-yufuin', kind:'book', cat:'tours', img:'events/img/fukuoka-christmas.jpg', badge:'한국어 가이드', site:'Klook', status:'live',
+      links:'https://klook.tpo.lu/LBN5rGVn?sub_id=seoulpick_ko_tour_yufuin',
+      title:'후쿠오카 출발\n유후인 1일 버스투어',
+      reason:'긴린코 호수와 유후인 거리를 하루에. 한국어 가이드와 함께하는 후쿠오카 출발 버스투어.'},
+    {id:'kot-tokyo', kind:'book', cat:'tours', img:'events/img/tokyo-cherry.jpg', badge:'도쿄', site:'Klook', status:'live',
+      links:'https://tp.media/r?campaign_id=137&marker=823165&p=4110&sub_id=seoulpick_ko_tour_tokyo&trs=618114&u=https%3A%2F%2Fwww.klook.com%2Fko%2Fdestination%2Fc28-tokyo%2F',
+      title:'도쿄 인기 액티비티\n& 패스',
+      reason:'스카이라이너, 지하철 패스, 테마파크까지. 도쿄에서 즐길 거리를 Klook에서 한국어로 비교하세요.'},
+    {id:'kot-osaka', kind:'book', cat:'tours', img:'events/img/osaka-tenjin.jpg', badge:'오사카', site:'Klook', status:'live',
+      links:'https://tp.media/r?campaign_id=137&marker=823165&p=4110&sub_id=seoulpick_ko_tour_osaka&trs=618114&u=https%3A%2F%2Fwww.klook.com%2Fko%2Fdestination%2Fc29-osaka%2F',
+      title:'오사카 주유패스\n& 교통 티켓',
+      reason:'오사카 주유패스, 난카이 라피트, JR 하루카까지. 오사카 이동을 Klook에서 한국어로 예약하세요.'},
+    {id:'kot-taipei', kind:'book', cat:'tours', img:'events/img/taipei-101-nye.jpg', badge:'2일 무제한', site:'Klook', status:'live',
+      links:'https://klook.tpo.lu/Sy5hxkTR?sub_id=seoulpick_ko_tour_taipei',
+      title:'타이베이 트랜스포트\n펀 패스 2일권',
+      reason:'MRT·시내버스·관광셔틀 6노선을 2일간 무제한. 타이베이 여행의 필수 교통 패스.'},
+    {id:'fl-ko-jp', kind:'book', cat:'flights', img:'events/img/tokyo-cherry.jpg', badge:'일본', site:'Trip.com', status:'live',
+      links:'https://kr.trip.com/flights/showfarefirst?dcity=sel&acity=tyo&ddate=2027-01-15&rdate=2027-01-18&triptype=rt&class=y&quantity=1&locale=ko-KR&curr=KRW&Allianceid=11735382&SID=338476755&trip_sub1=seoulpick_ko_flight_jp&trip_sub3=D22236272',
+      title:'서울 → 도쿄\n항공권 비교',
+      reason:'인천·김포 출발 도쿄(나리타·하네다) 왕복 항공권을 직항·경유 한눈에 비교.'},
+    {id:'fl-ko-tw', kind:'book', cat:'flights', img:'events/img/taipei-101-nye.jpg', badge:'대만', site:'Trip.com', status:'live',
+      links:'https://kr.trip.com/flights/showfarefirst?dcity=sel&acity=tpe&ddate=2027-01-15&rdate=2027-01-18&triptype=rt&class=y&quantity=1&locale=ko-KR&curr=KRW&Allianceid=11735382&SID=338476755&trip_sub1=seoulpick_ko_flight_tw&trip_sub3=D22236272',
+      title:'서울 → 타이베이\n항공권 비교',
+      reason:'인천·김포 출발 타이베이 왕복 항공권을 직항·경유 한눈에 비교.'},
+    {id:'fl-ko-us', kind:'book', cat:'flights', img:'events/img/times-square-ball.jpg', badge:'미주', site:'Trip.com', status:'live',
+      links:'https://kr.trip.com/flights/showfarefirst?dcity=sel&acity=nyc&ddate=2027-01-15&rdate=2027-01-18&triptype=rt&class=y&quantity=1&locale=ko-KR&curr=KRW&Allianceid=11735382&SID=338476755&trip_sub1=seoulpick_ko_flight_us&trip_sub3=D22236272',
+      title:'서울 → 뉴욕\n항공권 비교',
+      reason:'인천 출발 뉴욕(JFK) 왕복 항공권을 직항·경유 한눈에 비교.'},
+    {id:'fl-ko-eu', kind:'book', cat:'flights', img:'events/img/paris-christmas-market.jpg', badge:'유럽', site:'Trip.com', status:'live',
+      links:'https://kr.trip.com/flights/showfarefirst?dcity=sel&acity=par&ddate=2027-01-15&rdate=2027-01-18&triptype=rt&class=y&quantity=1&locale=ko-KR&curr=KRW&Allianceid=11735382&SID=338476755&trip_sub1=seoulpick_ko_flight_eu&trip_sub3=D22236272',
+      title:'서울 → 파리\n항공권 비교',
+      reason:'인천 출발 파리(CDG) 왕복 항공권을 직항·경유 한눈에 비교.'},
+    {id:'ko-esim-jp', kind:'shop', cat:'esim', img:'assets/esim-jp.svg', badge:'일본 eSIM', site:'Airalo', status:'live',
+      links:'https://tp.media/r?campaign_id=541&marker=823165&p=8310&sub_id=seoulpick_ko_esim_jp&trs=618114&u=https%3A%2F%2Fairalo.com%2Fko%2Fjapan-esim',
+      title:'일본 eSIM\n추천 데이터 플랜',
+      reason:'도착하는 순간 연결. QR만 스캔하면 공항 Wi-Fi 없이 일본 어디서든 데이터를 쓸 수 있습니다.'},
+    {id:'ko-esim-tw', kind:'shop', cat:'esim', img:'assets/esim-tw.svg', badge:'대만 eSIM', site:'Airalo', status:'live',
+      links:'https://tp.media/r?campaign_id=541&marker=823165&p=8310&sub_id=seoulpick_ko_esim_tw&trs=618114&u=https%3A%2F%2Fairalo.com%2Fko%2Ftaiwan-esim',
+      title:'대만 eSIM\n추천 데이터 플랜',
+      reason:'타이베이 도착 즉시 데이터. QR 스캔 한 번으로 대만 전역에서 인터넷을 쓸 수 있습니다.'},
+    {id:'ko-esim-eu', kind:'shop', cat:'esim', img:'assets/esim-eu.svg', badge:'유럽 eSIM', site:'Airalo', status:'live',
+      links:'https://tp.media/r?campaign_id=541&marker=823165&p=8310&sub_id=seoulpick_ko_esim_eu&trs=618114&u=https%3A%2F%2Fairalo.com%2Fko%2Feurope-esim',
+      title:'유럽 eSIM\n추천 데이터 플랜',
+      reason:'유럽 여러 나라를 한 번에. 국경을 넘어도 다시 개통할 필요 없는 유럽 전용 eSIM.'},
+    {id:'kop-jr', kind:'book', cat:'esim', img:'events/img/kyoto-gion.jpg', badge:'교통 패스', site:'Klook', status:'live',
+      links:'https://tp.media/r?campaign_id=137&marker=823165&p=4110&sub_id=seoulpick_ko_pass_jr&trs=618114&u=https%3A%2F%2Fwww.klook.com%2Fko%2Fjapan-rail%2F',
+      title:'일본 전국\nJR 패스 7일',
+      reason:'신칸센과 JR선을 7일간 자유롭게. 도쿄·오사카·교토를 한 장의 패스로 이동하세요.'}
+  ];
+  var KO_TOP4 = ['ko-esim-jp','kot-yufuin','fl-ko-jp','kob-anua-30'];
+  var KO_START_ESSENTIALS = ['ko-esim-jp','kop-jr','kot-yufuin','ko-esim-tw'];
+  var KO_FEATURED_TOUR = 'kot-yufuin';
+  var KO_KB_BRANDS = [['all',''],['anua','Anua'],['drg','Dr.G'],['roundlab','Round Lab'],['aestura','Aestura'],['torriden','Torriden'],['innisfree','Innisfree']];
+  var KO_KB_BRAND_MAP = {'kob-anua-30':'anua','kob-drg-barrier':'drg','kob-drg-red':'drg','kob-roundlab':'roundlab','kob-aestura':'aestura','kob-torriden':'torriden','kob-innisfree-bha':'innisfree','kob-innisfree-nosebum':'innisfree'};
+  function koHotelUrl(slug, sub, checkin, checkout){
+    if (slug.indexOf('country/') === 0 || slug === 'taiwan') {
+      var base = slug === 'taiwan' ? 'https://kr.trip.com/hotels/taiwan.html' : ('https://kr.trip.com/hotels/' + slug);
+      return base + '?locale=ko-KR&curr=KRW&Allianceid=11735382&SID=338476755&trip_sub1=' + sub + '&trip_sub3=D22236272';
+    }
+    return 'https://kr.trip.com/hotels/' + slug + '/?checkin=' + checkin + '&checkout=' + checkout +
+      '&adult=1&crn=1&locale=ko-KR&curr=KRW&Allianceid=11735382&SID=338476755&trip_sub1=' + sub + '&trip_sub3=D22236272';
+  }
+  var KO_STAY_REGIONS = [
+    {name:'일본', sub:'도쿄 · 오사카 · 후쿠오카 · 삿포로', all:koHotelUrl('country/japan.html','seoulpick_ko_stay_jp','',''),
+     cities:[['도쿄',koHotelUrl('tokyo-hotels-list-228','seoulpick_ko_stay_tokyo','2027-01-15','2027-01-18')],
+             ['오사카',koHotelUrl('osaka-hotels-list-219','seoulpick_ko_stay_osaka','2027-01-15','2027-01-18')],
+             ['후쿠오카',koHotelUrl('fukuoka-hotels-list-248','seoulpick_ko_stay_fukuoka','2027-01-15','2027-01-18')],
+             ['삿포로',koHotelUrl('sapporo-hotels-list-641','seoulpick_ko_stay_sapporo','2027-01-15','2027-01-18')]]},
+    {name:'대만', sub:'타이베이 · 가오슝 · 타이중', all:koHotelUrl('taiwan','seoulpick_ko_stay_tw','',''),
+     cities:[['타이베이',koHotelUrl('taipei-hotels-list-617','seoulpick_ko_stay_taipei','2027-01-15','2027-01-18')],
+             ['가오슝',koHotelUrl('kaohsiung-hotels-list-720','seoulpick_ko_stay_kaohsiung','2027-01-15','2027-01-18')],
+             ['타이중',koHotelUrl('taichung-hotels-list-3849','seoulpick_ko_stay_taichung','2027-01-15','2027-01-18')]]},
+    {name:'미주', sub:'뉴욕 · 로스앤젤레스 · 마이애미', all:koHotelUrl('country/united-states.html','seoulpick_ko_stay_us','',''),
+     cities:[['뉴욕',koHotelUrl('new-york-hotels-list-633','seoulpick_ko_stay_ny','2027-01-15','2027-01-18')],
+             ['로스앤젤레스',koHotelUrl('los-angeles-hotels-list-347','seoulpick_ko_stay_la','2027-01-15','2027-01-18')],
+             ['마이애미',koHotelUrl('miami-hotels-list-25773','seoulpick_ko_stay_miami','2027-01-15','2027-01-18')]]},
+    {name:'유럽', sub:'파리 · 로마 · 런던 · 뮌헨', all:'',
+     cities:[['파리',koHotelUrl('paris-hotels-list-192','seoulpick_ko_stay_paris','2027-01-15','2027-01-18')],
+             ['로마',koHotelUrl('rome-hotels-list-343','seoulpick_ko_stay_rome','2027-01-15','2027-01-18')],
+             ['런던',koHotelUrl('london-hotels-list-338','seoulpick_ko_stay_london','2027-01-15','2027-01-18')],
+             ['뮌헨',koHotelUrl('munich-hotels-list-363','seoulpick_ko_stay_munich','2027-01-15','2027-01-18')]]}
+  ];
+
   var T = {
     ja: {
       heroAlt:'夕暮れのソウル、南山から望むNソウルタワーと街の灯り',
@@ -1870,6 +2059,12 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       topLabel:'編集部のイチオシ',
       travelLabel:'トラベル＆ステイ',
       travelTitle:'ソウルで「泊まる・飛ぶ」',
+      travelTitleFlight:'韓国行き航空券',
+      travelTitleHotel:'韓国のホテル',
+      travelKoFlightsTitle:'Flights from Korea',
+      travelKoFlightsLead:'',
+      travelKoStaysTitle:'Stays abroad',
+      travelKoStaysLead:'',
       tabAll:'すべて',
       tabFlights:'航空券',
       tabHotels:'ホテル',
@@ -1969,6 +2164,12 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       topLabel:'Editor’s Picks',
       travelLabel:'Travel & Stay',
       travelTitle:'Where to Stay & Fly in Korea',
+      travelTitleFlight:'Flights to Korea',
+      travelTitleHotel:'Hotels in Korea',
+      travelKoFlightsTitle:'Flights from Korea',
+      travelKoFlightsLead:'',
+      travelKoStaysTitle:'Stays abroad',
+      travelKoStaysLead:'',
       tabAll:'All',
       tabFlights:'Flights',
       tabHotels:'Hotel',
@@ -1979,7 +2180,7 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       bannerCta:'View More',
       kbLabel:'K-Beauty Bestsellers',
       kbTitle:'Recommended K-Beauty Products',
-      promoShip:'EN & U.S.: Amazon US (ships within the U.S.) · Other languages: Olive Young Global — ships from Korea to 60+ countries, excl. US 50 states & DC',
+      promoShip:'Amazon US — K-beauty bestsellers shipped by Amazon (Amazon.com)',
       promoLabel:'Olive Young Global promo code',
       promoToast:'Promo code copied: {code}',
       gearLabel:'Start Here',
@@ -2009,7 +2210,7 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       guideCriteria2:'2. Prices, stock and promotions are confirmed on each official site; we never display prices here.',
       guideCriteria3:'3. Each category (K-Beauty / Tours / Flights & Stay / eSIM & Gear) is curated with a short “why we picked it” note for every item.',
       guideCatalogTitle:'Full catalog (22 picks)',
-      guideCatKbeauty:'K-Beauty — Amazon US (EN) · Olive Young Global',
+      guideCatKbeauty:'K-Beauty — Amazon US (EN/FR/DE) · Olive Young Global (JA/zh-TW)',
       guideCatTours:'Tours & Passes — Klook',
       guideCatFlights:'Flights & Stay — Trip.com',
       guideCatEsim:'eSIM & Travel Gear — Saily / WOWPASS / Amazon',
@@ -2025,7 +2226,7 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       faq5q:'How can I find cheaper flights to Seoul?',
       faq5a:'Compare nonstop and LCC fares from Tokyo (or your home city) in one place. Weekend departures tend to be cheaper when you compare two to three weeks ahead on Trip.com.',
       faq6q:'Which Korean beauty products should I buy at Olive Young?',
-      faq6a:'Alongside the four staples — Anua PDRN Serum, JUNGSAEMMOOL Cushion, Centellian24 Madeca Cream and MEDIHEAL Mask — we add celimax The Vita A Retinal Shot Tightening Booster, Dr. Althea 345 Relief Cream, medicube AGE-R Booster Pro Mini Plus and VT PDRN Essence 100: eight picks — linked to verified Amazon US listings in English and to Olive Young Global in Japanese, Traditional Chinese, French and German.',
+      faq6a:'Alongside the four staples — Anua PDRN Serum, JUNGSAEMMOOL Cushion, Centellian24 Madeca Cream and MEDIHEAL Mask — we add celimax The Vita A Retinal Shot Tightening Booster, Dr. Althea 345 Relief Cream, medicube AGE-R Booster Pro Mini Plus and VT PDRN Essence 100: eight picks — linked to verified Amazon US listings in English, French and German, and to Olive Young Global in Japanese and Traditional Chinese.',
       faq7q:'What do you recommend for winter in Seoul or a working holiday?',
       faq7a:'In winter, try the Elysian Gangchon Ski Day Tour from Seoul, Seoul tours and activities, or the Busan Centum City Spa Land ticket. For a working holiday or long stay, start with the 30-day Saily eSIM (Working Holiday 2-Week Starter), BAGAIL packing cubes and a universal adapter — then add a Peak Design Tech Pouch, Bose QuietComfort headphones, the celimax Retinal Shot Booster or Dr. Althea 345 Relief Cream.',
       guideSourceTitle:'Sources',
@@ -2068,6 +2269,12 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       topLabel:'編輯精選',
       travelLabel:'旅行與住宿',
       travelTitle:'韓國住宿與航班',
+      travelTitleFlight:'飛往韓國的機票',
+      travelTitleHotel:'韓國住宿',
+      travelKoFlightsTitle:'Flights from Korea',
+      travelKoFlightsLead:'',
+      travelKoStaysTitle:'Stays abroad',
+      travelKoStaysLead:'',
       tabAll:'全部',
       tabFlights:'機票',
       tabHotels:'住宿',
@@ -2142,7 +2349,7 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       results:'{n} choix', sheetTitle:'Pourquoi nous l’avons choisi', offer:'Offre', category:'Catégorie', close:'Fermer',
       noteShort:'Contient des liens d’affiliation. Prix et conditions sur le site officiel.',
       toast:'Le lien de ce produit arrive bientôt.', siteNote:'Site partenaire',
-      tips:{kbeauty:'Prix officiel Olive Young. Les best-sellers partent vite en période de soldes.', tours:'Vérifiez le point de rendez-vous et la langue du guide avant de réserver.', flights:'Comparez deux à trois semaines à l’avance pour les départs du week-end.', esim:'Activez après l’atterrissage — enregistrez le QR code avant de partir.', gear:'Au prix officiel de la boutique — préparez votre équipement deux semaines avant le départ.'},
+      tips:{kbeauty:'Prix Amazon US — les best-sellers partent vite en période de soldes.', tours:'Vérifiez le point de rendez-vous et la langue du guide avant de réserver.', flights:'Comparez deux à trois semaines à l’avance pour les départs du week-end.', esim:'Activez après l’atterrissage — enregistrez le QR code avant de partir.', gear:'Au prix officiel de la boutique — préparez votre équipement deux semaines avant le départ.'},
       topNote:'Liens partenaires officiels uniquement · Prix à confirmer sur chaque site officiel',
       heroTagline:'Voyage en Corée & K-Beauty Select Shop',
       headerLink:'Guide',
@@ -2167,6 +2374,12 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       topLabel:'Choix de la rédaction',
       travelLabel:'Voyage & séjour',
       travelTitle:'Se loger et s’envoler en Corée',
+      travelTitleFlight:'Vols vers la Corée',
+      travelTitleHotel:'Hôtels en Corée',
+      travelKoFlightsTitle:'Flights from Korea',
+      travelKoFlightsLead:'',
+      travelKoStaysTitle:'Stays abroad',
+      travelKoStaysLead:'',
       tabAll:'Tout',
       tabFlights:'Vols',
       tabHotels:'Hôtels',
@@ -2177,7 +2390,7 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       bannerCta:'Voir plus',
       kbLabel:'Best-sellers K-Beauty',
       kbTitle:'Nos produits K-Beauty',
-      promoShip:'Olive Young Global — Livraison depuis la Corée vers 60+ pays (hors États-Unis)',
+      promoShip:'Amazon US — best-sellers K-beauty expédiés par Amazon (Amazon.com)',
       promoLabel:'Code partenaire',
       promoToast:'Code copié : {code}',
       gearLabel:'À commencer ici',
@@ -2207,7 +2420,7 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       guideCriteria2:'2. Prix, disponibilité et promotions sont à vérifier sur chaque site officiel ; nous n’affichons aucun prix ici.',
       guideCriteria3:'3. Chaque thème (K-Beauty / Activités / Vols & séjour / eSIM & équipement) est présenté avec la raison de chaque choix.',
       guideCatalogTitle:'Catalogue complet (22 choix)',
-      guideCatKbeauty:'K-Beauty — Olive Young Global',
+      guideCatKbeauty:'K-Beauty — Amazon US',
       guideCatTours:'Activités & pass — Klook',
       guideCatFlights:'Vols & séjour — Trip.com',
       guideCatEsim:'eSIM & équipement — Saily / WOWPASS / Amazon',
@@ -2223,7 +2436,7 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       faq5q:'Comment trouver un vol moins cher vers Séoul ?',
       faq5a:'Comparez au même endroit vols directs et low cost depuis Tokyo ou votre ville. Les départs du week-end sont souvent moins chers en comparant deux à trois semaines à l’avance sur Trip.com.',
       faq6q:'Quels produits de beauté coréenne acheter chez Olive Young ?',
-      faq6a:'En plus des quatre incontournables — sérum Anua PDRN, cushion JUNGSAEMMOOL, crème Centellian24 Madeca et masques MEDIHEAL — nous ajoutons le booster celimax The Vita A Retinal Shot, la crème Dr. Althea 345 Relief Cream, l’appareil medicube AGE-R Booster Pro Mini Plus et le lot VT PDRN Essence 100 : huit choix, disponibles sur Olive Young Global.',
+      faq6a:'En plus des quatre incontournables — sérum Anua PDRN, cushion JUNGSAEMMOOL, crème Centellian24 Madeca et masques MEDIHEAL — nous ajoutons le booster celimax The Vita A Retinal Shot, la crème Dr. Althea 345 Relief Cream, l’appareil medicube AGE-R Booster Pro Mini Plus et le lot VT PDRN Essence 100 : huit choix, disponibles sur Amazon US.',
       faq7q:'Que recommandez-vous pour un hiver à Séoul ou un PVT ?',
       faq7a:'En hiver : l’excursion ski d’une journée à Elysian Gangchon, les activités à Séoul ou le billet Spa Land à Busan Centum City. Pour un PVT ou un long séjour : l’eSIM Saily 30 jours (formule « 2 premières semaines »), les cubes de rangement BAGAIL et un adaptateur universel — puis le Peak Design Tech Pouch, le casque Bose QuietComfort, le booster celimax Retinal Shot ou la crème Dr. Althea 345 Relief Cream.',
       guideSourceTitle:'Sources',
@@ -2241,7 +2454,7 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       results:'{n} Empfehlungen', sheetTitle:'Warum wir es empfehlen', offer:'Angebot', category:'Kategorie', close:'Schließen',
       noteShort:'Enthält Affiliate-Links. Preise und Bedingungen auf der offiziellen Seite.',
       toast:'Der Link zu diesem Produkt folgt in Kürze.', siteNote:'Angebot von',
-      tips:{kbeauty:'Zum offiziellen Olive Young Preis. Bestseller sind in Aktionswochen schnell weg.', tours:'Vor der Buchung Treffpunkt und Sprache des Guides prüfen.', flights:'Zwei bis drei Wochen vorher vergleichen – so finden sich günstige Wochenendflüge.', esim:'Nach der Landung aktivieren – QR-Code vor dem Abflug speichern.', gear:'Zum offiziellen Shoppreis – Reisezubehör am besten zwei Wochen vor der Abreise komplett haben.'},
+      tips:{kbeauty:'Amazon-US-Preis – Bestseller sind in Aktionswochen schnell weg.', tours:'Vor der Buchung Treffpunkt und Sprache des Guides prüfen.', flights:'Zwei bis drei Wochen vorher vergleichen – so finden sich günstige Wochenendflüge.', esim:'Nach der Landung aktivieren – QR-Code vor dem Abflug speichern.', gear:'Zum offiziellen Shoppreis – Reisezubehör am besten zwei Wochen vor der Abreise komplett haben.'},
       topNote:'Nur offizielle Partnerlinks · Preise stehen auf der jeweiligen Partnerseite',
       heroTagline:'Korea Reise & K-Beauty Select Shop',
       headerLink:'Reiseguide',
@@ -2266,6 +2479,12 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       topLabel:'Redaktions-Tipps',
       travelLabel:'Reise & Aufenthalt',
       travelTitle:'Übernachten & Fliegen in Korea',
+      travelTitleFlight:'Flüge nach Korea',
+      travelTitleHotel:'Hotels in Korea',
+      travelKoFlightsTitle:'Flights from Korea',
+      travelKoFlightsLead:'',
+      travelKoStaysTitle:'Stays abroad',
+      travelKoStaysLead:'',
       tabAll:'Alle',
       tabFlights:'Flüge',
       tabHotels:'Hotels',
@@ -2276,7 +2495,7 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       bannerCta:'Mehr ansehen',
       kbLabel:'K-Beauty-Bestseller',
       kbTitle:'Empfohlene K-Beauty-Produkte',
-      promoShip:'Olive Young Global — Versand aus Korea in 60+ Länder (ohne USA)',
+      promoShip:'Amazon US – K-Beauty-Bestseller, Versand durch Amazon (Amazon.com)',
       promoLabel:'Partner-Rabattcode',
       promoToast:'Code kopiert: {code}',
       gearLabel:'Hier starten',
@@ -2306,7 +2525,7 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       guideCriteria2:'2. Preise, Verfügbarkeit und Aktionen stehen auf der jeweiligen offiziellen Seite; hier zeigen wir keine Preise.',
       guideCriteria3:'3. Jedes Thema (K-Beauty / Touren / Flüge & Unterkunft / eSIM & Ausrüstung) ist mit einer kurzen Begründung für jede Empfehlung ausgewählt.',
       guideCatalogTitle:'Gesamtkatalog (22 Empfehlungen)',
-      guideCatKbeauty:'K-Beauty — Olive Young Global',
+      guideCatKbeauty:'K-Beauty — Amazon US',
       guideCatTours:'Touren & Pässe — Klook',
       guideCatFlights:'Flüge & Unterkunft — Trip.com',
       guideCatEsim:'eSIM & Reiseausrüstung — Saily / WOWPASS / Amazon',
@@ -2322,30 +2541,30 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       faq5q:'Wie finde ich günstigere Flüge nach Seoul?',
       faq5a:'Direkt- und Low-Cost-Flüge ab Tokio oder Ihrer Heimatstadt an einem Ort vergleichen. Wochenendabflüge sind oft günstiger, wenn Sie zwei bis drei Wochen vorher auf Trip.com vergleichen.',
       faq6q:'Welche koreanische Kosmetik sollte ich bei Olive Young kaufen?',
-      faq6a:'Neben den vier Klassikern – Anua PDRN Serum, JUNGSAEMMOOL Cushion, Centellian24 Madeca Cream und MEDIHEAL Maske – empfehlen wir den celimax The Vita A Retinal Shot Booster, die Dr. Althea 345 Relief Cream, das medicube AGE-R Booster Pro Mini Plus und das VT PDRN Essence 100 Doppelset: acht Tipps, alle bei Olive Young Global erhältlich.',
+      faq6a:'Neben den vier Klassikern – Anua PDRN Serum, JUNGSAEMMOOL Cushion, Centellian24 Madeca Cream und MEDIHEAL Maske – empfehlen wir den celimax The Vita A Retinal Shot Booster, die Dr. Althea 345 Relief Cream, das medicube AGE-R Booster Pro Mini Plus und das VT PDRN Essence 100 Doppelset: acht Tipps, alle bei Amazon US erhältlich.',
       faq7q:'Was empfehlen Sie für den Winter in Seoul oder ein Work & Travel?',
       faq7a:'Im Winter: die Elysian-Gangchon-Ski-Tagestour ab Seoul, Seoul-Aktivitäten oder das Spa-Land-Ticket in Busan Centum City. Für Work & Travel oder einen längeren Aufenthalt: die 30-Tage-Saily-eSIM (2-Wochen-Starter), BAGAIL-Packwürfel und ein Reisestecker – dazu das Peak Design Tech Pouch, der Bose QuietComfort Kopfhörer, der celimax Retinal Shot Booster oder die Dr. Althea 345 Relief Cream.',
       guideSourceTitle:'Quellen',
       guideSourceNote:'Produktinformationen und Aktionen beruhen auf den Angaben der offiziellen Seiten (Olive Young Global, Klook, Trip.com, Saily, WOWPASS, Amazon). Preise, Verfügbarkeit und Bedingungen stehen auf der jeweiligen offiziellen Seite. Diese Seite enthält Affiliate-Links.'
     },
     ko: {
-      heroAlt:'해 질 녘 남산에서 바라본 서울 스카이라인과 불 켜진 N서울타워',
-      kicker:'겨울호 특집', heroTitle:'한국의 베스트를,\nSEOUL PICK과 함께.',
-      heroDesc:'항공권·호텔·투어·eSIM부터 올리브영의 K-뷰티까지. 편집부가 공식 제휴 링크로 엄선했습니다.',
-      heroCta:'전체 셀렉션 보기', note:'SEOUL PICK은 한국의 「지금」을 모으는 편집부 가이드. 여행에 필요한 것과 K-뷰티 명품을 하나씩 엄선해 전합니다.',
+      heroAlt:'해 질 녘 서울의 스카이라인과 N서울타워',
+      kicker:'겨울호 특집', heroTitle:'해외 여행의 설렘을,\nSEOUL PICK과 함께.',
+      heroDesc:'한국에서 출발하는 해외 항공권·숙박·투어·eSIM부터 네이버 브랜드 커넥트의 K-뷰티까지. 편집부가 공식 제휴 링크로 엄선했습니다.',
+      heroCta:'전체 셀렉션 보기', note:'SEOUL PICK은 떠나는 여행을 준비하는 편집부 가이드. 해외로 떠날 때 필요한 것과 K-뷰티 명품을 하나씩 엄선해 전합니다.',
       themesTitle:'테마 컬렉션', themesAll:'전체 보기', topTitle:'오늘의 인기 추천',
       picks:'{n}선', ctaShopHome:'지금 구매', ctaShopCard:'지금 구매 →', ctaBookHome:'지금 예약', ctaBookCard:'지금 예약 →', ctaSoon:'준비 중 (Coming Soon)',
-      disclosure:'※ 이 페이지에는 제휴 마케팅 링크가 포함되어 있습니다. 상품의 가격·재고·조건은 각 공식 사이트에서 확인하세요. Amazon 어소시에이트로서 당사는 적격 판매를 통해 수익을 얻습니다.',
+      disclosure:'※ 이 페이지에는 제휴 마케팅 링크가 포함되어 있습니다. 상품의 가격·재고·조건은 각 공식 사이트에서 확인하세요. 네이버 브랜드 커넥트를 통해 구매 시 수수료를 제공받을 수 있습니다.',
       footer:'한국의 「지금」을, 매일 하나씩.', crumb:'테마', back:'뒤로',
       results:'{n}개 추천', sheetTitle:'추천 포인트', offer:'혜택', category:'카테고리', close:'닫기',
       noteShort:'※ 제휴 광고가 포함되어 있습니다. 가격·조건은 공식 사이트에서 확인하세요.',
       toast:'이 상품의 링크는 공개 예정입니다', siteNote:'판매 사이트',
-      tips:{kbeauty:'공식 파트너 가격으로. 세일 기간에는 재고가 빠르게 소진됩니다.', tours:'예약 전에 집결 장소와 가이드 언어를 확인하면 안심입니다.', flights:'출발 2~3주 전에 비교하면 주말 출발 저렴한 항공권을 찾기 쉽습니다.', esim:'개통은 입국 후에 해도 됩니다. 출국 전에 QR코드를 저장해 두세요.', gear:'공식 스토어 가격으로 구매할 수 있습니다. 여행 준비물은 출발 2주 전까지 갖추면 안심입니다.'},
+      tips:{kbeauty:'네이버 브랜드 커넥트 국내 최저가 픽. 세일 기간에는 재고가 빠르게 소진됩니다.', tours:'예약 전에 집결 장소와 가이드 언어를 확인하면 안심입니다.', flights:'출발 2~3주 전에 비교하면 주말 출발 저렴한 항공권을 찾기 쉽습니다.', esim:'개통은 도착 후에 해도 됩니다. 출국 전에 QR코드를 저장해 두세요.', gear:'교통 패스는 출국 전에 예약해 두면 도착 후 바로 사용할 수 있습니다.'},
       topNote:'공식 파트너 링크만 수록 · 가격은 각 공식 사이트에서 확인하세요',
-      heroTagline:'한국 여행 & K-뷰티 셀렉트숍',
+      heroTagline:'해외 여행 준비 & K-뷰티 셀렉트숍',
       headerLink:'여행 가이드',
       navKbeauty:'K-뷰티',
-      navTravel:'항공권·호텔',
+      navTravel:'항공권·숙박',
       navTours:'투어',
       navEsim:'여행 필수품',
       navGuide:'가이드',
@@ -2363,31 +2582,37 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       festNext:'다음 축제',
       catLabel:'카테고리',
       topLabel:'편집부의 추천',
-      travelLabel:'여행 & 숙박',
-      travelTitle:'서울에서의 「숙박·항공」',
+      travelLabel:'해외 여행',
+      travelTitle:'해외 항공권·숙박',
+      travelTitleFlight:'한국 출발 해외 항공권',
+      travelTitleHotel:'해외 숙박',
+      travelKoFlightsTitle:'한국 출발 해외 항공권',
+      travelKoFlightsLead:'인천·김포(서울) 출발 기준 — 일본·대만·미주·유럽 인기 노선을 Trip.com에서 한국어·원화(KRW)로 비교합니다.',
+      travelKoStaysTitle:'해외 숙박 — 일본·대만·미주·유럽',
+      travelKoStaysLead:'권역을 고르면 Trip.com에서 그 지역의 실제 호텔을 바로 찾아볼 수 있습니다.',
       tabAll:'전체',
       tabFlights:'항공권',
-      tabHotels:'호텔',
+      tabHotels:'숙박',
       actLabel:'액티비티',
-      actTitle:'한국에서 꼭 해볼 것',
+      actTitle:'해외 인기 액티비티',
       nextLabel:'다음',
       bannerSub:'병풀(Centella Asiatica)의 힘으로 건강한 피부를',
       bannerCta:'자세히 보기',
       kbLabel:'K-뷰티 베스트셀러',
-      kbTitle:'추천 K-뷰티',
-      promoShip:'Olive Young Global — 한국에서 60개국 이상으로 배송(미국 50개 주·DC 제외)',
+      kbTitle:'네이버 브랜드 커넥트 K-뷰티',
+      promoShip:'네이버 브랜드 커넥트 — 국내 배송 최저가 픽',
       promoLabel:'파트너 우대 코드',
       promoToast:'프로모 코드를 복사했습니다: {code}',
       gearLabel:'여기서 시작하세요',
-      gearTitle:'여행 필수품 — eSIM·WOWPASS·Klook',
+      gearTitle:'여행 필수품 — eSIM·교통 패스·투어',
       safetyNotice:'※ 저용량 보조배터리는 보호 파우치에 담아 기내 휴대가 가능하지만, 안전 검사를 거치지 않은 중국산 저가형 제품의 위험성을 고려하여 저희 사이트에서는 보조배터리를 일절 취급하지 않습니다. 고객님의 너그러운 양해를 부탁드립니다.',
       amzLabel:'여행 용품 — Amazon',
       amzTitle:'여행에 유용한 가젯',
       shipLabel:'배송 안내',
       shipTitle:'배송은 각 공식 파트너가 담당합니다',
       shipLead:'SEOUL PICK은 각 공식 사이트로 연결되는 제휴 링크를 소개하는 셀렉트숍입니다. 배송·배송비·조건은 파트너마다 다릅니다.',
-      shipOY:'한국에서 60개국 이상으로 배송(미국 50개 주·DC 제외)',
-      shipAmz:'상품마다 다릅니다(미국·일본 내 배송, 일부는 AmazonGlobal로 한국 배송)',
+      shipOY:'네이버 브랜드 커넥트 상품은 국내 배송입니다',
+      shipAmz:'해외 배송 상품은 취급하지 않습니다',
       shipDigital:'eSIM·티켓 등 디지털 상품은 예약 후 각 공식 사이트 안내에 따라 받을 수 있습니다',
       shipMore:'각 상품 카드의 배송 안내와 여행 가이드도 확인해 주세요',
       footColLang:'언어',
@@ -2398,34 +2623,34 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       footGuideFaq:'자주 묻는 질문',
       footGuideShip:'배송 안내',
       guideTitle:'여행 준비 가이드 & 자주 묻는 질문',
-      guideLead:'SEOUL PICK은 한국 여행과 K-뷰티를 위한 편집부 셀렉트숍입니다. 항공권·호텔·eSIM·교통카드부터 올리브영에서 살 수 있는 화장품, 겨울 서울·스키 투어까지 공식 제휴 링크로 엄선해 소개합니다.',
-      guideMeta:'최종 업데이트: 2026년 12월 25일 · 편집: SEOUL PICK 편집부 · 지원 언어: English / 日本語 / 한국어 / 繁體中文 / Français / Deutsch',
+      guideLead:'SEOUL PICK은 한국에서 떠나는 해외 여행과 K-뷰티를 위한 편집부 셀렉트숍입니다. 항공권·해외 숙박·eSIM·교통 패스부터 네이버 브랜드 커넥트에서 고른 K-뷰티까지 공식 제휴 링크로 엄선해 소개합니다.',
+      guideMeta:'최종 업데이트: 2026년 12월 26일 · 편집: SEOUL PICK 편집부 · 지원 언어: English / 日本語 / 한국어 / 繁體中文 / Français / Deutsch',
       guideCriteriaTitle:'선정 기준(편집부의 3가지 규칙)',
       guideCriteria1:'1. 공식 사이트에서 지금 바로 구매·예약할 수 있는 실제 상품과 플랜만 소개합니다.',
       guideCriteria2:'2. 가격·재고·캠페인은 각 공식 사이트에서 확인하는 것으로 하며, 이 페이지에서는 가격을 표시하지 않습니다.',
-      guideCriteria3:'3. 목적별(K-뷰티 / 투어 / 항공권·호텔 / eSIM·여행 용품)로 모든 상품에 선택 이유를 붙여 엄선해 소개합니다.',
-      guideCatalogTitle:'수록 상품 카탈로그(총 22개)',
-      guideCatKbeauty:'K-Beauty — Olive Young Global',
+      guideCriteria3:'3. 목적별(네이버 K-뷰티 / 투어·패스 / 항공권·해외 숙박 / eSIM·교통 패스)로 모든 상품에 선택 이유를 붙여 엄선해 소개합니다.',
+      guideCatalogTitle:'수록 상품 카탈로그(총 20개)',
+      guideCatKbeauty:'K-Beauty — 네이버 브랜드 커넥트',
       guideCatTours:'투어 & 패스 — Klook',
-      guideCatFlights:'항공권 & 호텔 — Trip.com',
-      guideCatEsim:'eSIM & 여행 용품 — Saily / WOWPASS / Amazon',
+      guideCatFlights:'항공권 & 해외 숙박 — Trip.com',
+      guideCatEsim:'eSIM & 교통 패스 — Airalo / Klook',
       faqTitle:'자주 묻는 질문(FAQ)',
-      faq1q:'서울 여행에서 가장 먼저 준비할 것은 무엇인가요?',
-      faq1a:'먼저 「통신」「환전과 교통」「이동과 숙박」 세 가지를 챙기세요. 통신은 한국 eSIM, 환전과 교통은 WOWPASS 프리페이드 카드, 이동과 숙박은 Trip.com에서 항공권과 호텔을 비교하는 것이 좋습니다. 겨울에 방문한다면 스키 투어와 일루미네이션 체험을 Klook에서 미리 예약해 두면 안심입니다.',
-      faq2q:'한국에서 쓸 수 있는 eSIM이 있나요? 도착하면 바로 사용할 수 있나요?',
-      faq2a:'Saily의 한국 eSIM 데이터 플랜은 QR코드만 스캔하면 입국 후 바로 온라인 상태가 됩니다. 공항 Wi-Fi를 기다릴 필요가 없습니다. 개통은 입국 후에 해도 되니 출국 전에 QR코드를 저장해 두세요.',
-      faq3q:'한국에서 환전과 교통카드는 어떻게 해야 하나요?',
-      faq3a:'WOWPASS 프리페이드 카드는 환전과 T-money(교통카드)를 한 장으로 합쳐 주는 공항 수령 카드입니다. 인천공항이나 명동역에서 받을 수 있고, 여행 중 결제를 이 카드 하나로 간편하게 할 수 있습니다.',
-      faq4q:'서울 호텔은 어느 지역이 좋은가요?',
-      faq4a:'처음이라면 명동을 거점으로 하면 관광과 쇼핑, 이동이 편합니다. SEOUL PICK에서는 명동·동대문·강남 지역별로 리뷰와 역에서의 거리로 호텔을 비교할 수 있는 페이지를 소개합니다.',
-      faq5q:'서울 가는 항공권은 어떻게 찾아야 저렴한가요?',
-      faq5a:'직항과 저가항공을 한 번에 비교할 수 있습니다. 주말 출발 항공권은 저렴한 날을 찾기 쉬우니 출발 2~3주 전에 Trip.com에서 비교해 보세요.',
-      faq6q:'올리브영에서 꼭 사야 할 한국 화장품은 무엇인가요?',
-      faq6a:'SEOUL PICK에서는 아누아 PDRN 세럼, JUNGSAEMMOOL 쿠션, Centellian24 마데카 크림, 메디힐 마스크의 대표 4종에 더해 celimax 레티날샷 부스터, Dr. Althea 345 릴리프 크림, medicube AGE-R 부스터 프로 미니 플러스, VT PDRN 에센스 100 더블 세트까지, Olive Young Global 공식 사이트에서 살 수 있는 8종을 엄선했습니다.',
-      faq7q:'겨울 서울이나 워홀을 준비한다면 무엇을 추천하나요?',
-      faq7a:'겨울에는 서울 출발 엘리시안 강촌 스키 일일투어, 서울 인기 액티비티 & 투어, 부산 센텀시티 스파랜드 입장권을 추천합니다. 워홀이나 장기 체류라면 30일 플랜 Saily eSIM(워홀 2주 스타터)과 BAGAIL 패킹 큐브, 만능 변환 플러그에 더해 Peak Design 테크 파우치, Bose QuietComfort 헤드폰, celimax 레티날샷 부스터, Dr. Althea 345 릴리프 크림도 후보입니다.',
+      faq1q:'해외 여행에서 가장 먼저 준비할 것은 무엇인가요?',
+      faq1a:'「통신」「교통」「이동과 숙박」 세 가지를 먼저 챙기세요. 통신은 Airalo 해외 eSIM, 교통은 JR 패스·타이베이 펀 패스 같은 현지 교통 패스, 이동과 숙박은 Trip.com에서 한국 출발 항공권과 일본·대만·미주·유럽 숙소를 비교하는 것이 좋습니다.',
+      faq2q:'해외에서 쓸 수 있는 eSIM이 있나요? 도착하면 바로 사용할 수 있나요?',
+      faq2a:'Airalo의 일본·대만 eSIM은 QR코드만 스캔하면 도착 후 바로 온라인 상태가 됩니다. 개통은 도착 후에 해도 되니 출국 전에 QR코드를 저장해 두세요.',
+      faq3q:'일본·대만 현지 교통 패스는 무엇을 쓰면 좋나요?',
+      faq3a:'일본은 전국 JR 패스나 도쿄·오사카의 교통 티켓, 대만은 타이베이 트랜스포트 펀 패스가 좋습니다. Klook 제휴 링크로 한국어로 예약할 수 있습니다.',
+      faq4q:'해외 숙소는 어느 지역으로 찾는 게 좋나요?',
+      faq4a:'일본·대만·미주·유럽 네 권역으로 나눠 일정과 동선에 맞게 고르세요. SEOUL PICK에서는 Trip.com 제휴 링크로 일본(도쿄·오사카·후쿠오카·삿포로), 대만(타이베이·가오슝·타이중), 미주(뉴욕·로스앤젤레스·마이애미), 유럽(파리·로마·런던·뮌헨) 숙소를 바로 찾아볼 수 있습니다.',
+      faq5q:'한국에서 출발하는 해외 항공권은 어떻게 찾아야 저렴한가요?',
+      faq5a:'서울(인천·김포) 출발 도쿄·타이베이·뉴욕·파리 노선을 직항과 경유 한 번에 비교할 수 있습니다. 주말 출발 항공권은 저렴한 날을 찾기 쉬우니 출발 2~3주 전에 Trip.com에서 비교해 보세요.',
+      faq6q:'출국 전에 챙기기 좋은 K-뷰티는 무엇인가요?',
+      faq6a:'네이버 브랜드 커넥트에서 고른 라운드랩 자작나무 수분 선크림, 닥터지 배리어.D 크림, 아누아 PDRN 캡슐 세럼, 토리든 클렌징폼 등 8종을 소개합니다. 모두 국내 배송이라 출국 전에 미리 받아 가방에 넣기 좋습니다.',
+      faq7q:'환전·교통·eSIM은 출국 전에 무엇을 준비하나요?',
+      faq7a:'일본·대만·미주·유럽 여행이라면 Airalo eSIM을 미리 설치하고, JR 패스·타이베이 펀 패스 같은 교통 패스를 예약해 두면 도착 후 바로 이동할 수 있습니다. 현지 통화는 공항보다 시내 환전소나 카드 결제를 함께 준비하는 것이 좋습니다.',
       guideSourceTitle:'참고·출처',
-      guideSourceNote:'상품 정보·혜택은 각 공식 사이트(Olive Young Global, Klook, Trip.com, Saily, WOWPASS, Amazon)의 표시를 기준으로 합니다. 가격·재고·조건은 각 공식 사이트에서 확인해 주세요. 이 페이지에는 제휴 광고가 포함되어 있습니다.'
+      guideSourceNote:'상품 정보·혜택은 각 공식 사이트(네이버 브랜드 커넥트, Klook, Trip.com, Airalo)의 표시를 기준으로 합니다. 가격·재고·조건은 각 공식 사이트에서 확인해 주세요. 이 페이지에는 제휴 광고가 포함되어 있습니다.'
     }
   };
 
@@ -2507,12 +2732,12 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
     ko: {
       market:'ko', banner:'assets/holiday/holiday-ko.jpg',
       eyebrow:'크리스마스 · 연말 시즌 픽',
-      title:'크리스마스 · 연말, 국내에서 즐기는 겨울',
-      lead:'연말과 겨울을 국내에서 알차게 — 서울·부산 호캉스에 네이버 브랜드 커넥트에서 고른 국내 배송 최저가 K-뷰티 선물까지, 4가지를 골랐습니다.',
+      title:'크리스마스 · 연말, 해외로 떠나는 겨울',
+      lead:'연말과 겨울을 해외에서 — Trip.com으로 떠나는 항공권과 숙소, 출국 전 챙기기 좋은 네이버 브랜드 커넥트 K-뷰티 선물까지 4가지를 골랐습니다.',
       note:'네이버 브랜드 커넥트 할인율은 2026-12-24 기준이며 가격·혜택은 상품 페이지에서 확인하세요. 트립닷컴 요금은 날짜·검색 시점에 따라 달라집니다. 이 코너에는 제휴 광고가 포함됩니다.',
       cards:[
-        {tag:'숙소 · 서울',title:'서울 연말 호캉스',desc:'연말·연휴 서울 호텔을 명동·동대문·강남에서 비교. 트립닷컴 한국어·원화(KRW)로 확인하세요.',cta:'지금 예약',href:'https://kr.trip.com/hotels/seoul-hotels-list-274/?checkin=2026-12-30&checkout=2027-01-02&adult=1&crn=1&locale=ko-KR&curr=KRW&Allianceid=11735382&SID=338476755&trip_sub3=D22236272',img:'assets/hotel-myeongdong.jpg',alt:'밤 풍경이 보이는 서울 호텔 객실'},
-        {tag:'숙소 · 부산',title:'부산 겨울 바다 여행',desc:'해운대·광안리 겨울 바다와 온천, 연말 일정으로 부산 호텔을 트립닷컴에서 비교하세요.',cta:'지금 예약',href:'https://kr.trip.com/hotels/busan-hotels-list-253/?checkin=2026-12-30&checkout=2027-01-02&adult=2&crn=1&locale=ko-KR&curr=KRW&Allianceid=11735382&SID=338476755&trip_sub3=D22236272',img:'assets/busan-sky.jpg',alt:'부산 해운대와 광안리의 밤 풍경'},
+        {tag:'항공권 · 일본',title:'서울 → 도쿄 연말 항공권',desc:'연말·연휴 도쿄 항공권을 트립닷컴에서 한국어·원화(KRW)로 비교하세요.',cta:'지금 예약',href:'https://kr.trip.com/flights/showfarefirst?dcity=sel&acity=tyo&ddate=2026-12-30&rdate=2027-01-02&triptype=rt&class=y&quantity=1&locale=ko-KR&curr=KRW&Allianceid=11735382&SID=338476755&trip_sub1=seoulpick_ko_holiday&trip_sub3=D22236272',img:'events/img/tokyo-roppongi-christmas.jpg',alt:'도쿄 롯폰기 힐즈 크리스마스 일루미네이션'},
+        {tag:'숙소 · 대만',title:'연말 타이베이 숙소',desc:'연말·연휴 타이베이 호텔을 트립닷컴에서 한국어·원화(KRW)로 비교하세요.',cta:'지금 예약',href:'https://kr.trip.com/hotels/taipei-hotels-list-617/?checkin=2026-12-30&checkout=2027-01-02&adult=1&crn=1&locale=ko-KR&curr=KRW&Allianceid=11735382&SID=338476755&trip_sub1=seoulpick_ko_holiday&trip_sub3=D22236272',img:'events/img/taipei-101-nye.jpg',alt:'타이베이 101 새해 불꽃놀이'},
         {tag:'K-뷰티 선물 · 네이버',off:'−59%',title:'닥터지 더모이스처 배리어.D 인텐스 크림 100mL×2',desc:'네이버 브랜드 커넥트 국내 최저가 픽. 촉촉한 장벽 크림 듀오 · 리뷰 13,726.',cta:'네이버에서 보기',href:'https://m.brand.naver.com/dr-g/products/10107100203?NaPm=ct%3Dmy16vje3%7Cci%3Daffiliate%7Ctr%3Daff%7Ctrx%3D1031345481793472%7Chk%3Dd76626b51cf233415bba9d093bcbfe507a0dc69c&originChannelInfo=ac%3DUNKNOWN%7Cctid%3D%7Ccid%3D',img:'lucky/img/drg-barrier.jpg',alt:'닥터지 더모이스처 배리어.D 인텐스 크림'},
         {tag:'K-뷰티 선물 · 네이버',off:'−56%',title:'아누아 PDRN 히알루론산 캡슐 세럼 30mL×2',desc:'네이버 브랜드 커넥트 국내 최저가 픽. 1+1 PDRN 캡슐 세럼 · 리뷰 2,162.',cta:'네이버에서 보기',href:'https://m.brand.naver.com/anua/products/12286413318?NaPm=ct%3Dmy16v80v%7Cci%3Daffiliate%7Ctr%3Daff%7Ctrx%3D1014480195278208%7Chk%3D8cd4732578a37c93a1e8fd0c60211fd211aa4af7&originChannelInfo=ac%3DUNKNOWN%7Cctid%3D%7Ccid%3D',img:'lucky/img/anua-30.jpg',alt:'아누아 PDRN 히알루론산 캡슐 세럼'},
       ]
@@ -2534,7 +2759,8 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
   function Lb(o){ return esc(L(o)).replace(/\n/g, '<br>'); }
   function plainTitle(p){ return L(p.title).replace(/\n/g, ' '); }
   function t(){ return T[state.lang]; }
-  function byId(id){ for(var i=0;i<PRODUCTS.length;i++){ if(PRODUCTS[i].id===id) return PRODUCTS[i]; } return null; }
+  function activeProducts(){ return state.lang === 'ko' ? KO_PRODUCTS : PRODUCTS; }
+  function byId(id){ var list = activeProducts(); for(var i=0;i<list.length;i++){ if(list[i].id===id) return list[i]; } return null; }
   function linkFor(p){ if (!p || !p.links) return ''; return typeof p.links === 'string' ? p.links : (p.links[state.lang] || p.links['default'] || ''); }
   function isSoon(p){ return p.status === 'coming_soon' || !linkFor(p); }
   function ctaLabel(p, card){
@@ -2555,6 +2781,7 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
   function themeChapter(cat){ return state.lang === 'ko' ? (THEME_CHAPTER_KO[cat] || '에디션') : (THEME_CHAPTER[cat] || 'EDITION'); }
   function siteKey(p){
     var s = (L(p.site) || '').toLowerCase();
+    if (s.indexOf('naver') >= 0) return 'naver';
     if (s.indexOf('olive') >= 0) return 'oy';
     if (s.indexOf('klook') >= 0) return 'klook';
     if (s.indexOf('saily') >= 0 || s.indexOf('airalo') >= 0) return 'saily';
@@ -2567,9 +2794,11 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
     if (k === 'saily') return '<span class="partner-badge badge-saily" aria-hidden="true"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13"></path><path d="M22 2L15 22L11 13L2 9L22 2Z"></path></svg><span>saily</span></span>';
     if (k === 'oy') return '<span class="partner-badge badge-oy" aria-hidden="true">Olive<br>Young</span>';
     if (k === 'amz') return '<span class="partner-badge badge-amz" aria-hidden="true">Amazon</span>';
+    if (k === 'naver') return '<span class="partner-badge badge-naver" aria-hidden="true">N</span>';
     return '<span class="partner-badge badge-trip" aria-hidden="true">Trip.com</span>';
   }
   function brandKey(id){
+    if (KO_KB_BRAND_MAP[id]) return KO_KB_BRAND_MAP[id];
     var map = {'kb-serum':'anua','kb-cushion':'jungsaemmool','kb-moist':'centellian24','kb-mask':'mediheal','kb-retinal':'celimax','kb-althea':'dralthea','kb-mini':'medicube','kb-pdrn':'vt'};
     return map[id] || 'other';
   }
@@ -2679,7 +2908,7 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
     var tr = t();
     document.documentElement.lang = state.lang === 'zh-TW' ? 'zh-Hant' : state.lang;
     document.title = (state.lang === 'ja' ? 'SEOUL PICK — 韓国トラベル＆K-ビューティ セレクト'
-      : state.lang === 'ko' ? 'SEOUL PICK — 한국 여행 & K-뷰티 셀렉트'
+      : state.lang === 'ko' ? 'SEOUL PICK — 해외 여행 준비 & K-뷰티 셀렉트'
       : state.lang === 'zh-TW' ? 'SEOUL PICK — 韓國旅行＆K-Beauty 選物'
       : state.lang === 'fr' ? 'SEOUL PICK — Voyage en Corée & K-Beauty'
       : state.lang === 'de' ? 'SEOUL PICK — Korea Reise & K-Beauty'
@@ -2693,7 +2922,29 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
     for (var j=0;j<btns.length;j++){ btns[j].setAttribute('aria-pressed', btns[j].getAttribute('data-lang') === state.lang ? 'true' : 'false'); }
     var allLang = document.querySelectorAll('button[data-lang]');
     for (var k=0;k<allLang.length;k++){ allLang[k].setAttribute('aria-pressed', allLang[k].getAttribute('data-lang') === state.lang ? 'true' : 'false'); }
+    var isKo = state.lang === 'ko';
+    var gsec = document.getElementById('gear'); if (gsec) gsec.hidden = isKo;
+    var bsec = document.getElementById('bannerSection'); if (bsec) bsec.hidden = isKo;
+    var pcw = document.getElementById('promoCodeWrap');
+    if (pcw) pcw.style.display = (state.lang === 'ja' || state.lang === 'zh-TW') ? '' : 'none';
+    var nOy = document.getElementById('shipNameOY'), nDig = document.getElementById('shipNameDigital');
+    if (nOy) nOy.textContent = isKo ? '네이버 브랜드 커넥트' : 'Olive Young Global';
+    if (nDig) nDig.textContent = isKo ? 'Trip.com · Klook · Airalo' : 'Trip.com · Klook · Saily';
+    var liAmz = document.getElementById('shipLiAmz'); if (liAmz) liAmz.hidden = isKo;
+    toggleTravelUI(); setTravelHeading();
     renderGuide();
+  }
+  function toggleTravelUI(){
+    var inb = document.getElementById('travelInbound'), ko = document.getElementById('travelKo');
+    if (!inb || !ko) return;
+    var isKo = state.lang === 'ko';
+    inb.hidden = isKo; ko.hidden = !isKo;
+  }
+  function setTravelHeading(){
+    var el = document.getElementById('travelTitle');
+    if (!el || state.lang === 'ko') return;
+    var tr = t();
+    el.textContent = state.travel === 'flight' ? (tr.travelTitleFlight || tr.travelTitle) : (state.travel === 'hotel' ? (tr.travelTitleHotel || tr.travelTitle) : tr.travelTitle);
   }
 
   /* Editorial guide catalog — re-rendered from PRODUCTS in the active language */
@@ -2702,7 +2953,7 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
     var tr = t();
     var groups = [['kbeauty','guideCatKbeauty'],['tours','guideCatTours'],['flights','guideCatFlights'],['esim','guideCatEsim']];
     guideCatalog.innerHTML = groups.map(function(g){
-      var list = PRODUCTS.filter(function(p){ return p.cat === g[0]; });
+      var list = activeProducts().filter(function(p){ return p.cat === g[0]; });
       return '<div class="guide__cat"><h3 class="guide__group">' + esc(tr[g[1]]) + '</h3><ul class="guide__items">' +
         list.map(function(p){
           var ttl = L(p.title).replace(/\n/g, ' ');
@@ -2776,6 +3027,17 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
      startDate - 30 days <= today <= startDate - 14 days (mode: ko -> outbound, others -> inbound).
      ?previewDate=YYYY-MM-DD overrides "today" for verification. */
   var festData = null, festActive = 0, festTimer = null, festPaused = false, festMatches = [];
+  var FEST_REGION_ORDER = ['japan','taiwan','hongkong','usa','europe'];
+  var REGION_LABEL = {
+    ko: {japan:'일본', taiwan:'대만', hongkong:'홍콩', usa:'미주', europe:'유럽', seoul:'서울', busan:'부산', jeju:'제주', region:'강원·지방'},
+    en: {japan:'Japan', taiwan:'Taiwan', hongkong:'Hong Kong', usa:'Americas', europe:'Europe', seoul:'Seoul', busan:'Busan', jeju:'Jeju', region:'Gangwon & regions'},
+    ja: {japan:'日本', taiwan:'台湾', hongkong:'香港', usa:'アメリカ', europe:'ヨーロッパ', seoul:'ソウル', busan:'釜山', jeju:'済州', region:'江原・地方'},
+    'zh-TW': {japan:'日本', taiwan:'台灣', hongkong:'香港', usa:'美洲', europe:'歐洲', seoul:'首爾', busan:'釜山', jeju:'濟州', region:'江原・地方'},
+    fr: {japan:'Japon', taiwan:'Taïwan', hongkong:'Hong Kong', usa:'Amériques', europe:'Europe', seoul:'Séoul', busan:'Busan', jeju:'Jeju', region:'Gangwon & régions'},
+    de: {japan:'Japan', taiwan:'Taiwan', hongkong:'Hongkong', usa:'Amerika', europe:'Europa', seoul:'Seoul', busan:'Busan', jeju:'Jeju', region:'Gangwon & Regionen'}
+  };
+  var FEST_DAYS = { ko:'D-{n}', en:'D-{n}', ja:'D-{n}', 'zh-TW':'D-{n}', fr:'J-{n}', de:'D-{n}' };
+  var FEST_LIVE = { ko:'진행 중', en:'On now', ja:'開催中', 'zh-TW':'進行中', fr:'En cours', de:'Läuft' };
   function festToday(){
     try {
       var pd = new URLSearchParams(location.search).get('previewDate');
@@ -2785,6 +3047,18 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
   }
   function festParse(s){ var a = s.split('-'); return Date.UTC(+a[0], +a[1] - 1, +a[2]); }
   function festMode(){ return state.lang === 'ko' ? 'outbound' : 'inbound'; }
+  function festRegionLabel(ev){
+    var m = REGION_LABEL[state.lang] || REGION_LABEL.en;
+    return m[ev.region] || ev.region;
+  }
+  function festDaysLeft(ev){ return Math.round((festParse(ev.startDate) - festToday()) / 86400000); }
+  function festDday(ev){
+    var s = festParse(ev.startDate), e = festParse(ev.endDate), today = festToday();
+    if (today > e) return FEST_LIVE[state.lang] || 'Ended';
+    if (today >= s) return FEST_LIVE[state.lang] || 'On now';
+    return (FEST_DAYS[state.lang] || 'D-{n}').replace('{n}', festivalNum(ev));
+  }
+  function festivalNum(ev){ return Math.max(0, festDaysLeft(ev)); }
   function festText(o){
     if (o == null) return '';
     if (typeof o === 'string') return o;
@@ -2795,28 +3069,56 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
     if (typeof l === 'string') return l;
     return l[state.lang] || l.en || l.ko || '';
   }
+  function festGolden(ev, today){ var s = festParse(ev.startDate); return today >= s - 30 * 86400000 && today <= s - 14 * 86400000; }
+  function festByStart(a, b){ return festParse(a.startDate) - festParse(b.startDate); }
+  /* ko: always 5 slides — ① Japan ② Taiwan ③ Hong Kong ④ Americas ⑤ Europe.
+     For each region: the golden-time (D-30~D-14) festival first, else the earliest upcoming one.
+     Other languages: always 3 slides — Korea inbound festivals (golden-time first, then earliest upcoming). */
   function festMatchesNow(){
     if (!festData || !festData.events) return [];
-    var today = festToday(), mode = festMode();
-    return festData.events.filter(function(ev){
-      if (ev.mode !== mode) return false;
-      var s = festParse(ev.startDate);
-      return today >= s - 30 * 86400000 && today <= s - 14 * 86400000;
-    }).sort(function(a, b){ return festParse(a.startDate) - festParse(b.startDate); });
+    var today = festToday();
+    if (state.lang === 'ko'){
+      var out = festData.events.filter(function(ev){ return ev.mode === 'outbound'; });
+      var res = [];
+      FEST_REGION_ORDER.forEach(function(r){
+        var pool = out.filter(function(ev){ return ev.region === r; });
+        var up = pool.filter(function(ev){ return festParse(ev.endDate) >= today; }).sort(festByStart);
+        var gold = up.filter(function(ev){ return festGolden(ev, today); });
+        var pick = gold.length ? gold[0] : up[0];
+        if (!pick){ var past = pool.slice().sort(function(a, b){ return festParse(b.startDate) - festParse(a.startDate); }); pick = past[0]; }
+        if (pick) res.push(pick);
+      });
+      return res;
+    }
+    var inb = festData.events.filter(function(ev){ return ev.mode === 'inbound'; });
+    var upIn = inb.filter(function(ev){ return festParse(ev.startDate) >= today; }).sort(festByStart);
+    var goldIn = upIn.filter(function(ev){ return festGolden(ev, today); });
+    var chosen = goldIn.slice();
+    upIn.forEach(function(ev){ if (chosen.indexOf(ev) < 0 && chosen.length < 3) chosen.push(ev); });
+    chosen.sort(festByStart);
+    return chosen.slice(0, 3);
   }
   function festStop(){ if (festTimer){ clearInterval(festTimer); festTimer = null; } }
   function festStart(){
     festStop();
     if (festMatches.length < 2 || reduceMotion) return;
-    festTimer = setInterval(function(){ if (!festPaused) festShow(festActive + 1); }, 6500);
+    festTimer = setInterval(function(){ if (!festPaused) festShow(festActive + 1); }, 6000);
   }
+  var KO_FEST_IMGS = {
+    japan:{flight:'events/img/tokyo-cherry.jpg', hotel:'events/img/kyoto-gion.jpg', tour:'events/img/osaka-tenjin.jpg', esim:'assets/esim-jp.svg'},
+    taiwan:{flight:'events/img/taipei-101-nye.jpg', hotel:'events/img/taichung-jazz.jpg', tour:'events/img/kaohsiung-megaport.jpg', esim:'assets/esim-tw.svg'},
+    hongkong:{flight:'events/img/hongkong-cny-fireworks.jpg', hotel:'events/img/hongkong-cny-parade.jpg', tour:'events/img/hongkong-cny-fireworks.jpg', esim:'assets/esim-hk.svg'},
+    usa:{flight:'events/img/times-square-ball.jpg', hotel:'events/img/coachella.jpg', tour:'events/img/ultra-miami.jpg', esim:'assets/esim-us.svg'},
+    europe:{flight:'events/img/paris-christmas-market.jpg', hotel:'events/img/venice-carnival.jpg', tour:'events/img/edinburgh-fringe.jpg', esim:'assets/esim-eu.svg'}
+  };
   function festEssHTML(ev){
     var tr = t(), city = festText(ev.city), title = festText(ev.title), rel = ' target="_blank" rel="sponsored noopener noreferrer"';
+    var ei = state.lang === 'ko' ? (KO_FEST_IMGS[ev.region] || KO_FEST_IMGS.japan) : null;
     var cards = [
-      ['flight', 'assets/flight.jpg', tr.festFlight, tr.ctaBookHome],
-      ['hotel', 'assets/hotel-myeongdong.jpg', tr.festHotel, tr.ctaBookHome],
-      ['tour', 'assets/tour-night.jpg', tr.festTour, tr.ctaBookHome],
-      ['esim', 'assets/esim-kr.svg', tr.festEsim, tr.ctaShopHome]
+      ['flight', ei ? ei.flight : 'assets/flight.jpg', tr.festFlight, tr.ctaBookHome],
+      ['hotel', ei ? ei.hotel : 'assets/hotel-myeongdong.jpg', tr.festHotel, tr.ctaBookHome],
+      ['tour', ei ? ei.tour : 'assets/tour-night.jpg', tr.festTour, tr.ctaBookHome],
+      ['esim', ei ? ei.esim : 'assets/esim-kr.svg', tr.festEsim, tr.ctaShopHome]
     ];
     return cards.map(function(c){
       var href = festLink(ev, c[0]);
@@ -2838,7 +3140,7 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
     var dots = document.querySelectorAll('#festDots .fest-dot');
     for (var j = 0; j < dots.length; j++) dots[j].classList.toggle('is-active', j === festActive);
     var ev = festMatches[festActive];
-    var dd = Math.round((festParse(ev.startDate) - festToday()) / 86400000);
+    var dd = festivalNum(ev);
     var ey = document.getElementById('festEyebrow'); if (ey) ey.textContent = t().festEyebrow.replace('{d}', dd);
     var sub = document.getElementById('festEssSub'); if (sub) sub.textContent = t().festEssSub.replace('{d}', dd);
     var grid = document.getElementById('festEssGrid'); if (grid) grid.innerHTML = festEssHTML(ev);
@@ -2849,15 +3151,18 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
     var slides = document.getElementById('festSlides');
     if (!slides) return;
     slides.innerHTML = festMatches.map(function(e, i){
-      var title = festText(e.title), meta = festText(e.city) + ' · ' + festText(e.dateLabel);
-      return '<a class="fest-slide' + (i === festActive ? ' is-active' : '') + '" href="events/' + esc(qs) + '#event-' + esc(e.id) + '" aria-label="' + esc(title) + '">' +
-        '<img src="events/' + esc(e.image) + '" alt="' + esc(title) + '" loading="' + (i === 0 ? 'eager' : 'lazy') + '" decoding="async">' +
-        '<span class="fest-slide-cap"><span class="fest-slide-title">' + esc(title) + '</span><span class="fest-slide-meta">' + esc(meta) + '</span></span>' +
+      var title = festText(e.title), city = festText(e.city), dateL = festText(e.dateLabel);
+      var meta = city + ' · ' + dateL;
+      var region = festRegionLabel(e) + ' · ' + festDday(e);
+      return '<a class="fest-slide' + (i === festActive ? ' is-active' : '') + '" href="events/' + esc(qs) + '#event-' + esc(e.id) + '" aria-label="' + esc(region + ' — ' + title) + '">' +
+        '<img class="fest-slide-img" src="events/' + esc(e.image) + '" alt="' + esc(title) + '" loading="' + (i === 0 ? 'eager' : 'lazy') + '" decoding="async">' +
+        '<span class="fest-sheen" aria-hidden="true"></span>' +
+        '<span class="fest-slide-cap"><span class="fest-slide-region">' + esc(region) + '</span><span class="fest-slide-title">' + esc(title) + '</span><span class="fest-slide-meta">' + esc(meta) + '</span></span>' +
       '</a>';
     }).join('');
     var dots = document.getElementById('festDots');
     if (dots) dots.innerHTML = festMatches.map(function(e, i){
-      return '<button type="button" class="fest-dot' + (i === festActive ? ' is-active' : '') + '" data-fest-dot="' + i + '" aria-label="' + esc(festText(e.title)) + '"></button>';
+      return '<button type="button" class="fest-dot' + (i === festActive ? ' is-active' : '') + '" data-fest-dot="' + i + '" aria-label="' + esc(festRegionLabel(e) + ' — ' + festText(e.title)) + '"></button>';
     }).join('');
     var et = document.getElementById('festEssTitle'); if (et) et.textContent = tr.festEssTitle;
     var prev = document.getElementById('festPrev'); if (prev) prev.setAttribute('aria-label', tr.festPrev);
@@ -2903,13 +3208,15 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
     });
     var stage = document.getElementById('festFrame');
     if (stage){
-      var pause = function(){ festPaused = true; }, resume = function(){ festPaused = false; };
+      var pause = function(){ festPaused = true; stage.classList.add('is-playing'); };
+      var resume = function(){ festPaused = false; stage.classList.remove('is-playing'); };
       stage.addEventListener('mouseenter', pause);
       stage.addEventListener('mouseleave', resume);
       stage.addEventListener('focusin', pause);
       stage.addEventListener('focusout', resume);
       stage.addEventListener('touchstart', pause, { passive: true });
       stage.addEventListener('touchend', resume, { passive: true });
+      stage.addEventListener('touchcancel', resume, { passive: true });
     }
   })();
 
@@ -2925,7 +3232,8 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
         '<span class="category-count">' + esc(tr.picks.replace('{n}', n)) + '</span></a>';
     }).join('');
 
-    picks.innerHTML = TOP4.map(function(id){
+    var top4 = state.lang === 'ko' ? KO_TOP4 : TOP4;
+    picks.innerHTML = top4.map(function(id){
       var p = byId(id);
       return p ? cardHTML(p, { media:'card-media-studio', cls:'pick-card' }) : '';
     }).join('');
@@ -2941,36 +3249,59 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
 
   function renderEssentials(){
     if (!essGrid) return;
-    essGrid.innerHTML = START_ESSENTIALS.map(function(id){
+    var essList = state.lang === 'ko' ? KO_START_ESSENTIALS : START_ESSENTIALS;
+    essGrid.innerHTML = essList.map(function(id){
       var p = byId(id);
       return p ? cardHTML(p, { media:'card-media-studio', cls:'pick-card' }) : '';
     }).join('');
   }
 
   function renderTravel(){
+    toggleTravelUI();
+    if (state.lang === 'ko'){ renderTravelKo(); return; }
     if (!travelGrid) return;
     var list = PRODUCTS.filter(function(p){ return p.cat === 'flights'; });
     if (state.travel !== 'all') list = list.filter(function(p){ return travelKind(p) === state.travel; });
     travelGrid.innerHTML = list.map(function(p){ return cardHTML(p, { media:'card-media-tall', reveal:true }); }).join('');
     setupReveals();
+    setTravelHeading();
+  }
+  function renderTravelKo(){
+    var fg = document.getElementById('koFlightGrid');
+    if (fg) fg.innerHTML = KO_PRODUCTS.filter(function(p){ return p.cat === 'flights'; }).map(function(p){
+      return cardHTML(p, { media:'card-media-studio' });
+    }).join('');
+    var sg = document.getElementById('koStayGrid');
+    if (sg) sg.innerHTML = KO_STAY_REGIONS.map(function(r){
+      return '<li class="stay-region-card">' +
+        '<h3 class="stay-region-name">' + esc(r.name) + '</h3>' +
+        '<p class="stay-region-sub">' + esc(r.sub) + '</p>' +
+        '<div class="stay-region-cities">' + r.cities.map(function(c){
+          return '<a class="stay-city-link" href="' + esc(c[1]) + '" target="_blank" rel="sponsored noopener noreferrer" aria-label="' + esc(r.name + ' ' + c[0] + ' 숙소 찾기') + '">' + esc(c[0]) + '</a>';
+        }).join('') + '</div>' +
+        (r.all ? '<a class="stay-region-all" href="' + esc(r.all) + '" target="_blank" rel="sponsored noopener noreferrer">' + esc(r.name + ' 전체 호텔 보기') + ' →</a>' : '') +
+      '</li>';
+    }).join('');
   }
 
   function renderPasses(){
     if (!passesTrack) return;
-    /* tour-night is featured in the Travel Essentials section above */
-    var list = PRODUCTS.filter(function(p){ return p.cat === 'tours' && p.id !== 'tour-night'; });
+    /* the featured tour is shown in the Travel Essentials section above */
+    var featured = state.lang === 'ko' ? KO_FEATURED_TOUR : 'tour-night';
+    var list = activeProducts().filter(function(p){ return p.cat === 'tours' && p.id !== featured; });
     passesTrack.innerHTML = list.map(function(p){ return cardHTML(p, { media:'card-media-pass', cls:'pass-card' }); }).join('');
   }
 
   function renderKbeauty(){
     if (!kbTabs || !kbGrid) return;
     var tr = t();
-    kbTabs.innerHTML = '<div class="tab-slider" aria-hidden="true"></div>' + KB_BRANDS.map(function(b){
+    var brands = state.lang === 'ko' ? KO_KB_BRANDS : KB_BRANDS;
+    kbTabs.innerHTML = '<div class="tab-slider" aria-hidden="true"></div>' + brands.map(function(b){
       var on = state.kb === b[0];
       var label = b[0] === 'all' ? tr.tabAll : b[1];
       return '<button type="button" class="brand-tab' + (on ? ' is-active' : '') + (b[0] === 'all' ? '' : ' notranslate') + '" role="tab" aria-selected="' + (on ? 'true' : 'false') + '" data-kb="' + b[0] + '"' + (b[0] === 'all' ? '' : ' translate="no"') + '>' + esc(label) + '</button>';
     }).join('');
-    var list = PRODUCTS.filter(function(p){ return p.cat === 'kbeauty'; });
+    var list = activeProducts().filter(function(p){ return p.cat === 'kbeauty'; });
     if (state.kb !== 'all') list = list.filter(function(p){ return brandKey(p.id) === state.kb; });
     kbGrid.innerHTML = list.map(function(p){ return cardHTML(p, { media:'card-media-studio' }); }).join('');
     updateTabSlider(kbTabs);
@@ -2978,6 +3309,7 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
 
   function renderGear(){
     if (!gearGrid) return;
+    if (state.lang === 'ko'){ gearGrid.innerHTML = ''; return; }
     var list = PRODUCTS.filter(function(p){ return p.cat === 'esim' && siteKey(p) === 'amz'; });
     gearGrid.innerHTML = list.map(function(p){ return cardHTML(p, { media:'card-media-studio' }); }).join('');
   }
@@ -2999,7 +3331,7 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       '<div class="section-hairline is-drawn" aria-hidden="true"></div>' +
       '<h1>' + Lb(th.title) + '</h1><p>' + Lb(th.desc) + '</p>';
 
-    var list = cat === 'all' ? PRODUCTS : PRODUCTS.filter(function(p){ return p.cat === cat; });
+    var list = cat === 'all' ? activeProducts() : activeProducts().filter(function(p){ return p.cat === cat; });
     results.textContent = tr.results.replace('{n}', list.length);
     plist.innerHTML = list.map(function(p){ return cardHTML(p, { media:'card-media-studio' }); }).join('');
   }
@@ -3073,6 +3405,7 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       state.lang = nl;
       syncLangUrl(nl);
       applyStatic(); renderHome(); if (state.view === 'theme') renderTheme(state.category); updateAllSliders(); visitLoad(state.lang);
+      if (festData) applyFestivalMode();
       if (sheet.classList.contains('is-open') && sheet.getAttribute('data-pid')) openSheet(sheet.getAttribute('data-pid'));
       return;
     }
@@ -3117,6 +3450,7 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       for (var a=0;a<tbs.length;a++){ var onT = tbs[a] === el; tbs[a].classList.toggle('is-active', onT); tbs[a].setAttribute('aria-selected', onT ? 'true' : 'false'); }
       updateTabSlider(travelTabs);
       renderTravel();
+      setTravelHeading();
       return;
     }
     if (el.hasAttribute('data-kb')){
