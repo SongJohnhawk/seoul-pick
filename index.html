@@ -2781,7 +2781,7 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
   function themeChapter(cat){ return state.lang === 'ko' ? (THEME_CHAPTER_KO[cat] || '에디션') : (THEME_CHAPTER[cat] || 'EDITION'); }
   function siteKey(p){
     var s = (L(p.site) || '').toLowerCase();
-    if (s.indexOf('naver') >= 0) return 'naver';
+    if (s.indexOf('naver') >= 0 || s.indexOf('네이버') >= 0) return 'naver';
     if (s.indexOf('olive') >= 0) return 'oy';
     if (s.indexOf('klook') >= 0) return 'klook';
     if (s.indexOf('saily') >= 0 || s.indexOf('airalo') >= 0) return 'saily';
