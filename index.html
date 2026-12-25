@@ -1138,6 +1138,59 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
   .holiday-card,.holiday-card-media img,.holiday-card-cta .btn-arrow{transition:none}
 }
 
+
+/* ---------------------------------------------------------------
+   Festival auto-slider (#holiday-event · D-30~D-14 golden time)
+   Populated by JS from events/data/events.json
+--------------------------------------------------------------- */
+.fest-slider{position:relative}
+.fest-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding-top:26px}
+@media (min-width:761px){ .fest-head{padding-top:34px} }
+.fest-stage{position:relative;width:100%;max-width:1240px;margin:14px auto 0;padding:0 18px}
+@media (min-width:761px){ .fest-stage{padding:0 32px;margin-top:18px} }
+.fest-frame{position:relative;aspect-ratio:16 / 10;max-height:430px;overflow:hidden;background-color:#13201a;border:1px solid rgba(201,169,110,.35)}
+@media (min-width:761px){ .fest-frame{aspect-ratio:16 / 7} }
+.fest-slide{position:absolute;inset:0;display:block;opacity:0;pointer-events:none;transition:opacity 900ms ease;color:#F7F3EB;text-decoration:none}
+.fest-slide.is-active{opacity:1;pointer-events:auto;z-index:1}
+.fest-slide img{width:100%;height:100%;object-fit:cover}
+.fest-slide::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(18,33,26,0.02) 35%,rgba(18,33,26,0.55) 72%,rgba(18,33,26,0.9) 100%)}
+.fest-slide-cap{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:14px 58px 16px;text-align:center}
+@media (min-width:761px){ .fest-slide-cap{padding:22px 84px 24px} }
+.fest-slide-title{display:block;font-family:var(--font-serif);font-size:20px;line-height:1.2;letter-spacing:-0.3px;text-shadow:0 2px 16px rgba(0,0,0,0.45)}
+@media (min-width:761px){ .fest-slide-title{font-size:34px} }
+.fest-slide-meta{display:block;margin-top:5px;font-family:var(--font-sans);font-size:10.5px;letter-spacing:0.14em;text-transform:uppercase;color:#C9A96E}
+@media (min-width:761px){ .fest-slide-meta{font-size:12.5px} }
+.fest-nav{position:absolute;top:50%;z-index:3;transform:translateY(-50%);width:36px;height:36px;display:flex;align-items:center;justify-content:center;border-radius:50%;border:1px solid rgba(201,169,110,0.62);background:rgba(18,33,26,0.58);color:#F7F3EB;font-family:var(--font-sans);font-size:19px;line-height:1;cursor:pointer;transition:background-color 180ms ease}
+.fest-nav:hover,.fest-nav:focus-visible{background:rgba(18,33,26,0.92);outline:2px solid #C9A96E;outline-offset:2px}
+.fest-prev{left:26px}
+.fest-next{right:26px}
+@media (min-width:761px){ .fest-nav{width:42px;height:42px;font-size:22px} .fest-prev{left:42px} .fest-next{right:42px} }
+.fest-dots{display:flex;justify-content:center;gap:8px;margin-top:12px}
+.fest-dot{width:8px;height:8px;border-radius:50%;padding:0;background-color:rgba(201,169,110,0.35);cursor:pointer;transition:background-color 200ms ease,transform 200ms ease}
+.fest-dot.is-active{background-color:#C9A96E;transform:scale(1.3)}
+.fest-ess{margin-top:20px}
+@media (min-width:761px){ .fest-ess{margin-top:28px} }
+.fest-ess-head{text-align:center}
+.fest-ess-title{font-family:var(--font-serif);font-size:19px;font-weight:400;letter-spacing:0.05em;color:#F7F3EB}
+@media (min-width:761px){ .fest-ess-title{font-size:28px} }
+.fest-ess-sub{margin-top:5px;font-family:var(--font-sans);font-size:11.5px;color:rgba(247,243,235,0.82)}
+@media (min-width:761px){ .fest-ess-sub{font-size:13px} }
+.fest-ess-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px}
+@media (min-width:761px){ .fest-ess-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:20px} }
+.fest-ess-card{display:flex;flex-direction:column;min-width:0;background-color:#F7F3EB;color:#1E3228;text-decoration:none;border:1px solid rgba(201,169,110,0.55);overflow:hidden;transition:transform 200ms ease,border-color 200ms ease}
+.fest-ess-card:hover,.fest-ess-card:focus-visible{border-color:#C9A96E;transform:translateY(-2px);outline:2px solid #C9A96E;outline-offset:2px}
+.fest-ess-media{display:block;aspect-ratio:16 / 10;overflow:hidden;background-color:#13201a}
+.fest-ess-media img{width:100%;height:100%;object-fit:cover}
+.fest-ess-body{display:flex;flex-direction:column;flex:1;padding:10px 10px 12px;text-align:center}
+.fest-ess-kicker{font-family:var(--font-sans);font-size:9.5px;letter-spacing:0.12em;text-transform:uppercase;color:#A8874A}
+.fest-ess-name{margin-top:2px;font-family:var(--font-serif);font-size:14.5px;line-height:1.25}
+@media (min-width:761px){ .fest-ess-name{font-size:17px} }
+.fest-ess-cta{margin-top:8px;display:block;padding:7px 8px;border-radius:2px;background-color:#C9A96E;color:#1E3228;font-family:var(--font-sans);font-size:11.5px;font-weight:700;letter-spacing:0.03em}
+@media (min-width:761px){ .fest-ess-cta{font-size:13px;padding:9px 8px} }
+.holiday-calbar{padding-top:20px;text-align:center}
+.holiday-cal-link{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:10px 22px;border:1px solid #C9A96E;color:#C9A96E;font-family:var(--font-sans);font-size:12.5px;letter-spacing:0.04em;text-decoration:none;transition:background-color 180ms ease,color 180ms ease}
+.holiday-cal-link:hover,.holiday-cal-link:focus-visible{background-color:#C9A96E;color:#1E3228}
+
 /* ---------------------------------------------------------------
    Reduced Motion
 --------------------------------------------------------------- */
@@ -1207,6 +1260,7 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
             <li><a href="#activities" class="u-link" data-i18n="navTours"></a></li>
             <li><a href="#travel" class="u-link" data-i18n="navTravel"></a></li>
             <li><a href="#k-beauty" class="u-link" data-i18n="navKbeauty"></a></li>
+            <li><a href="events/" class="u-link" data-i18n="navFestivals"></a></li>
             <li><a href="#guide" class="u-link" data-i18n="navGuide"></a></li>
           </ul>
         </nav>
@@ -1224,6 +1278,7 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
          Swap or remove this section + the T_HOLIDAY JS block after New Year.
     ====================================================================== -->
     <section class="holiday-event" id="holiday-event" data-season="2026-holiday" data-market="global" aria-labelledby="holidayTitle">
+      <div id="holidayClassic">
       <div class="holiday-banner" aria-hidden="true">
         <img class="holiday-banner-img" id="holidayBanner" src="assets/holiday/holiday-global.jpg" alt="" width="1344" height="756" loading="lazy" decoding="async">
       </div>
@@ -1236,6 +1291,33 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
         </div>
         <ul class="holiday-grid" id="holidayGrid" role="list"></ul>
         <p class="holiday-note" id="holidayNote"></p>
+      </div>
+      </div>
+
+      <!-- Festival auto-slider (D-30 ~ D-14) — filled by JS from events/data/events.json -->
+      <div class="fest-slider" id="festSlider" hidden>
+        <div class="container fest-head">
+          <p class="holiday-eyebrow"><span id="festEyebrow"></span></p>
+        </div>
+        <div class="fest-stage">
+          <div class="fest-frame" id="festFrame">
+            <div class="fest-slides" id="festSlides"></div>
+            <button type="button" class="fest-nav fest-prev" id="festPrev" aria-label="Previous festival">&#8249;</button>
+            <button type="button" class="fest-nav fest-next" id="festNext" aria-label="Next festival">&#8250;</button>
+          </div>
+          <div class="fest-dots" id="festDots" role="group" aria-label="Festival slides"></div>
+        </div>
+        <div class="container fest-ess">
+          <div class="fest-ess-head">
+            <h3 class="fest-ess-title" id="festEssTitle"></h3>
+            <p class="fest-ess-sub" id="festEssSub"></p>
+          </div>
+          <ul class="fest-ess-grid" id="festEssGrid" role="list"></ul>
+        </div>
+      </div>
+
+      <div class="container holiday-calbar">
+        <a class="holiday-cal-link" id="holidayCalLink" href="events/"><span id="holidayCalLinkText"></span></a>
       </div>
     </section>
     <!-- ============ /HOLIDAY EVENT CORNER ============ -->
@@ -1494,6 +1576,7 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
           <div>
             <h3 class="footer-col-heading" data-i18n="footColGuide"></h3>
             <ul class="footer-list">
+              <li><a href="events/" data-i18n="navFestivals"></a></li>
               <li><a href="#guide" data-i18n="footGuidePrep"></a></li>
               <li><a href="#faqHeading" data-i18n="footGuideFaq"></a></li>
               <li><a href="#shipping" data-i18n="footGuideShip"></a></li>
@@ -1767,6 +1850,18 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       navTours:'ツアー',
       navEsim:'旅の必需品',
       navGuide:'ガイド',
+      navFestivals:'フェスティバル',
+      festEyebrow:'開催間近のフェスティバル · D-{d}',
+      festEssTitle:'FESTIVAL TRIP ESSENTIALS',
+      festEssSub:'D-{d} 予約ゴールデンタイムに合わせた旅の準備',
+      festFlight:'航空券',
+      festHotel:'ホテル',
+      festTour:'ツアー',
+      festEsim:'eSIM',
+      festCalLink:'すべてのフェスティバルカレンダーを見る →',
+      festCalLinkZero:'月別・季節別フェスティバルカレンダーを見る →',
+      festPrev:'前のフェスティバル',
+      festNext:'次のフェスティバル',
       catLabel:'カテゴリー',
       topLabel:'編集部のイチオシ',
       travelLabel:'トラベル＆ステイ',
@@ -1854,6 +1949,18 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       navTours:'Tours',
       navEsim:'Travel Essentials',
       navGuide:'Guide',
+      navFestivals:'Festivals',
+      festEyebrow:'UPCOMING FESTIVAL · D-{d}',
+      festEssTitle:'FESTIVAL TRIP ESSENTIALS',
+      festEssSub:'Curated travel packages for D-{d}',
+      festFlight:'Flight',
+      festHotel:'Hotel',
+      festTour:'Tours',
+      festEsim:'eSIM',
+      festCalLink:'View the full festival calendar →',
+      festCalLinkZero:'Browse the month-by-month festival calendar →',
+      festPrev:'Previous festival',
+      festNext:'Next festival',
       catLabel:'Category Navigation',
       topLabel:'Editor’s Picks',
       travelLabel:'Travel & Stay',
@@ -1941,6 +2048,18 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       navTours:'行程',
       navEsim:'旅行必備',
       navGuide:'指南',
+      navFestivals:'節慶日曆',
+      festEyebrow:'即將登場的節慶 · D-{d}',
+      festEssTitle:'FESTIVAL TRIP ESSENTIALS',
+      festEssSub:'為 D-{d} 預訂黃金期準備的旅遊安排',
+      festFlight:'機票',
+      festHotel:'住宿',
+      festTour:'行程',
+      festEsim:'eSIM',
+      festCalLink:'查看完整節慶日曆 →',
+      festCalLinkZero:'依月份・季節瀏覽節慶日曆 →',
+      festPrev:'上一個節慶',
+      festNext:'下一個節慶',
       catLabel:'分類導覽',
       topLabel:'編輯精選',
       travelLabel:'旅行與住宿',
@@ -2028,6 +2147,18 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       navTours:'Activités',
       navEsim:'Essentiels de voyage',
       navGuide:'Guide',
+      navFestivals:'Festivals',
+      festEyebrow:'FESTIVAL À VENIR · J-{d}',
+      festEssTitle:'FESTIVAL TRIP ESSENTIALS',
+      festEssSub:'Préparatifs pour la période dorée J-{d}',
+      festFlight:'Vols',
+      festHotel:'Hôtels',
+      festTour:'Activités',
+      festEsim:'eSIM',
+      festCalLink:'Voir tout le calendrier des festivals →',
+      festCalLinkZero:'Calendrier des festivals par mois et saison →',
+      festPrev:'Festival précédent',
+      festNext:'Festival suivant',
       catLabel:'Catégories',
       topLabel:'Choix de la rédaction',
       travelLabel:'Voyage & séjour',
@@ -2115,6 +2246,18 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       navTours:'Touren',
       navEsim:'Reise-Essentials',
       navGuide:'Guide',
+      navFestivals:'Festivals',
+      festEyebrow:'KOMMENDES FESTIVAL · D-{d}',
+      festEssTitle:'FESTIVAL TRIP ESSENTIALS',
+      festEssSub:'Reisevorbereitung für die Golden-Time D-{d}',
+      festFlight:'Flüge',
+      festHotel:'Hotels',
+      festTour:'Touren',
+      festEsim:'eSIM',
+      festCalLink:'Zum vollständigen Festivalkalender →',
+      festCalLinkZero:'Festivalkalender nach Monat und Jahreszeit →',
+      festPrev:'Vorheriges Festival',
+      festNext:'Nächstes Festival',
       catLabel:'Kategorien',
       topLabel:'Redaktions-Tipps',
       travelLabel:'Reise & Aufenthalt',
@@ -2202,6 +2345,18 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       navTours:'투어',
       navEsim:'여행 필수품',
       navGuide:'가이드',
+      navFestivals:'축제 캘린더',
+      festEyebrow:'다가오는 축제 · D-{d}',
+      festEssTitle:'FESTIVAL TRIP ESSENTIALS',
+      festEssSub:'D-{d} 예약 골든타임에 맞춘 여행 준비',
+      festFlight:'항공권',
+      festHotel:'숙소',
+      festTour:'투어',
+      festEsim:'eSIM',
+      festCalLink:'전체 축제 캘린더 보기 →',
+      festCalLinkZero:'월별·시즌별 축제 캘린더 보기 →',
+      festPrev:'이전 축제',
+      festNext:'다음 축제',
       catLabel:'카테고리',
       topLabel:'편집부의 추천',
       travelLabel:'여행 & 숙박',
@@ -2608,7 +2763,151 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
         '</div>' +
       '</a></li>';
     }).join('');
+    applyFestivalMode();
   }
+
+
+  /* ---------------- Festival calendar auto-slider (#holiday-event · D-30~D-14) ----------------
+     Fetches events/data/events.json. A festival is "golden time" when
+     startDate - 30 days <= today <= startDate - 14 days (mode: ko -> outbound, others -> inbound).
+     ?previewDate=YYYY-MM-DD overrides "today" for verification. */
+  var festData = null, festActive = 0, festTimer = null, festPaused = false, festMatches = [];
+  function festToday(){
+    try {
+      var pd = new URLSearchParams(location.search).get('previewDate');
+      if (pd && /^\d{4}-\d{2}-\d{2}$/.test(pd)){ var p = pd.split('-'); return Date.UTC(+p[0], +p[1] - 1, +p[2]); }
+    } catch(e){}
+    var d = new Date(); return Date.UTC(d.getFullYear(), d.getMonth(), d.getDate());
+  }
+  function festParse(s){ var a = s.split('-'); return Date.UTC(+a[0], +a[1] - 1, +a[2]); }
+  function festMode(){ return state.lang === 'ko' ? 'outbound' : 'inbound'; }
+  function festText(o){
+    if (o == null) return '';
+    if (typeof o === 'string') return o;
+    return o[state.lang] != null ? o[state.lang] : (o.en != null ? o.en : (o.ko || ''));
+  }
+  function festLink(ev, kind){
+    var l = ev.links && ev.links[kind]; if (!l) return '';
+    if (typeof l === 'string') return l;
+    return l[state.lang] || l.en || l.ko || '';
+  }
+  function festMatchesNow(){
+    if (!festData || !festData.events) return [];
+    var today = festToday(), mode = festMode();
+    return festData.events.filter(function(ev){
+      if (ev.mode !== mode) return false;
+      var s = festParse(ev.startDate);
+      return today >= s - 30 * 86400000 && today <= s - 14 * 86400000;
+    }).sort(function(a, b){ return festParse(a.startDate) - festParse(b.startDate); });
+  }
+  function festStop(){ if (festTimer){ clearInterval(festTimer); festTimer = null; } }
+  function festStart(){
+    festStop();
+    if (festMatches.length < 2 || reduceMotion) return;
+    festTimer = setInterval(function(){ if (!festPaused) festShow(festActive + 1); }, 6500);
+  }
+  function festEssHTML(ev){
+    var tr = t(), city = festText(ev.city), title = festText(ev.title), rel = ' target="_blank" rel="sponsored noopener noreferrer"';
+    var cards = [
+      ['flight', 'assets/flight.jpg', tr.festFlight, tr.ctaBookHome],
+      ['hotel', 'assets/hotel-myeongdong.jpg', tr.festHotel, tr.ctaBookHome],
+      ['tour', 'assets/tour-night.jpg', tr.festTour, tr.ctaBookHome],
+      ['esim', 'assets/esim-kr.svg', tr.festEsim, tr.ctaShopHome]
+    ];
+    return cards.map(function(c){
+      var href = festLink(ev, c[0]);
+      return '<li><a class="fest-ess-card" href="' + esc(href) + '"' + rel + ' aria-label="' + esc(c[2] + ' — ' + title + ' (' + c[3] + ')') + '">' +
+        '<span class="fest-ess-media"><img src="' + esc(c[1]) + '" alt="' + esc(c[2] + ' — ' + title) + '" loading="lazy" decoding="async"></span>' +
+        '<span class="fest-ess-body">' +
+          '<span class="fest-ess-kicker">' + esc(city) + '</span>' +
+          '<span class="fest-ess-name">' + esc(c[2]) + '</span>' +
+          '<span class="fest-ess-cta">' + esc(c[3]) + '</span>' +
+        '</span>' +
+      '</a></li>';
+    }).join('');
+  }
+  function festShow(i){
+    if (!festMatches.length) return;
+    festActive = (i + festMatches.length) % festMatches.length;
+    var slides = document.querySelectorAll('#festSlides .fest-slide');
+    for (var k = 0; k < slides.length; k++) slides[k].classList.toggle('is-active', k === festActive);
+    var dots = document.querySelectorAll('#festDots .fest-dot');
+    for (var j = 0; j < dots.length; j++) dots[j].classList.toggle('is-active', j === festActive);
+    var ev = festMatches[festActive];
+    var dd = Math.round((festParse(ev.startDate) - festToday()) / 86400000);
+    var ey = document.getElementById('festEyebrow'); if (ey) ey.textContent = t().festEyebrow.replace('{d}', dd);
+    var sub = document.getElementById('festEssSub'); if (sub) sub.textContent = t().festEssSub.replace('{d}', dd);
+    var grid = document.getElementById('festEssGrid'); if (grid) grid.innerHTML = festEssHTML(ev);
+  }
+  function renderFestivalSlider(){
+    var tr = t(), mode = festMode();
+    var qs = '?mode=' + mode + '&lang=' + state.lang;
+    var slides = document.getElementById('festSlides');
+    if (!slides) return;
+    slides.innerHTML = festMatches.map(function(e, i){
+      var title = festText(e.title), meta = festText(e.city) + ' · ' + festText(e.dateLabel);
+      return '<a class="fest-slide' + (i === festActive ? ' is-active' : '') + '" href="events/' + esc(qs) + '#event-' + esc(e.id) + '" aria-label="' + esc(title) + '">' +
+        '<img src="events/' + esc(e.image) + '" alt="' + esc(title) + '" loading="' + (i === 0 ? 'eager' : 'lazy') + '" decoding="async">' +
+        '<span class="fest-slide-cap"><span class="fest-slide-title">' + esc(title) + '</span><span class="fest-slide-meta">' + esc(meta) + '</span></span>' +
+      '</a>';
+    }).join('');
+    var dots = document.getElementById('festDots');
+    if (dots) dots.innerHTML = festMatches.map(function(e, i){
+      return '<button type="button" class="fest-dot' + (i === festActive ? ' is-active' : '') + '" data-fest-dot="' + i + '" aria-label="' + esc(festText(e.title)) + '"></button>';
+    }).join('');
+    var et = document.getElementById('festEssTitle'); if (et) et.textContent = tr.festEssTitle;
+    var prev = document.getElementById('festPrev'); if (prev) prev.setAttribute('aria-label', tr.festPrev);
+    var next = document.getElementById('festNext'); if (next) next.setAttribute('aria-label', tr.festNext);
+    festShow(festActive);
+  }
+  function applyFestivalMode(){
+    var classic = document.getElementById('holidayClassic');
+    var slider = document.getElementById('festSlider');
+    var calTxt = document.getElementById('holidayCalLinkText');
+    var tr = t();
+    var matches = festMatchesNow();
+    if (!matches.length){
+      festStop(); festMatches = [];
+      if (classic) classic.hidden = false;
+      if (slider) slider.hidden = true;
+      if (calTxt) calTxt.textContent = tr.festCalLinkZero;
+      return;
+    }
+    festMatches = matches; festActive = 0;
+    if (classic) classic.hidden = true;
+    if (slider) slider.hidden = false;
+    if (calTxt) calTxt.textContent = tr.festCalLink;
+    renderFestivalSlider();
+    festStart();
+  }
+  function loadFestivalData(){
+    try {
+      fetch('events/data/events.json', { cache: 'no-cache' })
+        .then(function(r){ return r.ok ? r.json() : null; })
+        .then(function(d){ if (d && d.events){ festData = d; applyFestivalMode(); } })
+        .catch(function(){});
+    } catch(e){}
+  }
+  (function bindFestivalControls(){
+    var prev = document.getElementById('festPrev'), next = document.getElementById('festNext');
+    if (prev) prev.addEventListener('click', function(){ festShow(festActive - 1); });
+    if (next) next.addEventListener('click', function(){ festShow(festActive + 1); });
+    var dots = document.getElementById('festDots');
+    if (dots) dots.addEventListener('click', function(e){
+      var b = e.target.closest ? e.target.closest('[data-fest-dot]') : null;
+      if (b) festShow(parseInt(b.getAttribute('data-fest-dot'), 10) || 0);
+    });
+    var stage = document.getElementById('festFrame');
+    if (stage){
+      var pause = function(){ festPaused = true; }, resume = function(){ festPaused = false; };
+      stage.addEventListener('mouseenter', pause);
+      stage.addEventListener('mouseleave', resume);
+      stage.addEventListener('focusin', pause);
+      stage.addEventListener('focusout', resume);
+      stage.addEventListener('touchstart', pause, { passive: true });
+      stage.addEventListener('touchend', resume, { passive: true });
+    }
+  })();
 
   function renderHome(){
     var tr = t();
@@ -2899,6 +3198,7 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
   function boot(){
     var h = location.hash || '';
     applyStatic(); renderHome(); bootHero(); setupReveals();
+    loadFestivalData();
     var m = h.match(/^#theme\/([a-z]+)$/);
     if (m && THEMES[m[1]]){
       go('theme', m[1], false);
