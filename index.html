@@ -547,6 +547,9 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
 .langbar button::after{content:"";position:absolute;inset:-8px -3px}
 .langbar button[aria-pressed="true"]{color:var(--muted)}
 .langbar button:hover{color:#e6e6e6}
+.lang-visits{margin-left:auto;flex:0 0 auto;display:inline-block;white-space:nowrap;font-family:var(--font-sans);font-size:10px;line-height:1.2;letter-spacing:.02em;color:rgba(255,255,255,.52);font-variant-numeric:tabular-nums;visibility:hidden;pointer-events:none;user-select:none}
+.lang-visits.is-on{visibility:visible}
+@media (min-width:761px){ .lang-visits{margin-left:0;font-size:11px;letter-spacing:.04em;color:rgba(255,255,255,.55)} }
 
 .brand-lockup{display:inline-flex;align-items:center;gap:8px;grid-column:1;grid-row:1;justify-self:start;min-height:44px}
 @media (min-width:761px){ .brand-lockup{grid-column:2;grid-row:1;justify-self:center;gap:9px} }
@@ -1231,6 +1234,7 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       <button type="button" data-lang="fr" aria-pressed="false" translate="no" class="notranslate">FR</button>
       <button type="button" data-lang="de" aria-pressed="false" translate="no" class="notranslate">DE</button>
     </div>
+    <span class="lang-visits notranslate" id="visitCounter" aria-live="off" translate="no"><span id="visitCount"></span></span>
           </div>
 
           <a href="#top" class="brand-lockup" id="brandLink" aria-label="SEOUL PICK Home">
@@ -3068,7 +3072,7 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       if (nl === state.lang) return;
       state.lang = nl;
       syncLangUrl(nl);
-      applyStatic(); renderHome(); if (state.view === 'theme') renderTheme(state.category); updateAllSliders();
+      applyStatic(); renderHome(); if (state.view === 'theme') renderTheme(state.category); updateAllSliders(); visitLoad(state.lang);
       if (sheet.classList.contains('is-open') && sheet.getAttribute('data-pid')) openSheet(sheet.getAttribute('data-pid'));
       return;
     }
@@ -3194,11 +3198,105 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
     }
   }
 
+  /* ---------------- language visitor counter (top language menu, right end) ----------------
+     Public serverless counter: abacus.jasoncameron.dev (CORS enabled, no auth, no ads).
+     namespace: seoul-pick | keys: main-en, main-ja, main-ko, main-zh-tw, main-fr, main-de
+     Counts at most once per language per browser session (sessionStorage flag);
+     later loads in the same session only read the value (/get, no increment).
+     Any failure, timeout or invalid value keeps the area empty and invisible. */
+  var VISIT_NS = 'seoul-pick';
+  var VISIT_API = 'https://abacus.jasoncameron.dev';
+  var VISIT_KEYS = { 'en':'main-en', 'ja':'main-ja', 'ko':'main-ko', 'zh-TW':'main-zh-tw', 'fr':'main-fr', 'de':'main-de' };
+  var VISIT_UNITS = {
+    en: { wide:' visitors', narrow:' visits', full:'Visitors: ' },
+    ja: { wide:'人', narrow:'人', full:'訪問者: ' },
+    ko: { wide:'명', narrow:'명', full:'방문자: ' },
+    'zh-TW': { wide:'人', narrow:'人', full:'訪客: ' },
+    fr: { wide:' visiteurs', narrow:' vis.', full:'Visiteurs : ' },
+    de: { wide:' Besucher', narrow:' Pers.', full:'Besucher: ' }
+  };
+  var visitBox = document.getElementById('visitCounter');
+  var visitNum = document.getElementById('visitCount');
+  var visitCache = {}, visitTried = {};
+  function visitFormat(n){
+    var s = String(Math.floor(n));
+    return s.replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+  }
+  function visitSeen(lang){
+    try { return !!(window.sessionStorage && sessionStorage.getItem('sp-visit-' + VISIT_KEYS[lang])); } catch(e){ return false; }
+  }
+  function visitMark(lang){
+    try { if (window.sessionStorage) sessionStorage.setItem('sp-visit-' + VISIT_KEYS[lang], '1'); } catch(e){}
+  }
+  function visitFits(){
+    var bar = document.getElementById('langbar'), sw = visitBox && visitBox.parentNode;
+    if (!bar || !sw) return true;
+    var b = visitBox.getBoundingClientRect(), l = bar.getBoundingClientRect(), s = sw.getBoundingClientRect();
+    if (b.width <= 0) return true;
+    return b.top < l.bottom - 2 && b.left >= l.right - 0.5 && b.right <= s.right + 0.5;
+  }
+  function visitShrinkToFit(){
+    visitBox.style.fontSize = '';
+    var sizes = ['9.5px','9px','8.5px','8px'], i = 0;
+    while (visitBox.textContent && !visitFits() && i < sizes.length){ visitBox.style.fontSize = sizes[i++]; }
+  }
+  function visitRender(){
+    if (!visitBox || !visitNum) return;
+    var lang = state.lang, v = visitCache[lang];
+    if (typeof v === 'number' && isFinite(v) && v > 0){
+      var f = visitFormat(v), u = VISIT_UNITS[lang] || VISIT_UNITS.en;
+      var narrow = (document.documentElement.clientWidth || window.innerWidth || 999) < 761;
+      visitNum.textContent = f + (narrow ? u.narrow : u.wide);
+      visitBox.setAttribute('aria-label', u.full + f);
+      visitBox.setAttribute('title', u.full + f);
+      visitBox.classList.add('is-on');
+      visitShrinkToFit();
+    } else {
+      visitNum.textContent = '';
+      visitBox.removeAttribute('aria-label');
+      visitBox.removeAttribute('title');
+      visitBox.style.fontSize = '';
+      visitBox.classList.remove('is-on');
+    }
+  }
+  function visitRequest(lang, url){
+    if (!window.fetch) return;
+    var ctrl = null, timer = null;
+    function finish(){ if (timer){ clearTimeout(timer); timer = null; } }
+    try {
+      if (window.AbortController) ctrl = new AbortController();
+      if (ctrl) timer = setTimeout(function(){ try { ctrl.abort(); } catch(e){} }, 4500);
+      fetch(url, { method:'GET', credentials:'omit', cache:'no-store', mode:'cors', signal: ctrl ? ctrl.signal : undefined })
+        .then(function(r){ return r && r.ok ? r.json() : null; })
+        .then(function(d){
+          finish();
+          if (!d || d.value == null) return;
+          var v = typeof d.value === 'number' ? d.value : parseFloat(d.value);
+          if (!isFinite(v) || v <= 0) return;
+          visitCache[lang] = Math.floor(v);
+          if (state.lang === lang) visitRender();
+        })
+        .catch(function(){ finish(); });
+    } catch(e){ finish(); }
+  }
+  function visitLoad(lang){
+    if (!visitBox || !visitNum || !lang || !VISIT_KEYS[lang]) return;
+    if (visitCache[lang] != null){ visitRender(); return; }
+    visitRender();
+    if (visitTried[lang]) return;
+    visitTried[lang] = true;
+    var seen = visitSeen(lang);
+    if (!seen) visitMark(lang);
+    visitRequest(lang, VISIT_API + '/' + (seen ? 'get' : 'hit') + '/' + VISIT_NS + '/' + VISIT_KEYS[lang]);
+  }
+  window.addEventListener('resize', function(){ if (visitBox) visitRender(); });
+
   /* ---------------- boot ---------------- */
   function boot(){
     var h = location.hash || '';
     applyStatic(); renderHome(); bootHero(); setupReveals();
     loadFestivalData();
+    visitLoad(state.lang);
     var m = h.match(/^#theme\/([a-z]+)$/);
     if (m && THEMES[m[1]]){
       go('theme', m[1], false);
