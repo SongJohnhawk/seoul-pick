@@ -18,7 +18,7 @@ SEOUL PICK（ソウルピック）は、日本から一番近い海外・韓国�
 - 2. 価格・在庫・キャンペーンは各公式サイトで確認できるものとし、本ページでは価格を表示しません。
 - 3. 目的別（K-ビューティ / ツアー / 航空券・ホテル / eSIM・旅の道具）に、どの商品も選んだ理由つきで厳選して紹介しています。
 
-## 掲載商品カタログ（全23点）
+## 掲載商品カタログ（全22点）
 
 ## K-Beauty — オリーブヤング 公式
 
@@ -248,23 +248,11 @@ SEOUL PICK（ソウルピック）は、日本から一番近い海外・韓国�
 - Shipping (ja): 配送：日本国内のみ（海外配送は不可）
 - Shipping (en): Ships to: U.S. only (no AmazonGlobal export to Korea)
 
-### Anker Laptop Power Bank 25,000mAh 165W（Anker Laptop Power Bank 25,000mAh 165W）
-- Category: eSIM＆旅の道具 — Saily / WOWPASS / Amazon
-- Offer / badge: 2 built-in cables
-- Why we picked it (ja): A 25,000mAh laptop power bank with 165W total output and two built-in USB-C cables — airline carry-on friendly for long-haul trips.
-- Why we picked it (en): A 25,000mAh laptop power bank with 165W total output and two built-in USB-C cables — airline carry-on friendly for long-haul trips.
-- Official partner links:
-  - default: https://www.amazon.com/dp/B0DCBB2YTR?tag=maisonseoulbe-20
-  - ja: https://www.amazon.co.jp/dp/B0DT4RGDSJ?tag=maisonseouljp-22
-- Listed site: Amazon
-- Shipping (ja): 配送：日本国内のみ（海外配送は不可）
-- Shipping (en): Ships to: U.S. only (no AmazonGlobal export to Korea)
-
 ### Peak Design Tech Pouch（Peak Design Tech Pouch）
 - Category: eSIM＆旅の道具 — Saily / WOWPASS / Amazon
 - Offer / badge: Origami pockets
-- Why we picked it (ja): Origami-style pockets keep chargers, cables and power banks upright and visible — opens wide and stands on its own at your desk or hotel.
-- Why we picked it (en): Origami-style pockets keep chargers, cables and power banks upright and visible — opens wide and stands on its own at your desk or hotel.
+- Why we picked it (ja): Origami-style pockets keep chargers, cables and small gadgets upright and visible — opens wide and stands on its own at your desk or hotel.
+- Why we picked it (en): Origami-style pockets keep chargers, cables and small gadgets upright and visible — opens wide and stands on its own at your desk or hotel.
 - Official partner links:
   - default: https://www.amazon.com/dp/B0FK7N6MYZ?tag=maisonseoulbe-20
   - ja: https://www.amazon.co.jp/dp/B0DCKB2ZJ3?tag=maisonseouljp-22
@@ -305,7 +293,7 @@ A. 東京→ソウルは直行便もLCCもまとめて比較できます。週�
 A. SEOUL PICKでは、アヌア PDRN セラム、JUNGSAEMMOOL クッション、Centellian24 マデカクリーム、MEDIHEAL マスクの定番4点に加え、celimax レチナールショット タイトニング ブースター、Dr. Althea 345 リリーフクリーム、medicube AGE-R ブースター プロ ミニ プラス、VT PDRN エッセンス 100 ダブルセットまで、Olive Young Globalの公式サイトで買える8点を厳選しています。
 
 ### Q. 冬のソウルやワーホリ向けのおすすめはありますか？
-A. 冬はソウル発エリシアン江村スキー日帰りツアーやソウル市内ツアー＆アクティビティ、釜山センタムシティのスパランド入場チケットがおすすめです。ワーホリ・長期滞在なら、30日プランのSaily eSIM（ワーホリ2週間スターター）とBAGAILパッキングキューブ、ユニバーサル変換プラグに加え、Ankerの大容量モバイルバッテリー、Peak Designテックポーチ、Bose QuietComfortヘッドホン、celimax レチナールショット ブースター、Dr. Althea 345 リリーフクリームも候補に。
+A. 冬はソウル発エリシアン江村スキー日帰りツアーやソウル市内ツアー＆アクティビティ、釜山センタムシティのスパランド入場チケットがおすすめです。ワーホリ・長期滞在なら、30日プランのSaily eSIM（ワーホリ2週間スターター）とBAGAILパッキングキューブ、ユニバーサル変換プラグに加え、Peak Designテックポーチ、Bose QuietComfortヘッドホン、celimax レチナールショット ブースター、Dr. Althea 345 リリーフクリームも候補に。
 
 ## 参照・出典
 

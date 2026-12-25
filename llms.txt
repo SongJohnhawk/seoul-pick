@@ -19,7 +19,7 @@
 - [K-Beauty — Olive Young Global (8 picks)](https://songjohnhawk.github.io/seoul-pick/#theme/kbeauty)
 - [Winter Seoul, Ski & Tours — Klook (4 picks)](https://songjohnhawk.github.io/seoul-pick/#theme/tours)
 - [Flights, Hotels & Transit — Trip.com (2 picks)](https://songjohnhawk.github.io/seoul-pick/#theme/flights)
-- [eSIM & Gear / Working Holiday starter — Saily / Klook / Amazon (9 picks)](https://songjohnhawk.github.io/seoul-pick/#theme/esim)
+- [eSIM & Gear / Working Holiday starter — Saily / Klook / Amazon (8 picks)](https://songjohnhawk.github.io/seoul-pick/#theme/esim)
 
 ## Top picks (TOP 4)
 
@@ -30,7 +30,7 @@
 
 ## Full content
 
-- [Full catalog, FAQ and sources (llms-full.txt)](https://songjohnhawk.github.io/seoul-pick/llms-full.txt): all 23 picks with Japanese and English names/reasons, 7 FAQs, editorial criteria.
+- [Full catalog, FAQ and sources (llms-full.txt)](https://songjohnhawk.github.io/seoul-pick/llms-full.txt): all 22 picks with Japanese and English names/reasons, 7 FAQs, editorial criteria.
 - [Markdown version of the homepage (index.md)](https://songjohnhawk.github.io/seoul-pick/index.md)
 - [Sitemap](https://songjohnhawk.github.io/seoul-pick/sitemap.xml)
 
@@ -45,8 +45,9 @@
 - Jeonju Hanok Village hanbok rental is 2 hours with hair styling.
 - Busan Centum City Spa Land tickets are 4-hour entries, next to Haeundae.
 - Working Holiday starter: 30-day eSIM plan (Saily), BAGAIL 8-set packing cubes, universal adapter.
-- High-value travel gear on Amazon: Anker 25,000mAh 165W laptop power bank, Peak Design Tech Pouch, Bose QuietComfort Headphones (2nd Gen), medicube AGE-R Booster Pro.
-- Amazon shipping (checked 2026-12-19, delivery to South Korea): amazon.com EPICKA adapter, BAGAIL packing cubes and Peak Design Tech Pouch ship internationally via AmazonGlobal; medicube Booster Pro, Anker power bank and Bose QuietComfort (US listings) are U.S.-domestic only. On amazon.co.jp, the TESSAN adapter ships domestically in Japan and internationally via AmazonGlobal; BAGAIL, medicube, Anker, Peak Design and Bose (JP listings) are Japan-domestic only. Each product card shows the verified destination.
+- High-value travel gear on Amazon: Peak Design Tech Pouch, Bose QuietComfort Headphones (2nd Gen), medicube AGE-R Booster Pro.
+- Amazon shipping (checked 2026-12-19, delivery to South Korea): amazon.com EPICKA adapter, BAGAIL packing cubes and Peak Design Tech Pouch ship internationally via AmazonGlobal; medicube Booster Pro and Bose QuietComfort (US listings) are U.S.-domestic only. On amazon.co.jp, the TESSAN adapter ships domestically in Japan and internationally via AmazonGlobal; BAGAIL, medicube, Peak Design and Bose (JP listings) are Japan-domestic only. Each product card shows the verified destination.
+- Portable power banks are not carried on this site (removed 2026-12-25 for cabin-safety reasons); a six-language safety notice under Travel Essentials explains this.
 - Editor-awarded K-beauty on Olive Young Global: celimax The Vita A Retinal Shot Booster, Dr. Althea 345 Relief Cream, medicube AGE-R Booster Pro Mini Plus, VT PDRN Essence 100 Double Set.
 
 ## FAQ (short — full answers in llms-full.txt)
@@ -57,7 +58,7 @@
 - ソウルのホテルはどのエリアがおすすめですか？ → 初めてなら明洞を拠点にすると観光もショッピングも移動しやすいです。SEOUL PICKでは明洞・東大門・江南のエリア別に、口コミと駅からの距離でホテルを比較できるページを紹介しています。
 - 日本からソウルへの航空券はどう探すと安くなりますか？ → 東京→ソウルは直行便もLCCもまとめて比較できます。週末発の安い便は見つかりやすいので、出発日の2〜3週間前にTrip.comで比較するのがおすすめです。
 - オリーブヤングで買うべき韓国コスメは何ですか？ → SEOUL PICKでは、アヌア PDRN セラム、JUNGSAEMMOOL クッション、Centellian24 マデカクリーム、MEDIHEAL マスクの定番4点に加え、celimax レチナールショット タイトニング ブースター、Dr. Althea 345 リリーフクリーム、medicube AGE-R ブースター プロ ミニ プラス、VT PDRN エッセンス 100 ダブルセットまで、Olive Young Globalの公式サイトで買える8点を厳選しています。
-- 冬のソウルやワーホリ向けのおすすめはありますか？ → 冬はソウル発エリシアン江村スキー日帰りツアーやソウル市内ツアー＆アクティビティ、釜山センタムシティのスパランド入場チケットがおすすめです。ワーホリ・長期滞在なら、30日プランのSaily eSIM（ワーホリ2週間スターター）とBAGAILパッキングキューブ、ユニバーサル変換プラグに加え、Ankerの大容量モバイルバッテリー、Peak Designテックポーチ、Bose QuietComfortヘッドホン、celimax レチナールショット ブースター、Dr. Althea 345 リリーフクリームも候補に。
+- 冬のソウルやワーホリ向けのおすすめはありますか？ → 冬はソウル発エリシアン江村スキー日帰りツアーやソウル市内ツアー＆アクティビティ、釜山センタムシティのスパランド入場チケットがおすすめです。ワーホリ・長期滞在なら、30日プランのSaily eSIM（ワーホリ2週間スターター）とBAGAILパッキングキューブ、ユニバーサル変換プラグに加え、Peak Designテックポーチ、Bose QuietComfortヘッドホン、celimax レチナールショット ブースター、Dr. Althea 345 リリーフクリームも候補に。
 
 ## Sources
 

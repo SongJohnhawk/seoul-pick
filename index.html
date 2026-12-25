@@ -96,9 +96,9 @@
  "@context": "https://schema.org",
  "@type": "ItemList",
  "@id": "https://songjohnhawk.github.io/seoul-pick/#catalog",
- "name": "Full catalog (23 picks)",
- "description": "All 23 Korea travel and K-beauty picks curated by SEOUL PICK through official partner links (no prices shown; confirmed on each official site).",
- "numberOfItems": 23,
+ "name": "Full catalog (22 picks)",
+ "description": "All 22 Korea travel and K-beauty picks curated by SEOUL PICK through official partner links (no prices shown; confirmed on each official site).",
+ "numberOfItems": 22,
  "itemListElement": [
   {
    "@type": "ListItem",
@@ -325,26 +325,15 @@
    "position": 21,
    "item": {
     "@type": "Thing",
-    "name": "Anker Laptop Power Bank 25,000mAh 165W",
-    "image": "https://songjohnhawk.github.io/seoul-pick/assets/amz-power.jpg",
-    "description": "A 25,000mAh laptop power bank with 165W total output and two built-in USB-C cables — airline carry-on friendly for long-haul trips.",
-    "url": "https://www.amazon.com/dp/B0DCBB2YTR?tag=maisonseoulbe-20"
-   }
-  },
-  {
-   "@type": "ListItem",
-   "position": 22,
-   "item": {
-    "@type": "Thing",
     "name": "Peak Design Tech Pouch",
     "image": "https://songjohnhawk.github.io/seoul-pick/assets/amz-pouch.jpg",
-    "description": "Origami-style pockets keep chargers, cables and power banks upright and visible — opens wide and stands on its own at your desk or hotel.",
+    "description": "Origami-style pockets keep chargers, cables and small gadgets upright and visible — opens wide and stands on its own at your desk or hotel.",
     "url": "https://www.amazon.com/dp/B0FK7N6MYZ?tag=maisonseoulbe-20"
    }
   },
   {
    "@type": "ListItem",
-   "position": 23,
+   "position": 22,
    "item": {
     "@type": "Thing",
     "name": "Bose QuietComfort Headphones (2nd Gen)",
@@ -420,7 +409,7 @@
    "name": "What do you recommend for winter in Seoul or a working holiday?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "In winter, try the Elysian Gangchon Ski Day Tour from Seoul, Seoul tours and activities, or the Busan Centum City Spa Land ticket. For a working holiday or long stay, start with the 30-day Saily eSIM (Working Holiday 2-Week Starter), BAGAIL packing cubes and a universal adapter — then add an Anker 25,000mAh power bank, Peak Design Tech Pouch, Bose QuietComfort headphones, the celimax Retinal Shot Booster or Dr. Althea 345 Relief Cream."
+    "text": "In winter, try the Elysian Gangchon Ski Day Tour from Seoul, Seoul tours and activities, or the Busan Centum City Spa Land ticket. For a working holiday or long stay, start with the 30-day Saily eSIM (Working Holiday 2-Week Starter), BAGAIL packing cubes and a universal adapter — then add a Peak Design Tech Pouch, Bose QuietComfort headphones, the celimax Retinal Shot Booster or Dr. Althea 345 Relief Cream."
    }
   }
  ]
@@ -1067,6 +1056,88 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
 .guide__source{margin:16px 0 0;font-size:11px;line-height:1.7;color:var(--muted-next)}
 @media (min-width:761px){ .guide__source{font-size:12px} }
 
+/* Power-bank safety notice (under Travel Essentials, all 6 languages) */
+.safety-notice{
+  margin-top:16px;font-family:var(--font-sans);font-size:11.5px;line-height:1.68;font-weight:500;
+  letter-spacing:-0.01em;color:#B91C1C;text-wrap:pretty;
+}
+@media (min-width:761px){ .safety-notice{font-size:12.5px;margin-top:18px;max-width:96ch} }
+
+/* ---------------------------------------------------------------
+   Holiday Event Corner — #holiday-event (season 2026-holiday)
+   Evergreen #1E3228 · champagne gold #C9A96E · ivory #F7F3EB
+   Sits between the intro (mission) and “Start Here”.
+--------------------------------------------------------------- */
+.holiday-event{position:relative;width:100%;overflow:hidden;background-color:#1E3228;color:#F7F3EB;padding-bottom:40px}
+@media (min-width:761px){ .holiday-event{padding-bottom:64px} }
+.holiday-banner{position:relative;width:100%;height:clamp(200px,46vw,420px);overflow:hidden;background-color:#152319}
+.holiday-banner-img{width:100%;height:100%;object-fit:cover;object-position:center 58%;transform:scale(1.02)}
+.holiday-banner::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(180deg,rgba(30,50,40,0.10) 0%,rgba(30,50,40,0.20) 42%,rgba(30,50,40,0.84) 84%,#1E3228 100%);
+}
+.holiday-inner{position:relative;z-index:2;margin-top:-46px}
+@media (min-width:761px){ .holiday-inner{margin-top:-72px} }
+.holiday-head{max-width:1000px}
+.holiday-eyebrow{
+  display:inline-flex;align-items:center;gap:8px;min-height:30px;padding:6px 12px;
+  border:1px solid rgba(201,169,110,0.72);background-color:rgba(20,36,28,0.55);color:#C9A96E;
+  font-family:var(--font-sans);font-size:10.5px;line-height:1.2;letter-spacing:0.16em;text-transform:uppercase;
+}
+@media (min-width:761px){ .holiday-eyebrow{font-size:12px;padding:7px 14px;letter-spacing:0.2em} }
+.holiday-eyebrow::before{content:"";width:5px;height:5px;border-radius:50%;background-color:#C9A96E;flex-shrink:0}
+.holiday-title{margin-top:14px;font-family:var(--font-serif);font-size:25px;line-height:1.18;font-weight:400;letter-spacing:-0.4px;color:#F7F3EB}
+@media (min-width:761px){ .holiday-title{font-size:40px;line-height:1.1;letter-spacing:-0.8px;margin-top:18px} }
+@media (min-width:1200px){ .holiday-title{font-size:46px} }
+.holiday-lead{margin-top:8px;max-width:66ch;font-family:var(--font-sans);font-size:12.5px;line-height:1.65;color:rgba(247,243,235,0.84)}
+@media (min-width:761px){ .holiday-lead{font-size:15.5px;line-height:1.7;margin-top:10px} }
+.holiday-rule{width:100%;height:1px;margin-top:16px;background:linear-gradient(90deg,#C9A96E 0%,rgba(201,169,110,0.35) 55%,rgba(201,169,110,0) 100%)}
+@media (min-width:761px){ .holiday-rule{margin-top:22px} }
+.holiday-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:18px}
+@media (min-width:761px){ .holiday-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:26px} }
+.holiday-item{display:flex;min-width:0}
+.holiday-card{
+  position:relative;display:flex;flex-direction:column;min-width:0;width:100%;
+  background-color:rgba(18,33,26,0.62);border:1px solid rgba(201,169,110,0.42);color:#F7F3EB;text-decoration:none;
+  transition:border-color 220ms ease,background-color 220ms ease,transform 220ms ease;
+}
+.holiday-card:hover,.holiday-card:focus-visible{border-color:#C9A96E;background-color:rgba(18,33,26,0.88);transform:translateY(-2px)}
+.holiday-card:focus-visible{outline:2px solid #C9A96E;outline-offset:3px}
+.holiday-card-media{position:relative;display:block;aspect-ratio:4 / 5;overflow:hidden;background-color:#13201a}
+.holiday-card-media img{width:100%;height:100%;object-fit:cover;transition:transform 320ms ease}
+.holiday-card:hover .holiday-card-media img{transform:scale(1.045)}
+.holiday-card-num{
+  position:absolute;top:8px;left:8px;z-index:2;padding:5px 6px;font-family:var(--font-serif);font-size:10.5px;line-height:1;
+  letter-spacing:0.08em;color:#F7F3EB;background-color:rgba(18,33,26,0.72);border:1px solid rgba(201,169,110,0.5);
+}
+@media (min-width:761px){ .holiday-card-num{top:10px;left:10px;font-size:12px;padding:6px 8px} }
+.holiday-card-off{
+  position:absolute;top:8px;right:8px;z-index:2;padding:5px 7px;font-family:var(--font-sans);font-size:10.5px;font-weight:700;line-height:1;
+  letter-spacing:0.02em;color:#1E3228;background-color:#C9A96E;
+}
+@media (min-width:761px){ .holiday-card-off{top:10px;right:10px;font-size:12px;padding:6px 9px} }
+.holiday-card-body{display:flex;flex-direction:column;flex:1;padding:10px 10px 12px}
+@media (min-width:761px){ .holiday-card-body{padding:14px 16px 16px} }
+.holiday-card-tag{font-family:var(--font-sans);font-size:9.5px;line-height:1.25;letter-spacing:0.14em;text-transform:uppercase;color:#C9A96E}
+@media (min-width:761px){ .holiday-card-tag{font-size:11px} }
+.holiday-card-title{margin-top:6px;font-family:var(--font-serif);font-size:14.5px;line-height:1.3;font-weight:400;letter-spacing:-0.2px;color:#F7F3EB}
+@media (min-width:761px){ .holiday-card-title{font-size:18px;line-height:1.28;margin-top:8px} }
+.holiday-card-desc{margin-top:5px;flex:1;font-family:var(--font-sans);font-size:11.5px;line-height:1.55;color:rgba(247,243,235,0.78)}
+@media (min-width:761px){ .holiday-card-desc{font-size:13px;line-height:1.6} }
+.holiday-card-cta{
+  margin-top:10px;padding-top:8px;border-top:1px solid rgba(201,169,110,0.32);
+  display:inline-flex;align-items:center;gap:5px;
+  font-family:var(--font-sans);font-size:11px;line-height:1.2;letter-spacing:0.03em;color:#C9A96E;
+}
+@media (min-width:761px){ .holiday-card-cta{font-size:13px;margin-top:14px;padding-top:10px} }
+.holiday-card-cta .btn-arrow{display:inline-block;transition:transform 180ms ease}
+.holiday-card:hover .holiday-card-cta .btn-arrow{transform:translateX(4px)}
+.holiday-note{margin-top:16px;max-width:88ch;font-family:var(--font-sans);font-size:10.5px;line-height:1.6;color:rgba(247,243,235,0.62)}
+@media (min-width:761px){ .holiday-note{font-size:11.5px;margin-top:20px} }
+@media (prefers-reduced-motion:reduce){
+  .holiday-card,.holiday-card-media img,.holiday-card-cta .btn-arrow{transition:none}
+}
+
 /* ---------------------------------------------------------------
    Reduced Motion
 --------------------------------------------------------------- */
@@ -1147,6 +1218,28 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       <p class="mission-text" data-i18n="note"></p>
     </section>
 
+    <!-- ============ HOLIDAY EVENT CORNER — season 2026-holiday ============
+         Hand-maintained in this file (geo_build.py never regenerates this block).
+         Market split: ko (domestic only) · ja · zh-TW · en/fr/de (global).
+         Swap or remove this section + the T_HOLIDAY JS block after New Year.
+    ====================================================================== -->
+    <section class="holiday-event" id="holiday-event" data-season="2026-holiday" data-market="global" aria-labelledby="holidayTitle">
+      <div class="holiday-banner" aria-hidden="true">
+        <img class="holiday-banner-img" id="holidayBanner" src="assets/holiday/holiday-global.jpg" alt="" width="1344" height="756" loading="lazy" decoding="async">
+      </div>
+      <div class="container holiday-inner">
+        <div class="holiday-head">
+          <p class="holiday-eyebrow"><span id="holidayEyebrow"></span></p>
+          <h2 class="holiday-title" id="holidayTitle"></h2>
+          <p class="holiday-lead" id="holidayLead"></p>
+          <div class="holiday-rule" aria-hidden="true"></div>
+        </div>
+        <ul class="holiday-grid" id="holidayGrid" role="list"></ul>
+        <p class="holiday-note" id="holidayNote"></p>
+      </div>
+    </section>
+    <!-- ============ /HOLIDAY EVENT CORNER ============ -->
+
     <!-- Travel Essentials — Start Here (eSIM / Klook / WOWPASS) -->
     <section class="editorial-section essentials-section" id="essentials" aria-labelledby="gearTitle">
       <div class="container">
@@ -1156,6 +1249,7 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
           <h2 class="section-heading" id="gearTitle" data-i18n="gearTitle"></h2>
         </div>
         <ul class="cards-grid-4 picks-grid" id="essGrid" role="list"></ul>
+        <p class="safety-notice" data-i18n="safetyNotice"></p>
       </div>
     </section>
 
@@ -1292,7 +1386,7 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
             <li data-i18n="guideCriteria2">2. Prices, stock and promotions are confirmed on each official site; we never display prices here.</li>
             <li data-i18n="guideCriteria3">3. Each category (K-Beauty / Tours / Flights & Stay / eSIM & Gear) is curated with a short “why we picked it” note for every item.</li>
           </ul>
-          <h3 class="guide__sub" id="catalogTitle" data-i18n="guideCatalogTitle">Full catalog (23 picks)</h3>
+          <h3 class="guide__sub" id="catalogTitle" data-i18n="guideCatalogTitle">Full catalog (22 picks)</h3>
           <div id="guideCatalog">
       <div class="guide__cat"><h3 class="guide__group">K-Beauty — Amazon US (EN) · Olive Young Global</h3>
       <ul class="guide__items">
@@ -1325,8 +1419,7 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
         <li class="guide__row"><a class="guide__item" href="https://www.amazon.com/dp/B078S3M2NX?tag=maisonseoulbe-20" target="_blank" rel="sponsored noopener noreferrer"><span class="guide__name">EPICKA Universal Travel Adapter TA-105+</span><span class="guide__desc">One adapter for 200+ countries — four plugs, 3 USB-C, 2 USB-A and an AC socket to charge up to six devices. Fits Korea’s Type C outlets.</span><span class="guide__where">Amazon · 6-in-1</span><span class="guide__ship">🚚 Ships to: U.S. + AmazonGlobal (ships to Korea)</span></a></li>
         <li class="guide__row"><a class="guide__item" href="https://www.amazon.com/dp/B08S35399Y?tag=maisonseoulbe-20" target="_blank" rel="sponsored noopener noreferrer"><span class="guide__name">BAGAIL 8-Set Packing Cubes</span><span class="guide__desc">Amazon’s best-selling packing cubes — separate clothes, shoes, toiletries and laundry so your suitcase stays tidy the whole trip.</span><span class="guide__where">Amazon · 8-piece set</span><span class="guide__ship">🚚 Ships to: U.S. + AmazonGlobal (ships to Korea)</span></a></li>
         <li class="guide__row"><a class="guide__item" href="https://www.amazon.com/dp/B0DHGP8TZ2?tag=maisonseoulbe-20" target="_blank" rel="sponsored noopener noreferrer"><span class="guide__name">medicube AGE-R Booster Pro</span><span class="guide__desc">Korea’s viral 6-in-1 glass-glow beauty device — absorption, radiance and firmness care in one tool for your daily routine.</span><span class="guide__where">Amazon · 6-in-1 device</span><span class="guide__ship">🚚 Ships to: U.S. only (no AmazonGlobal export to Korea)</span></a></li>
-        <li class="guide__row"><a class="guide__item" href="https://www.amazon.com/dp/B0DCBB2YTR?tag=maisonseoulbe-20" target="_blank" rel="sponsored noopener noreferrer"><span class="guide__name">Anker Laptop Power Bank 25,000mAh 165W</span><span class="guide__desc">A 25,000mAh laptop power bank with 165W total output and two built-in USB-C cables — airline carry-on friendly for long-haul trips.</span><span class="guide__where">Amazon · 2 built-in cables</span><span class="guide__ship">🚚 Ships to: U.S. only (no AmazonGlobal export to Korea)</span></a></li>
-        <li class="guide__row"><a class="guide__item" href="https://www.amazon.com/dp/B0FK7N6MYZ?tag=maisonseoulbe-20" target="_blank" rel="sponsored noopener noreferrer"><span class="guide__name">Peak Design Tech Pouch</span><span class="guide__desc">Origami-style pockets keep chargers, cables and power banks upright and visible — opens wide and stands on its own at your desk or hotel.</span><span class="guide__where">Amazon · Origami pockets</span><span class="guide__ship">🚚 Ships to: U.S. + AmazonGlobal (ships to Korea)</span></a></li>
+        <li class="guide__row"><a class="guide__item" href="https://www.amazon.com/dp/B0FK7N6MYZ?tag=maisonseoulbe-20" target="_blank" rel="sponsored noopener noreferrer"><span class="guide__name">Peak Design Tech Pouch</span><span class="guide__desc">Origami-style pockets keep chargers, cables and small gadgets upright and visible — opens wide and stands on its own at your desk or hotel.</span><span class="guide__where">Amazon · Origami pockets</span><span class="guide__ship">🚚 Ships to: U.S. + AmazonGlobal (ships to Korea)</span></a></li>
         <li class="guide__row"><a class="guide__item" href="https://www.amazon.com/dp/B0GXW9C8QC?tag=maisonseoulbe-20" target="_blank" rel="sponsored noopener noreferrer"><span class="guide__name">Bose QuietComfort Headphones (2nd Gen)</span><span class="guide__desc">World-class noise cancellation for flights and long days — up to 24 hours of playback with USB-C charging and immersive Bose sound.</span><span class="guide__where">Amazon · ANC · 24h battery</span><span class="guide__ship">🚚 Ships to: U.S. only (no AmazonGlobal export to Korea)</span></a></li>
       </ul></div>
           </div>
@@ -1338,7 +1431,7 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
         <details class="faq"><summary data-i18n="faq4q">Which area of Seoul is best for hotels?</summary><p data-i18n="faq4a">For a first visit, Myeongdong makes sightseeing and shopping easy. SEOUL PICK compares hotels across Myeongdong, Dongdaemun and Gangnam by reviews and distance from the station.</p></details>
         <details class="faq"><summary data-i18n="faq5q">How can I find cheaper flights to Seoul?</summary><p data-i18n="faq5a">Compare nonstop and LCC fares from Tokyo (or your home city) in one place. Weekend departures tend to be cheaper when you compare two to three weeks ahead on Trip.com.</p></details>
         <details class="faq"><summary data-i18n="faq6q">Which Korean beauty products should I buy at Olive Young?</summary><p data-i18n="faq6a">Alongside the four staples — Anua PDRN Serum, JUNGSAEMMOOL Cushion, Centellian24 Madeca Cream and MEDIHEAL Mask — we add celimax The Vita A Retinal Shot Tightening Booster, Dr. Althea 345 Relief Cream, medicube AGE-R Booster Pro Mini Plus and VT PDRN Essence 100: eight picks — linked to verified Amazon US listings in English and to Olive Young Global in Japanese, Traditional Chinese, French and German.</p></details>
-        <details class="faq"><summary data-i18n="faq7q">What do you recommend for winter in Seoul or a working holiday?</summary><p data-i18n="faq7a">In winter, try the Elysian Gangchon Ski Day Tour from Seoul, Seoul tours and activities, or the Busan Centum City Spa Land ticket. For a working holiday or long stay, start with the 30-day Saily eSIM (Working Holiday 2-Week Starter), BAGAIL packing cubes and a universal adapter — then add an Anker 25,000mAh power bank, Peak Design Tech Pouch, Bose QuietComfort headphones, the celimax Retinal Shot Booster or Dr. Althea 345 Relief Cream.</p></details>
+        <details class="faq"><summary data-i18n="faq7q">What do you recommend for winter in Seoul or a working holiday?</summary><p data-i18n="faq7a">In winter, try the Elysian Gangchon Ski Day Tour from Seoul, Seoul tours and activities, or the Busan Centum City Spa Land ticket. For a working holiday or long stay, start with the 30-day Saily eSIM (Working Holiday 2-Week Starter), BAGAIL packing cubes and a universal adapter — then add a Peak Design Tech Pouch, Bose QuietComfort headphones, the celimax Retinal Shot Booster or Dr. Althea 345 Relief Cream.</p></details>
           </div>
           <h3 class="guide__sub" data-i18n="guideSourceTitle">Sources</h3>
           <p class="guide__source" data-i18n="guideSourceNote">Product details and offers follow each official site (Olive Young Global, Klook, Trip.com, Saily, WOWPASS, Amazon). Confirm prices, availability and terms on the official site. This page contains affiliate links.</p>
@@ -1636,16 +1729,11 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       shipping:{ja:'配送：日本国内のみ（海外配送は不可）', en:'Ships to: U.S. only (no AmazonGlobal export to Korea)', 'zh-TW':'配送：僅美國國內（不配送至韓國）', fr:'Livraison : États-Unis uniquement (pas d’export vers la Corée)', de:'Versand: nur USA (kein Export nach Korea)', ko:'배송: 미국 내만(한국으로 AmazonGlobal 배송 불가)'},
       title:{ja:'medicube ブースター プロ\n美顔器 (ピンク)', en:'medicube AGE-R\nBooster Pro', 'zh-TW':'medicube AGE-R\n水光促滲儀', fr:'medicube AGE-R\nBooster Pro', de:'medicube AGE-R\nBooster Pro', ko:'medicube AGE-R\n부스터 프로'},
       reason:{ja:'韓国で大人気の6in1美顔器。うるおい・ツヤ・ハリへのアプローチを1台に。日本語説明書付きで、自宅で本格的なスキンケアを。', en:'Korea’s viral 6-in-1 glass-glow beauty device — absorption, radiance and firmness care in one tool for your daily routine.', 'zh-TW':'韓國爆紅的 6 合 1 玻璃光美顏儀，促滲、透亮、緊緻一次搞定，日常保養更到位。', fr:'Le fameux appareil 6-en-1 star en Corée : absorption, éclat et fermeté dans un seul outil pour le rituel quotidien.', de:'Das viral gegangene 6-in-1-Gerät aus Korea – Aufnahme, Glow und Festigkeit in einem Tool für die tägliche Pflege.', ko:'한국에서 큰 인기를 끄는 6in1 뷰티 디바이스. 흡수·윤기·탄력 케어를 한 대로, 매일의 루틴에.'}},
-    {id:'amz-power', kind:'shop', cat:'esim', img:'assets/amz-power.jpg', badge:{ja:'内蔵ケーブル2本', en:'2 built-in cables', 'zh-TW':'內建雙線', fr:'2 câbles intégrés', de:'2 integrierte Kabel', ko:'내장 케이블 2개'}, site:'Amazon', status:'live',
-      links:{default:'https://www.amazon.com/dp/B0DCBB2YTR?tag=maisonseoulbe-20', ja:'https://www.amazon.co.jp/dp/B0DT4RGDSJ?tag=maisonseouljp-22'},
-      shipping:{ja:'配送：日本国内のみ（海外配送は不可）', en:'Ships to: U.S. only (no AmazonGlobal export to Korea)', 'zh-TW':'配送：僅美國國內（不配送至韓國）', fr:'Livraison : États-Unis uniquement (pas d’export vers la Corée)', de:'Versand: nur USA (kein Export nach Korea)', ko:'배송: 미국 내만(한국으로 AmazonGlobal 배송 불가)'},
-      title:{ja:'Anker Power Bank\n25000mAh 165W', en:'Anker Laptop Power Bank\n25,000mAh 165W', 'zh-TW':'Anker 筆電行動電源\n25,000mAh 165W', fr:'Anker Laptop Power Bank\n25 000 mAh 165 W', de:'Anker Laptop Power Bank\n25.000 mAh, 165 W', ko:'Anker 노트북용\n파워뱅크 25,000mAh 165W'},
-      reason:{ja:'ノートPCも急速充電できる大容量165W出力。巻取り式と一体型のUSB-Cケーブルを内蔵し、ケーブルを忘れがちな旅行でも安心。機内持ち込み可。', en:'A 25,000mAh laptop power bank with 165W total output and two built-in USB-C cables — airline carry-on friendly for long-haul trips.', 'zh-TW':'25,000mAh 大容量、165W 總輸出，可為筆電快充。內建兩條 USB-C 線材，符合飛航隨身規定，長途旅行必備。', fr:'Batterie 25 000 mAh 165 W pour portable, avec deux câbles USB-C intégrés — conforme aux règles cabine pour les longs trajets.', de:'25.000-mAh-Notebook-Powerbank mit 165 W Gesamtleistung und zwei integrierten USB-C-Kabeln – handgepäcktauglich für lange Reisen.', ko:'노트북도 급속 충전하는 25,000mAh, 165W 출력. USB-C 케이블 2개 내장으로 케이블을 잊기 쉬운 여행에도 안심. 기내 반입 가능.'}},
     {id:'amz-pouch', kind:'shop', cat:'esim', img:'assets/amz-pouch.jpg', badge:{ja:'折り紙ポケット', en:'Origami pockets', 'zh-TW':'摺紙式收納', fr:'Poches origami', de:'Origami-Fächer', ko:'오리가미 포켓'}, site:'Amazon', status:'live',
       links:{default:'https://www.amazon.com/dp/B0FK7N6MYZ?tag=maisonseoulbe-20', ja:'https://www.amazon.co.jp/dp/B0DCKB2ZJ3?tag=maisonseouljp-22'},
       shipping:{ja:'配送：日本国内のみ（海外配送は不可）', en:'Ships to: U.S. + AmazonGlobal (ships to Korea)', 'zh-TW':'配送：美國國內＋AmazonGlobal海外配送（可寄韓國）', fr:'Livraison : États-Unis + export AmazonGlobal (Corée incluse)', de:'Versand: USA + AmazonGlobal-Export (auch nach Korea)', ko:'배송: 미국 내 + AmazonGlobal 해외 배송(한국 배송 가능)'},
       title:{ja:'Peak Design テックポーチ\nガジェット オーガナイザー', en:'Peak Design\nTech Pouch', 'zh-TW':'Peak Design Tech Pouch\n旅行收納包', fr:'Peak Design\nTech Pouch', de:'Peak Design\nTech Pouch', ko:'Peak Design 테크 파우치\n가젯 오거나이저'},
-      reason:{ja:'ケーブルや充電器、モバイルバッテリーを折り紙のように仕切って収納。大きく開いて立てられ、旅先でも中身がひと目でわかるガジェットポーチ。', en:'Origami-style pockets keep chargers, cables and power banks upright and visible — opens wide and stands on its own at your desk or hotel.', 'zh-TW':'摺紙式隔層讓充電器、線材與行動電源直立收納、一目了然；大開口可立放，飯店桌面也整齊。', fr:'Des poches façon origami pour ranger chargeurs, câbles et batteries bien droits et visibles — s’ouvre en grand et tient debout.', de:'Origami-Fächer halten Ladegeräte, Kabel und Powerbanks aufrecht und sichtbar – öffnet weit und steht von selbst.', ko:'케이블과 충전기, 보조배터리를 오리가미처럼 구분 수납. 크게 열고 세울 수 있어 여행지에서도 내용물이 한눈에 들어오는 파우치.'}},
+      reason:{ja:'ケーブルや充電器、小さなガジェットを折り紙のように仕切って収納。大きく開いて立てられ、旅先でも中身がひと目でわかるガジェットポーチ。', en:'Origami-style pockets keep chargers, cables and small gadgets upright and visible — opens wide and stands on its own at your desk or hotel.', 'zh-TW':'摺紙式隔層讓充電器、線材與小配件直立收納、一目了然；大開口可立放，飯店桌面也整齊。', fr:'Des poches façon origami pour ranger chargeurs, câbles et petits accessoires bien droits et visibles — s’ouvre en grand et tient debout.', de:'Origami-Fächer halten Ladegeräte, Kabel und kleine Gadgets aufrecht und sichtbar – öffnet weit und steht von selbst.', ko:'케이블과 충전기, 작은 소품을 오리가미처럼 구분 수납. 크게 열고 세울 수 있어 여행지에서도 내용물이 한눈에 들어오는 파우치.'}},
     {id:'amz-bose', kind:'shop', cat:'esim', img:'assets/amz-bose.jpg', badge:{ja:'ノイキャン・24時間', en:'ANC · 24h battery', 'zh-TW':'降噪・24小時', fr:'ANC · 24 h', de:'ANC · 24 h', ko:'노이즈캔슬링 · 24시간'}, site:'Amazon', status:'live',
       links:{default:'https://www.amazon.com/dp/B0GXW9C8QC?tag=maisonseoulbe-20', ja:'https://www.amazon.co.jp/dp/B0H71B9MYZ?tag=maisonseouljp-22'},
       shipping:{ja:'配送：日本国内のみ（海外配送は不可）', en:'Ships to: U.S. only (no AmazonGlobal export to Korea)', 'zh-TW':'配送：僅美國國內（不配送至韓國）', fr:'Livraison : États-Unis uniquement (pas d’export vers la Corée)', de:'Versand: nur USA (kein Export nach Korea)', ko:'배송: 미국 내만(한국으로 AmazonGlobal 배송 불가)'},
@@ -1698,6 +1786,7 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       promoToast:'プロモコードをコピーしました: {code}',
       gearLabel:'まずはここから',
       gearTitle:'旅の必需品 — eSIM・WOWPASS・Klook',
+      safetyNotice:'※ 低容量のモバイルバッテリーは保護ポーチに入れ機内へ持ち込むことが可能ですが、安価な中国製製品の多くは十分な安全検査が行われていないため、当サイトではモバイルバッテリーを一切取り扱っておりません。何卒ご理解賜りますようお願い申し上げます。',
       amzLabel:'旅の道具 — Amazon',
       amzTitle:'旅に役立つガジェット',
       shipLabel:'配送について',
@@ -1721,7 +1810,7 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       guideCriteria1:'1. 公式サイトで今すぐ購入・予約できる実在の商品とプランだけを掲載しています。',
       guideCriteria2:'2. 価格・在庫・キャンペーンは各公式サイトで確認できるものとし、本ページでは価格を表示しません。',
       guideCriteria3:'3. 目的別（K-ビューティ / ツアー / 航空券・ホテル / eSIM・旅の道具）に、どの商品も選んだ理由つきで厳選して紹介しています。',
-      guideCatalogTitle:'掲載商品カタログ（全23点）',
+      guideCatalogTitle:'掲載商品カタログ（全22点）',
       guideCatKbeauty:'K-Beauty — オリーブヤング 公式',
       guideCatTours:'ツアー＆パス — Klook',
       guideCatFlights:'航空券＆ホテル — Trip.com',
@@ -1740,7 +1829,7 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       faq6q:'オリーブヤングで買うべき韓国コスメは何ですか？',
       faq6a:'SEOUL PICKでは、アヌア PDRN セラム、JUNGSAEMMOOL クッション、Centellian24 マデカクリーム、MEDIHEAL マスクの定番4点に加え、celimax レチナールショット タイトニング ブースター、Dr. Althea 345 リリーフクリーム、medicube AGE-R ブースター プロ ミニ プラス、VT PDRN エッセンス 100 ダブルセットまで、Olive Young Globalの公式サイトで買える8点を厳選しています。',
       faq7q:'冬のソウルやワーホリ向けのおすすめはありますか？',
-      faq7a:'冬はソウル発エリシアン江村スキー日帰りツアーやソウル市内ツアー＆アクティビティ、釜山センタムシティのスパランド入場チケットがおすすめです。ワーホリ・長期滞在なら、30日プランのSaily eSIM（ワーホリ2週間スターター）とBAGAILパッキングキューブ、ユニバーサル変換プラグに加え、Ankerの大容量モバイルバッテリー、Peak Designテックポーチ、Bose QuietComfortヘッドホン、celimax レチナールショット ブースター、Dr. Althea 345 リリーフクリームも候補に。',
+      faq7a:'冬はソウル発エリシアン江村スキー日帰りツアーやソウル市内ツアー＆アクティビティ、釜山センタムシティのスパランド入場チケットがおすすめです。ワーホリ・長期滞在なら、30日プランのSaily eSIM（ワーホリ2週間スターター）とBAGAILパッキングキューブ、ユニバーサル変換プラグに加え、Peak Designテックポーチ、Bose QuietComfortヘッドホン、celimax レチナールショット ブースター、Dr. Althea 345 リリーフクリームも候補に。',
       guideSourceTitle:'参照・出典',
       guideSourceNote:'商品情報・特典は各公式サイト（Olive Young Global、Klook、Trip.com、Saily、WOWPASS、Amazon）の表示に基づきます。価格・在庫・条件は各公式サイトでご確認ください。本ページにはアフィリエイト広告が含まれます。'
     },
@@ -1784,6 +1873,7 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       promoToast:'Promo code copied: {code}',
       gearLabel:'Start Here',
       gearTitle:'Travel Essentials — eSIM, WOWPASS & Klook',
+      safetyNotice:'※ Low-capacity power banks may be carried on board in a protective pouch; however, as most low-cost Chinese-made units lack proper safety inspections, our site does not carry portable power banks of any kind. Thank you for your kind understanding.',
       amzLabel:'Travel Gear — Amazon',
       amzTitle:'Handy Travel Gadgets on Amazon',
       shipLabel:'Shipping',
@@ -1807,7 +1897,7 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       guideCriteria1:'1. Every product and tour is a real, currently bookable item on an official site.',
       guideCriteria2:'2. Prices, stock and promotions are confirmed on each official site; we never display prices here.',
       guideCriteria3:'3. Each category (K-Beauty / Tours / Flights & Stay / eSIM & Gear) is curated with a short “why we picked it” note for every item.',
-      guideCatalogTitle:'Full catalog (23 picks)',
+      guideCatalogTitle:'Full catalog (22 picks)',
       guideCatKbeauty:'K-Beauty — Amazon US (EN) · Olive Young Global',
       guideCatTours:'Tours & Passes — Klook',
       guideCatFlights:'Flights & Stay — Trip.com',
@@ -1826,7 +1916,7 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       faq6q:'Which Korean beauty products should I buy at Olive Young?',
       faq6a:'Alongside the four staples — Anua PDRN Serum, JUNGSAEMMOOL Cushion, Centellian24 Madeca Cream and MEDIHEAL Mask — we add celimax The Vita A Retinal Shot Tightening Booster, Dr. Althea 345 Relief Cream, medicube AGE-R Booster Pro Mini Plus and VT PDRN Essence 100: eight picks — linked to verified Amazon US listings in English and to Olive Young Global in Japanese, Traditional Chinese, French and German.',
       faq7q:'What do you recommend for winter in Seoul or a working holiday?',
-      faq7a:'In winter, try the Elysian Gangchon Ski Day Tour from Seoul, Seoul tours and activities, or the Busan Centum City Spa Land ticket. For a working holiday or long stay, start with the 30-day Saily eSIM (Working Holiday 2-Week Starter), BAGAIL packing cubes and a universal adapter — then add an Anker 25,000mAh power bank, Peak Design Tech Pouch, Bose QuietComfort headphones, the celimax Retinal Shot Booster or Dr. Althea 345 Relief Cream.',
+      faq7a:'In winter, try the Elysian Gangchon Ski Day Tour from Seoul, Seoul tours and activities, or the Busan Centum City Spa Land ticket. For a working holiday or long stay, start with the 30-day Saily eSIM (Working Holiday 2-Week Starter), BAGAIL packing cubes and a universal adapter — then add a Peak Design Tech Pouch, Bose QuietComfort headphones, the celimax Retinal Shot Booster or Dr. Althea 345 Relief Cream.',
       guideSourceTitle:'Sources',
       guideSourceNote:'Product details and offers follow each official site (Olive Young Global, Klook, Trip.com, Saily, WOWPASS, Amazon). Confirm prices, availability and terms on the official site. This page contains affiliate links.'
     },
@@ -1870,6 +1960,7 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       promoToast:'已複製優惠碼：{code}',
       gearLabel:'先從這裡開始',
       gearTitle:'旅行必備 — eSIM、WOWPASS 與 Klook',
+      safetyNotice:'※ 低容量行動電源雖可放入保護袋隨身攜帶登機，但考量多數低價中國製產品未經妥善安全檢驗，本站一律不販售或推薦任何行動電源商品，敬請見諒。',
       amzLabel:'旅行裝備 — Amazon',
       amzTitle:'實用的旅行小物',
       shipLabel:'配送說明',
@@ -1893,7 +1984,7 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       guideCriteria1:'1. 只收錄官方網站上實際販售、現在就能購買或預訂的商品與行程。',
       guideCriteria2:'2. 價格、庫存與優惠以各官網為準，本頁不顯示任何價格。',
       guideCriteria3:'3. 每個主題（K-Beauty／行程／機票住宿／eSIM 與旅物）都附上推薦理由，精選介紹。',
-      guideCatalogTitle:'收錄商品一覽（共 23 件）',
+      guideCatalogTitle:'收錄商品一覽（共 22 件）',
       guideCatKbeauty:'K-Beauty — Olive Young Global',
       guideCatTours:'行程＆交通票券 — Klook',
       guideCatFlights:'機票＆住宿 — Trip.com',
@@ -1912,7 +2003,7 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       faq6q:'Olive Young 必買的韓國美妝有哪些？',
       faq6a:'除了 Anua PDRN 精華、JUNGSAEMMOOL 氣墊粉餅、Centellian24 修復霜、MEDIHEAL 面膜四款人氣款，我們還加入 celimax The Vita A 視黃醛緊緻精華、Dr. Althea 345 修復舒緩乳霜、medicube AGE-R 水光促滲儀 Mini Plus，以及 VT PDRN 精華 100 雙瓶組，共 8 款，皆可於 Olive Young Global 官網購買。',
       faq7q:'冬天去首爾或是打工度假有什麼推薦？',
-      faq7a:'冬天推薦首爾出發的伊利希安江村滑雪一日遊、首爾人氣活動行程，以及釜山 Centum City 的 Spa Land 汗蒸幕門票。打工度假或長住則建議準備 30 天方案的 Saily eSIM（打工度假兩週起步）、BAGAIL 旅行收納袋與萬國轉接頭，再加上 Anker 大容量行動電源、Peak Design Tech Pouch 收納包、Bose QuietComfort 降噪耳機、celimax 視黃醛緊緻精華或 Dr. Althea 345 修復舒緩乳霜。',
+      faq7a:'冬天推薦首爾出發的伊利希安江村滑雪一日遊、首爾人氣活動行程，以及釜山 Centum City 的 Spa Land 汗蒸幕門票。打工度假或長住則建議準備 30 天方案的 Saily eSIM（打工度假兩週起步）、BAGAIL 旅行收納袋與萬國轉接頭，再加上 Peak Design Tech Pouch 收納包、Bose QuietComfort 降噪耳機、celimax 視黃醛緊緻精華或 Dr. Althea 345 修復舒緩乳霜。',
       guideSourceTitle:'資料來源',
       guideSourceNote:'商品資訊與優惠依各官網（Olive Young Global、Klook、Trip.com、Saily、WOWPASS、Amazon）公告為準。價格、庫存與條件請以官網為準。本頁面含有聯盟行銷連結。'
     },
@@ -1956,6 +2047,7 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       promoToast:'Code copié : {code}',
       gearLabel:'À commencer ici',
       gearTitle:'Essentiels de voyage — eSIM, WOWPASS & Klook',
+      safetyNotice:'※ Les batteries externes de faible capacité peuvent être transportées en cabine dans une pochette de protection ; toutefois, la plupart des modèles bon marché de fabrication chinoise ne faisant pas l’objet de contrôles de sécurité suffisants, notre site n’en propose aucune. Merci de votre compréhension.',
       amzLabel:'Équipement — Amazon',
       amzTitle:'Les gadgets pratiques pour le voyage',
       shipLabel:'Livraison',
@@ -1979,7 +2071,7 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       guideCriteria1:'1. Chaque produit et chaque activité existe réellement et peut être acheté ou réservé sur un site officiel.',
       guideCriteria2:'2. Prix, disponibilité et promotions sont à vérifier sur chaque site officiel ; nous n’affichons aucun prix ici.',
       guideCriteria3:'3. Chaque thème (K-Beauty / Activités / Vols & séjour / eSIM & équipement) est présenté avec la raison de chaque choix.',
-      guideCatalogTitle:'Catalogue complet (23 choix)',
+      guideCatalogTitle:'Catalogue complet (22 choix)',
       guideCatKbeauty:'K-Beauty — Olive Young Global',
       guideCatTours:'Activités & pass — Klook',
       guideCatFlights:'Vols & séjour — Trip.com',
@@ -1998,7 +2090,7 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       faq6q:'Quels produits de beauté coréenne acheter chez Olive Young ?',
       faq6a:'En plus des quatre incontournables — sérum Anua PDRN, cushion JUNGSAEMMOOL, crème Centellian24 Madeca et masques MEDIHEAL — nous ajoutons le booster celimax The Vita A Retinal Shot, la crème Dr. Althea 345 Relief Cream, l’appareil medicube AGE-R Booster Pro Mini Plus et le lot VT PDRN Essence 100 : huit choix, disponibles sur Olive Young Global.',
       faq7q:'Que recommandez-vous pour un hiver à Séoul ou un PVT ?',
-      faq7a:'En hiver : l’excursion ski d’une journée à Elysian Gangchon, les activités à Séoul ou le billet Spa Land à Busan Centum City. Pour un PVT ou un long séjour : l’eSIM Saily 30 jours (formule « 2 premières semaines »), les cubes de rangement BAGAIL et un adaptateur universel — puis une batterie Anker 25 000 mAh, le Peak Design Tech Pouch, le casque Bose QuietComfort, le booster celimax Retinal Shot ou la crème Dr. Althea 345 Relief Cream.',
+      faq7a:'En hiver : l’excursion ski d’une journée à Elysian Gangchon, les activités à Séoul ou le billet Spa Land à Busan Centum City. Pour un PVT ou un long séjour : l’eSIM Saily 30 jours (formule « 2 premières semaines »), les cubes de rangement BAGAIL et un adaptateur universel — puis le Peak Design Tech Pouch, le casque Bose QuietComfort, le booster celimax Retinal Shot ou la crème Dr. Althea 345 Relief Cream.',
       guideSourceTitle:'Sources',
       guideSourceNote:'Les informations produits et les offres proviennent des sites officiels (Olive Young Global, Klook, Trip.com, Saily, WOWPASS, Amazon). Prix, disponibilité et conditions sont à confirmer sur le site officiel. Cette page contient des liens d’affiliation.'
     },
@@ -2042,6 +2134,7 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       promoToast:'Code kopiert: {code}',
       gearLabel:'Hier starten',
       gearTitle:'Reise-Essentials – eSIM, WOWPASS & Klook',
+      safetyNotice:'※ Powerbanks mit geringer Kapazität dürfen in einer Schutzhülle im Handgepäck mitgeführt werden; da die meisten günstigen Powerbanks aus chinesischer Herstellung jedoch nicht ausreichend sicherheitsgeprüft sind, führt unsere Seite keinerlei tragbare Powerbanks. Vielen Dank für Ihr Verständnis.',
       amzLabel:'Reisezubehör — Amazon',
       amzTitle:'Praktische Reise-Gadgets',
       shipLabel:'Versand',
@@ -2065,7 +2158,7 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       guideCriteria1:'1. Jedes Produkt und jede Tour ist echt und aktuell auf einer offiziellen Seite buchbar.',
       guideCriteria2:'2. Preise, Verfügbarkeit und Aktionen stehen auf der jeweiligen offiziellen Seite; hier zeigen wir keine Preise.',
       guideCriteria3:'3. Jedes Thema (K-Beauty / Touren / Flüge & Unterkunft / eSIM & Ausrüstung) ist mit einer kurzen Begründung für jede Empfehlung ausgewählt.',
-      guideCatalogTitle:'Gesamtkatalog (23 Empfehlungen)',
+      guideCatalogTitle:'Gesamtkatalog (22 Empfehlungen)',
       guideCatKbeauty:'K-Beauty — Olive Young Global',
       guideCatTours:'Touren & Pässe — Klook',
       guideCatFlights:'Flüge & Unterkunft — Trip.com',
@@ -2084,7 +2177,7 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       faq6q:'Welche koreanische Kosmetik sollte ich bei Olive Young kaufen?',
       faq6a:'Neben den vier Klassikern – Anua PDRN Serum, JUNGSAEMMOOL Cushion, Centellian24 Madeca Cream und MEDIHEAL Maske – empfehlen wir den celimax The Vita A Retinal Shot Booster, die Dr. Althea 345 Relief Cream, das medicube AGE-R Booster Pro Mini Plus und das VT PDRN Essence 100 Doppelset: acht Tipps, alle bei Olive Young Global erhältlich.',
       faq7q:'Was empfehlen Sie für den Winter in Seoul oder ein Work & Travel?',
-      faq7a:'Im Winter: die Elysian-Gangchon-Ski-Tagestour ab Seoul, Seoul-Aktivitäten oder das Spa-Land-Ticket in Busan Centum City. Für Work & Travel oder einen längeren Aufenthalt: die 30-Tage-Saily-eSIM (2-Wochen-Starter), BAGAIL-Packwürfel und ein Reisestecker – dazu eine Anker-Powerbank mit 25.000 mAh, das Peak Design Tech Pouch, der Bose QuietComfort Kopfhörer, der celimax Retinal Shot Booster oder die Dr. Althea 345 Relief Cream.',
+      faq7a:'Im Winter: die Elysian-Gangchon-Ski-Tagestour ab Seoul, Seoul-Aktivitäten oder das Spa-Land-Ticket in Busan Centum City. Für Work & Travel oder einen längeren Aufenthalt: die 30-Tage-Saily-eSIM (2-Wochen-Starter), BAGAIL-Packwürfel und ein Reisestecker – dazu das Peak Design Tech Pouch, der Bose QuietComfort Kopfhörer, der celimax Retinal Shot Booster oder die Dr. Althea 345 Relief Cream.',
       guideSourceTitle:'Quellen',
       guideSourceNote:'Produktinformationen und Aktionen beruhen auf den Angaben der offiziellen Seiten (Olive Young Global, Klook, Trip.com, Saily, WOWPASS, Amazon). Preise, Verfügbarkeit und Bedingungen stehen auf der jeweiligen offiziellen Seite. Diese Seite enthält Affiliate-Links.'
     },
@@ -2128,6 +2221,7 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       promoToast:'프로모 코드를 복사했습니다: {code}',
       gearLabel:'여기서 시작하세요',
       gearTitle:'여행 필수품 — eSIM·WOWPASS·Klook',
+      safetyNotice:'※ 저용량 보조배터리는 보호 파우치에 담아 기내 휴대가 가능하지만, 안전 검사를 거치지 않은 중국산 저가형 제품의 위험성을 고려하여 저희 사이트에서는 보조배터리를 일절 취급하지 않습니다. 고객님의 너그러운 양해를 부탁드립니다.',
       amzLabel:'여행 용품 — Amazon',
       amzTitle:'여행에 유용한 가젯',
       shipLabel:'배송 안내',
@@ -2151,7 +2245,7 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       guideCriteria1:'1. 공식 사이트에서 지금 바로 구매·예약할 수 있는 실제 상품과 플랜만 소개합니다.',
       guideCriteria2:'2. 가격·재고·캠페인은 각 공식 사이트에서 확인하는 것으로 하며, 이 페이지에서는 가격을 표시하지 않습니다.',
       guideCriteria3:'3. 목적별(K-뷰티 / 투어 / 항공권·호텔 / eSIM·여행 용품)로 모든 상품에 선택 이유를 붙여 엄선해 소개합니다.',
-      guideCatalogTitle:'수록 상품 카탈로그(총 23개)',
+      guideCatalogTitle:'수록 상품 카탈로그(총 22개)',
       guideCatKbeauty:'K-Beauty — Olive Young Global',
       guideCatTours:'투어 & 패스 — Klook',
       guideCatFlights:'항공권 & 호텔 — Trip.com',
@@ -2170,10 +2264,100 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
       faq6q:'올리브영에서 꼭 사야 할 한국 화장품은 무엇인가요?',
       faq6a:'SEOUL PICK에서는 아누아 PDRN 세럼, JUNGSAEMMOOL 쿠션, Centellian24 마데카 크림, 메디힐 마스크의 대표 4종에 더해 celimax 레티날샷 부스터, Dr. Althea 345 릴리프 크림, medicube AGE-R 부스터 프로 미니 플러스, VT PDRN 에센스 100 더블 세트까지, Olive Young Global 공식 사이트에서 살 수 있는 8종을 엄선했습니다.',
       faq7q:'겨울 서울이나 워홀을 준비한다면 무엇을 추천하나요?',
-      faq7a:'겨울에는 서울 출발 엘리시안 강촌 스키 일일투어, 서울 인기 액티비티 & 투어, 부산 센텀시티 스파랜드 입장권을 추천합니다. 워홀이나 장기 체류라면 30일 플랜 Saily eSIM(워홀 2주 스타터)과 BAGAIL 패킹 큐브, 만능 변환 플러그에 더해 Anker 대용량 보조배터리, Peak Design 테크 파우치, Bose QuietComfort 헤드폰, celimax 레티날샷 부스터, Dr. Althea 345 릴리프 크림도 후보입니다.',
+      faq7a:'겨울에는 서울 출발 엘리시안 강촌 스키 일일투어, 서울 인기 액티비티 & 투어, 부산 센텀시티 스파랜드 입장권을 추천합니다. 워홀이나 장기 체류라면 30일 플랜 Saily eSIM(워홀 2주 스타터)과 BAGAIL 패킹 큐브, 만능 변환 플러그에 더해 Peak Design 테크 파우치, Bose QuietComfort 헤드폰, celimax 레티날샷 부스터, Dr. Althea 345 릴리프 크림도 후보입니다.',
       guideSourceTitle:'참고·출처',
       guideSourceNote:'상품 정보·혜택은 각 공식 사이트(Olive Young Global, Klook, Trip.com, Saily, WOWPASS, Amazon)의 표시를 기준으로 합니다. 가격·재고·조건은 각 공식 사이트에서 확인해 주세요. 이 페이지에는 제휴 광고가 포함되어 있습니다.'
     }
+  };
+
+  /* ---------------- Holiday Event Corner (#holiday-event · data-season="2026-holiday") ----------------
+     Market split (2026-12-25):
+       ko    — domestic only: kr.trip.com (ko-KR · KRW) Seoul/Busan hotels + Naver Brand Connect
+               (direct_url, work/kbeauty-routine/brandconnect-links.json, 2026-12-24) — no Olive Young Global / Amazon US
+       ja    — jp.trip.com (ja-JP · JPY) + Olive Young Global (HANDLERONE86) + Klook + Saily eSIM
+       zh-TW — tw.trip.com (zh-TW · TWD) + Olive Young Global (HANDLERONE86) + Klook + Airalo eSIM (zh-TW)
+       en/fr/de — www/fr/de.trip.com (USD/EUR) + Amazon US (maisonseoulbe-20) + Klook + Saily eSIM
+     Card images: verified product assets + 4 generated holiday banners in assets/holiday/.
+     Hand-maintained: remove this block + the #holiday-event section and its CSS after New Year. */
+  var T_HOLIDAY = {
+    en: {
+      market:'global', banner:'assets/holiday/holiday-global.jpg',
+      eyebrow:'Holiday Edit · 2026–2027',
+      title:'Christmas & the Year-End in Seoul',
+      lead:'Four seasonal picks for the last nights of the year — a year-end stay in Seoul, a winter Seoul tour, a K-beauty gift from Amazon US and a Korea eSIM, chosen for travellers from North America and Europe.',
+      note:'Official partner links only · Prices and availability are confirmed on each partner site · This section contains affiliate links.',
+      cards:[
+        {tag:'Stay · Seoul',title:'Year-End Stay in Seoul',desc:'Compare Seoul hotels for the last nights of the year — Myeongdong, Dongdaemun and Gangnam — on Trip.com in USD.',cta:'Book Now',href:'https://www.trip.com/hotels/seoul-hotels-list-274/?checkin=2026-12-30&checkout=2027-01-02&adult=1&crn=1&locale=en-US&curr=USD&Allianceid=11735382&SID=338476755&trip_sub3=D22236272',img:'assets/hotel-myeongdong.jpg',alt:'Seoul hotel room with a night city view'},
+        {tag:'K-Beauty Gift',title:'Anua PDRN Capsule 100 Serum',desc:'A Christmas bestseller from Korea — PDRN, hyaluronic acid and collagen in smart capsules. Ships via Amazon US.',cta:'Buy Now',href:'https://www.amazon.com/dp/B0DLB58CWR?tag=maisonseoulbe-20',img:'assets/kbeauty-2.jpg',alt:'Anua PDRN Hyaluronic Capsule 100 Serum bottle'},
+        {tag:'Tour · Winter Lights',title:'Seoul Tours & Activities',desc:'N Seoul Tower, Han River night views and winter illuminations — compare Seoul’s best experiences on Klook.',cta:'Book Now',href:'https://klook.tpo.lu/xvTw9IAZ',img:'assets/tour-night.jpg',alt:'Seoul skyline and N Seoul Tower glowing at night'},
+        {tag:'eSIM · Korea',title:'Korea eSIM Data Plans',desc:'Online the moment you land — scan one QR and skip the airport Wi-Fi queue. Saily Korea plans.',cta:'Buy Now',href:'https://saily.tpo.lu/1rpqyJjr',img:'assets/esim-kr.svg',alt:'Korea eSIM data plan illustration'},
+      ]
+    },
+    fr: {
+      market:'global', banner:'assets/holiday/holiday-global.jpg',
+      eyebrow:'Édition des fêtes · 2026–2027',
+      title:'Noël et fin d’année à Séoul',
+      lead:'Quatre sélections de saison pour les dernières nuits de l’année — un séjour à Séoul, une excursion d’hiver, un cadeau K-beauty via Amazon US et une eSIM pour la Corée, choisis pour les voyageurs d’Europe et d’Amérique du Nord.',
+      note:'Liens partenaires officiels uniquement · Prix et disponibilité à confirmer sur chaque site partenaire · Cette section contient des liens d’affiliation.',
+      cards:[
+        {tag:'Séjour · Séoul',title:'Fin d’année à Séoul',desc:'Comparez les hôtels de Séoul pour les dernières nuits de l’année — Myeongdong, Dongdaemun, Gangnam — sur Trip.com, en euros.',cta:'Réserver',href:'https://fr.trip.com/hotels/seoul-hotels-list-274/?checkin=2026-12-30&checkout=2027-01-02&adult=1&crn=1&locale=fr-FR&curr=EUR&Allianceid=11735382&SID=338476755&trip_sub3=D22236272',img:'assets/hotel-myeongdong.jpg',alt:'Chambre d’hôtel à Séoul avec vue nocturne sur la ville'},
+        {tag:'Cadeau K-Beauty',title:'Sérum Anua PDRN Capsule 100',desc:'Le best-seller de Noël en Corée — PDRN, acide hyaluronique et collagène en capsules intelligentes. Expédié via Amazon US.',cta:'Acheter',href:'https://www.amazon.com/dp/B0DLB58CWR?tag=maisonseoulbe-20',img:'assets/kbeauty-2.jpg',alt:'Flacon de sérum Anua PDRN Hyaluronic Capsule 100'},
+        {tag:'Excursion · Lumières',title:'Activités & excursions à Séoul',desc:'N Seoul Tower, vues nocturnes sur le fleuve Han et illuminations d’hiver — comparez le meilleur de Séoul sur Klook.',cta:'Réserver',href:'https://klook.tpo.lu/xvTw9IAZ',img:'assets/tour-night.jpg',alt:'Les lumières de Séoul et la N Seoul Tower la nuit'},
+        {tag:'eSIM · Corée',title:'eSIM Corée — forfaits données',desc:'Connecté dès l’atterrissage — un QR à scanner, plus de file au Wi-Fi de l’aéroport. Forfaits Saily Corée.',cta:'Acheter',href:'https://saily.tpo.lu/1rpqyJjr',img:'assets/esim-kr.svg',alt:'Illustration d’un forfait eSIM Corée'},
+      ]
+    },
+    de: {
+      market:'global', banner:'assets/holiday/holiday-global.jpg',
+      eyebrow:'Holiday-Edition · 2026–2027',
+      title:'Weihnachten & Jahresende in Seoul',
+      lead:'Vier Saison-Highlights für die letzten Nächte des Jahres – ein Jahreswechsel-Aufenthalt in Seoul, eine Wintertour, ein K-Beauty-Geschenk über Amazon US und eine Korea-eSIM, ausgewählt für Reisende aus Europa und Nordamerika.',
+      note:'Nur offizielle Partnerlinks · Preise und Verfügbarkeit auf der jeweiligen Partnerseite prüfen · Dieser Abschnitt enthält Affiliate-Links.',
+      cards:[
+        {tag:'Übernachtung · Seoul',title:'Jahreswechsel in Seoul',desc:'Seouls Hotels für die letzten Nächte des Jahres vergleichen – Myeongdong, Dongdaemun, Gangnam – auf Trip.com in Euro.',cta:'Buchen',href:'https://de.trip.com/hotels/seoul-hotels-list-274/?checkin=2026-12-30&checkout=2027-01-02&adult=1&crn=1&locale=de-DE&curr=EUR&Allianceid=11735382&SID=338476755&trip_sub3=D22236272',img:'assets/hotel-myeongdong.jpg',alt:'Hotelzimmer in Seoul mit Blick auf die Stadt bei Nacht'},
+        {tag:'K-Beauty-Geschenk',title:'Anua PDRN Capsule 100 Serum',desc:'Koreas Weihnachtsbestseller – PDRN, Hyaluronsäure und Kollagen in smarten Kapseln. Versand über Amazon US.',cta:'Kaufen',href:'https://www.amazon.com/dp/B0DLB58CWR?tag=maisonseoulbe-20',img:'assets/kbeauty-2.jpg',alt:'Anua PDRN Hyaluronic Capsule 100 Serum Flasche'},
+        {tag:'Tour · Winterlicht',title:'Seoul Aktivitäten & Touren',desc:'N Seoul Tower, Lichter am Han und Winterillumination – Seouls Highlights auf Klook vergleichen.',cta:'Buchen',href:'https://klook.tpo.lu/xvTw9IAZ',img:'assets/tour-night.jpg',alt:'Seouls Skyline und der N Seoul Tower bei Nacht'},
+        {tag:'eSIM · Korea',title:'Korea eSIM – Datentarife',desc:'Vom ersten Moment an online – ein QR-Code und Schluss mit der Wi-Fi-Schlange am Flughafen. Saily Korea-Tarife.',cta:'Kaufen',href:'https://saily.tpo.lu/1rpqyJjr',img:'assets/esim-kr.svg',alt:'Illustration eines Korea-eSIM-Datentarifs'},
+      ]
+    },
+    ja: {
+      market:'ja', banner:'assets/holiday/holiday-ja.jpg',
+      eyebrow:'ホリデーエディット · 2026–2027',
+      title:'クリスマス＆年末、ソウルで過ごす冬',
+      lead:'年の瀬のソウルへ。年末のホテル、冬のソウルツアー、Olive YoungのK-ビューティギフト、韓国eSIMを、日本からの冬の渡韓に合わせて4つ厳選しました。',
+      note:'公式パートナーリンクのみ・価格と在庫は各パートナーサイトでご確認ください・本コーナーにはアフィリエイト広告が含まれます。',
+      cards:[
+        {tag:'ステイ · ソウル',title:'年末のソウルに泊まる',desc:'大晦日前後のソウルホテルを明洞・東大門・江南エリアで比較。Trip.comで円建ての料金を確認。',cta:'予約する',href:'https://jp.trip.com/hotels/seoul-hotels-list-274/?checkin=2026-12-30&checkout=2027-01-02&adult=1&crn=1&locale=ja-JP&curr=JPY&Allianceid=11735382&SID=338476755&trip_sub3=D22236272',img:'assets/hotel-myeongdong.jpg',alt:'夜景の見えるソウルのホテルルーム'},
+        {tag:'K-ビューティ ギフト',title:'アヌア PDRN ヒアルロン酸カプセル100 セラム',desc:'2026 オリーブヤングアワード受賞の定番セラム。Olive Young Global（コード HANDLERONE86）で。',cta:'購入する',href:'https://global.oliveyoung.com/if/rd?su=VXQMO8VE',img:'assets/kbeauty-2.jpg',alt:'アヌア PDRN ヒアルロン酸カプセル100 セラムのボトル'},
+        {tag:'ツアー · イルミネーション',title:'ソウル 人気アクティビティ＆ツアー',desc:'Nソウルタワーに漢江の夜景、冬のイルミネーションまで。Klookでまとめて比較。',cta:'予約する',href:'https://klook.tpo.lu/xvTw9IAZ',img:'assets/tour-night.jpg',alt:'夜に光るソウルの街とNソウルタワー'},
+        {tag:'eSIM · 韓国',title:'韓国 eSIM データプラン',desc:'着陸したらすぐつながる。QRを読み込むだけ、空港のWi-Fi待ちなし。Sailyの韓国プラン。',cta:'購入する',href:'https://saily.tpo.lu/1rpqyJjr',img:'assets/esim-kr.svg',alt:'韓国eSIMデータプランのイラスト'},
+      ]
+    },
+    'zh-TW': {
+      market:'zh-TW', banner:'assets/holiday/holiday-tw.jpg',
+      eyebrow:'聖誕 · 年末精選 · 2026–2027',
+      title:'聖誕與年末，飛一趟首爾',
+      lead:'年末從台北飛首爾。跨年住宿、冬季首爾行程、Olive Young 的 K-Beauty 禮物與韓國 eSIM，為台灣旅客精選 4 樣。',
+      note:'僅收錄官方合作連結・價格與庫存請以各合作網站為準・本專區含聯盟行銷連結。',
+      cards:[
+        {tag:'住宿 · 首爾',title:'年末首爾住宿',desc:'比較跨年前後的明洞、東大門、江南飯店，Trip.com 以新台幣計價。',cta:'立即預訂',href:'https://tw.trip.com/hotels/seoul-hotels-list-274/?checkin=2026-12-30&checkout=2027-01-02&adult=1&crn=1&locale=zh-TW&curr=TWD&Allianceid=11735382&SID=338476755&trip_sub3=D22236272',img:'assets/hotel-myeongdong.jpg',alt:'夜晚可眺望首爾市景的飯店客房'},
+        {tag:'K-Beauty 禮物',title:'Anua PDRN 玻尿酸膠囊100精華',desc:'2026 Olive Young 大賞得主的經典精華，透過 Olive Young Global（優惠碼 HANDLERONE86）選購。',cta:'立即購買',href:'https://global.oliveyoung.com/if/rd?su=VXQMO8VE',img:'assets/kbeauty-2.jpg',alt:'Anua PDRN 玻尿酸膠囊100精華瓶身'},
+        {tag:'行程 · 冬季燈海',title:'首爾人氣活動＆行程',desc:'從 N首爾塔、漢江夜景到冬季燈飾，在 Klook 一次比較首爾最好玩的體驗。',cta:'立即預訂',href:'https://klook.tpo.lu/xvTw9IAZ',img:'assets/tour-night.jpg',alt:'夜晚發光的首爾夜色與 N首爾塔'},
+        {tag:'eSIM · 韓國',title:'韓國 eSIM 上網方案',desc:'落地立刻上網。掃一下 QR 碼，不用再等機場 Wi-Fi。Airalo 韓國方案。',cta:'立即購買',href:'https://tp.media/r?campaign_id=541&marker=823165&p=8310&sub_id=tw-ski-xmas-esim-kr&trs=618114&u=https%3A%2F%2Fairalo.com%2Fzh-TW%2Fsouth-korea-esim',img:'assets/esim-kr.svg',alt:'韓國 eSIM 上網方案示意圖'},
+      ]
+    },
+    ko: {
+      market:'ko', banner:'assets/holiday/holiday-ko.jpg',
+      eyebrow:'크리스마스 · 연말 시즌 픽',
+      title:'크리스마스 · 연말, 국내에서 즐기는 겨울',
+      lead:'연말과 겨울을 국내에서 알차게 — 서울·부산 호캉스에 네이버 브랜드 커넥트에서 고른 국내 배송 최저가 K-뷰티 선물까지, 4가지를 골랐습니다.',
+      note:'네이버 브랜드 커넥트 할인율은 2026-12-24 기준이며 가격·혜택은 상품 페이지에서 확인하세요. 트립닷컴 요금은 날짜·검색 시점에 따라 달라집니다. 이 코너에는 제휴 광고가 포함됩니다.',
+      cards:[
+        {tag:'숙소 · 서울',title:'서울 연말 호캉스',desc:'연말·연휴 서울 호텔을 명동·동대문·강남에서 비교. 트립닷컴 한국어·원화(KRW)로 확인하세요.',cta:'지금 예약',href:'https://kr.trip.com/hotels/seoul-hotels-list-274/?checkin=2026-12-30&checkout=2027-01-02&adult=1&crn=1&locale=ko-KR&curr=KRW&Allianceid=11735382&SID=338476755&trip_sub3=D22236272',img:'assets/hotel-myeongdong.jpg',alt:'밤 풍경이 보이는 서울 호텔 객실'},
+        {tag:'숙소 · 부산',title:'부산 겨울 바다 여행',desc:'해운대·광안리 겨울 바다와 온천, 연말 일정으로 부산 호텔을 트립닷컴에서 비교하세요.',cta:'지금 예약',href:'https://kr.trip.com/hotels/busan-hotels-list-253/?checkin=2026-12-30&checkout=2027-01-02&adult=2&crn=1&locale=ko-KR&curr=KRW&Allianceid=11735382&SID=338476755&trip_sub3=D22236272',img:'assets/busan-sky.jpg',alt:'부산 해운대와 광안리의 밤 풍경'},
+        {tag:'K-뷰티 선물 · 네이버',off:'−59%',title:'닥터지 더모이스처 배리어.D 인텐스 크림 100mL×2',desc:'네이버 브랜드 커넥트 국내 최저가 픽. 촉촉한 장벽 크림 듀오 · 리뷰 13,726.',cta:'네이버에서 보기',href:'https://m.brand.naver.com/dr-g/products/10107100203?NaPm=ct%3Dmy16vje3%7Cci%3Daffiliate%7Ctr%3Daff%7Ctrx%3D1031345481793472%7Chk%3Dd76626b51cf233415bba9d093bcbfe507a0dc69c&originChannelInfo=ac%3DUNKNOWN%7Cctid%3D%7Ccid%3D',img:'lucky/img/drg-barrier.jpg',alt:'닥터지 더모이스처 배리어.D 인텐스 크림'},
+        {tag:'K-뷰티 선물 · 네이버',off:'−56%',title:'아누아 PDRN 히알루론산 캡슐 세럼 30mL×2',desc:'네이버 브랜드 커넥트 국내 최저가 픽. 1+1 PDRN 캡슐 세럼 · 리뷰 2,162.',cta:'네이버에서 보기',href:'https://m.brand.naver.com/anua/products/12286413318?NaPm=ct%3Dmy16v80v%7Cci%3Daffiliate%7Ctr%3Daff%7Ctrx%3D1014480195278208%7Chk%3D8cd4732578a37c93a1e8fd0c60211fd211aa4af7&originChannelInfo=ac%3DUNKNOWN%7Cctid%3D%7Ccid%3D',img:'lucky/img/anua-30.jpg',alt:'아누아 PDRN 히알루론산 캡슐 세럼'},
+      ]
+    },
   };
 
   /* ---------------- helpers ---------------- */
@@ -2259,6 +2443,12 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
   var kbGrid = document.getElementById('kbGrid');
   var kbTabs = document.getElementById('kbTabs');
   var essGrid = document.getElementById('essGrid');
+  var holidayGrid = document.getElementById('holidayGrid');
+  var holidayBanner = document.getElementById('holidayBanner');
+  var holidayEyebrow = document.getElementById('holidayEyebrow');
+  var holidayTitle = document.getElementById('holidayTitle');
+  var holidayLead = document.getElementById('holidayLead');
+  var holidayNote = document.getElementById('holidayNote');
   var gearGrid = document.getElementById('gearGrid');
   var bannerBox = document.getElementById('bannerBox');
   var heroEl = $('.hero');
@@ -2391,6 +2581,35 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
     ['mediheal','MEDIHEAL'], ['celimax','celimax'], ['dralthea','Dr. Althea'], ['medicube','medicube'], ['vt','VT']
   ];
 
+  /* Holiday Event Corner — per-market seasonal picks (direct affiliate links, new window) */
+  function renderHoliday(){
+    var sec = document.getElementById('holiday-event');
+    if (!sec || !holidayGrid) return;
+    var h = T_HOLIDAY[state.lang] || T_HOLIDAY.en;
+    sec.setAttribute('data-market', h.market);
+    if (holidayBanner){ holidayBanner.src = h.banner; holidayBanner.alt = ''; }
+    if (holidayEyebrow) holidayEyebrow.textContent = h.eyebrow;
+    if (holidayTitle) holidayTitle.textContent = h.title;
+    if (holidayLead) holidayLead.textContent = h.lead;
+    if (holidayNote) holidayNote.textContent = h.note;
+    holidayGrid.innerHTML = h.cards.map(function(c, i){
+      var n = (i + 1 < 10 ? '0' : '') + (i + 1);
+      return '<li class="holiday-item"><a class="holiday-card" href="' + esc(c.href) + '" target="_blank" rel="sponsored noopener noreferrer" data-holiday-card="' + esc(c.tag) + '" aria-label="' + esc(c.title + ' — ' + c.cta) + '">' +
+        '<div class="holiday-card-media">' +
+          '<span class="holiday-card-num" aria-hidden="true">' + n + '</span>' +
+          (c.off ? '<span class="holiday-card-off" aria-hidden="true">' + esc(c.off) + '</span>' : '') +
+          '<img src="' + esc(c.img) + '" alt="' + esc(c.alt || c.title) + '" loading="lazy" decoding="async">' +
+        '</div>' +
+        '<div class="holiday-card-body">' +
+          '<span class="holiday-card-tag">' + esc(c.tag) + '</span>' +
+          '<h3 class="holiday-card-title">' + esc(c.title) + '</h3>' +
+          '<p class="holiday-card-desc">' + esc(c.desc) + '</p>' +
+          '<span class="holiday-card-cta">' + esc(c.cta) + ' <span class="btn-arrow" aria-hidden="true">→</span></span>' +
+        '</div>' +
+      '</a></li>';
+    }).join('');
+  }
+
   function renderHome(){
     var tr = t();
     var order = ['esim','tours','flights','kbeauty'];
@@ -2413,6 +2632,7 @@ h1,h2,h3,p,.hero-tagline,.hero-desc,.mission-text,.section-heading,.card-name,.c
     renderPasses();
     renderKbeauty();
     renderGear();
+    renderHoliday();
     updateAllSliders();
   }
 
