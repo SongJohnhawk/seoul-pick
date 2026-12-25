@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "site": "SEOUL PICK",
+    "timezone": "Asia/Seoul",
+    "snapshotAt": "23:00 KST",
+    "languages": [
+      "en",
+      "ja",
+      "ko",
+      "zh-TW",
+      "fr",
+      "de"
+    ],
+    "counterKeys": {
+      "en": "main-en",
+      "ja": "main-ja",
+      "ko": "main-ko",
+      "zh-TW": "main-zh-tw",
+      "fr": "main-fr",
+      "de": "main-de"
+    },
+    "note": "Daily cumulative visitor-count snapshot. totals = cumulative counter value at 23:00 KST. deltas = increase vs. the previous recorded day (null for the first record). No estimated or back-filled numbers."
+  },
+  "records": [
+    {
+      "date": "2026-12-25",
+      "capturedAt": "2026-12-25T15:55:53+09:00",
+      "totals": {
+        "en": 6,
+        "ja": 2,
+        "ko": 2,
+        "zh-TW": 1,
+        "fr": 1,
+        "de": 1
+      },
+      "deltas": null
+    }
+  ]
+}
