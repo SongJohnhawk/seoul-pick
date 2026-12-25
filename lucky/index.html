@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light" />
+  <meta name="theme-color" content="#F8F4EC" />
+  <title>오행 행운 픽 · SEOUL PICK</title>
+  <meta name="description" content="오행 로또에서 부족한 오행(목·화·토·금·수)에 맞춰 고른 이번 시즌 네이버 브랜드 커넥트 행운 아이템." />
+  <link rel="canonical" href="https://songjohnhawk.github.io/seoul-pick/lucky/" />
+  <style>
+    :root {
+      --paper: #F8F4EC;
+      --paper-deep: #EFEAE0;
+      --card: #FFFFFF;
+      --card-soft: #F7F6F0;
+      --ink: #1F1E1C;
+      --ink-muted: #6F6A63;
+      --ink-subtle: #8F8981;
+      --vermilion: #C84630;
+      --vermilion-soft: #FBF1EE;
+      --gold: #B8924A;
+      --gold-deep: #8B6B2A;
+      --gold-soft: #FAF6ED;
+      --gold-border: #DFC99B;
+      --border: #E7E2DA;
+      --border-field: #E5DFD7;
+      --pill-active: #45413F;
+      --footer: #3A3735;
+      --radius-card: 24px;
+      --radius-pill: 999px;
+      --font-sans: 'Pretendard', 'Noto Sans KR', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+      --shadow-card: 0 8px 24px rgba(31, 30, 28, 0.05);
+      --shadow-soft: 0 4px 12px rgba(31, 30, 28, 0.04);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      font-family: var(--font-sans);
+      background-color: var(--paper-deep);
+      color: var(--ink);
+      -webkit-font-smoothing: antialiased;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      display: flex;
+      justify-content: center;
+      min-height: 100vh;
+      background-color: var(--paper-deep);
+    }
+
+    .app-shell {
+      width: 100%;
+      max-width: 390px;
+      min-height: 100vh;
+      margin: 0 auto;
+      background-color: var(--paper);
+      box-shadow: 0 0 40px rgba(31, 30, 28, 0.08);
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    /* Top bar */
+    .top-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: calc(14px + env(safe-area-inset-top, 0px)) 16px 12px;
+      background-color: var(--paper);
+      border-bottom: 1px solid rgba(231, 226, 218, 0.7);
+    }
+
+    .brand-lockup {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      min-width: 0;
+    }
+
+    .seal {
+      width: 32px;
+      height: 32px;
+      border-radius: 9px;
+      background-color: var(--vermilion);
+      color: #FFF6F1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+      font-weight: 900;
+      flex-shrink: 0;
+      box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, 0.22);
+    }
+
+    .kicker {
+      font-size: 9.5px;
+      font-weight: 800;
+      letter-spacing: 1.1px;
+      color: var(--gold);
+      line-height: 1.2;
+    }
+
+    .brand-title {
+      font-size: 16.5px;
+      font-weight: 900;
+      letter-spacing: -0.4px;
+      color: var(--ink);
+      line-height: 1.25;
+    }
+
+    .home-link {
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      min-height: 36px;
+      padding: 0 10px;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--border-field);
+      background-color: var(--card);
+      color: var(--ink-muted);
+      font-size: 11px;
+      font-weight: 800;
+      text-decoration: none;
+      letter-spacing: -0.2px;
+      white-space: nowrap;
+    }
+
+    /* Season bar */
+    .season-bar {
+      padding: 10px 16px 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .season-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 6px 11px;
+      border-radius: var(--radius-pill);
+      background-color: var(--vermilion-soft);
+      border: 1px solid rgba(200, 70, 48, 0.2);
+      color: var(--vermilion);
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: -0.2px;
+      line-height: 1.3;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .season-badge::before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background-color: var(--vermilion);
+      flex-shrink: 0;
+    }
+
+    /* Element tabs */
+    .el-tabs {
+      margin: 12px 16px 0;
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 4px;
+      padding: 4px;
+      background-color: var(--card-soft);
+      border: 1px solid var(--border-field);
+      border-radius: 16px;
+    }
+
+    .el-tab {
+      min-height: 48px;
+      border: none;
+      background: transparent;
+      border-radius: 12px;
+      font-family: var(--font-sans);
+      color: var(--ink-muted);
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0;
+      line-height: 1.15;
+      transition: background-color 0.16s ease, color 0.16s ease, box-shadow 0.16s ease;
+    }
+
+    .el-tab-han {
+      font-size: 14.5px;
+      font-weight: 900;
+      letter-spacing: -0.2px;
+    }
+
+    .el-tab-hanja {
+      font-size: 9.5px;
+      font-weight: 700;
+      opacity: 0.6;
+    }
+
+    .el-tab[aria-selected="true"] {
+      background-color: var(--pill-active);
+      color: #FFFFFF;
+      box-shadow: inset 0 -3px 0 var(--el, var(--gold)), 0 2px 6px rgba(31, 30, 28, 0.14);
+    }
+
+    .el-tab[aria-selected="true"] .el-tab-hanja {
+      opacity: 0.82;
+    }
+
+    /* Main */
+    .main-flow {
+      padding: 14px 16px 26px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      flex: 1;
+    }
+
+    .state-box {
+      background-color: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 26px 18px;
+      text-align: center;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      line-height: 1.6;
+    }
+
+    .state-box.error {
+      color: var(--vermilion);
+    }
+
+    .el-panel {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      animation: settleIn 0.35s ease-out both;
+    }
+
+    .el-panel[hidden] {
+      display: none;
+    }
+
+    @keyframes settleIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Hero card */
+    .hero-card {
+      background: linear-gradient(180deg, #FFFDF8 0%, var(--gold-soft) 100%);
+      border: 1.5px solid var(--gold-border);
+      border-radius: var(--radius-card);
+      padding: 18px 16px 16px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .hero-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .el-chip {
+      display: inline-flex;
+      align-items: center;
+      padding: 5px 11px;
+      border-radius: var(--radius-pill);
+      background-color: var(--el-soft, var(--gold-soft));
+      border: 1px solid var(--el-border, var(--gold-border));
+      color: var(--el, var(--gold));
+      font-size: 12px;
+      font-weight: 900;
+      letter-spacing: -0.2px;
+      white-space: nowrap;
+    }
+
+    .hero-season {
+      display: inline-flex;
+      align-items: center;
+      padding: 5px 9px;
+      border-radius: var(--radius-pill);
+      background-color: #FFFFFF;
+      border: 1px solid var(--gold-border);
+      color: var(--gold);
+      font-size: 10.5px;
+      font-weight: 800;
+      letter-spacing: -0.2px;
+      white-space: nowrap;
+    }
+
+    .hero-title {
+      font-size: 19px;
+      font-weight: 900;
+      line-height: 1.32;
+      letter-spacing: -0.5px;
+      color: var(--ink);
+      margin-bottom: 6px;
+      word-break: keep-all;
+    }
+
+    .hero-summary {
+      font-size: 13px;
+      font-weight: 500;
+      line-height: 1.55;
+      letter-spacing: -0.2px;
+      color: var(--ink-muted);
+      margin-bottom: 14px;
+      word-break: keep-all;
+    }
+
+    /* Product card */
+    .pick-card {
+      background-color: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 12px;
+      display: flex;
+      gap: 12px;
+      align-items: stretch;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .pick-card.primary {
+      border-color: var(--el-border, var(--border));
+      margin-bottom: 10px;
+    }
+
+    .pick-media {
+      width: 108px;
+      flex-shrink: 0;
+      border-radius: 12px;
+      overflow: hidden;
+      background-color: #F4F1EA;
+      border: 1px solid var(--border);
+      aspect-ratio: 3 / 4;
+    }
+
+    .pick-media img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .pick-body {
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 4px;
+      flex: 1;
+    }
+
+    .pick-brand {
+      font-size: 10.5px;
+      font-weight: 800;
+      color: var(--el, var(--gold));
+      letter-spacing: -0.1px;
+    }
+
+    .pick-name {
+      font-size: 13.5px;
+      font-weight: 800;
+      color: var(--ink);
+      line-height: 1.4;
+      letter-spacing: -0.3px;
+      word-break: keep-all;
+    }
+
+    .pick-price-row {
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-top: 2px;
+    }
+
+    .pick-discount {
+      font-size: 12.5px;
+      font-weight: 900;
+      color: var(--vermilion);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .pick-price {
+      font-size: 18px;
+      font-weight: 900;
+      color: var(--ink);
+      letter-spacing: -0.3px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .pick-reviews {
+      font-size: 10.5px;
+      font-weight: 600;
+      color: var(--ink-subtle);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .pick-reason {
+      font-size: 12.5px;
+      font-weight: 600;
+      line-height: 1.5;
+      letter-spacing: -0.2px;
+      color: var(--ink);
+      background-color: rgba(255, 255, 255, 0.72);
+      border: 1px dashed var(--gold-border);
+      border-radius: 12px;
+      padding: 9px 11px;
+      margin-bottom: 12px;
+      word-break: keep-all;
+    }
+
+    /* Buy button */
+    .btn-buy {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      width: 100%;
+      min-height: 54px;
+      padding: 0 14px;
+      border-radius: 16px;
+      background: linear-gradient(180deg, #9A7733 0%, #8B6B2A 100%);
+      border: 1.5px solid #7E6025;
+      color: #FFFFFF;
+      font-family: var(--font-sans);
+      font-size: 16px;
+      font-weight: 900;
+      letter-spacing: -0.3px;
+      text-decoration: none;
+      box-shadow: 0 8px 18px rgba(139, 107, 42, 0.28);
+      transition: transform 0.12s ease, filter 0.15s ease;
+    }
+
+    .btn-buy:active {
+      transform: scale(0.985);
+    }
+
+    .btn-buy:hover {
+      filter: brightness(1.06);
+    }
+
+    .btn-note {
+      margin-top: 8px;
+      font-size: 10.5px;
+      line-height: 1.45;
+      letter-spacing: -0.1px;
+      color: var(--ink-subtle);
+      text-align: center;
+      word-break: keep-all;
+    }
+
+    /* Sub recommendations */
+    .sub-section {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .sub-title {
+      font-size: 12px;
+      font-weight: 900;
+      color: var(--ink-muted);
+      letter-spacing: -0.2px;
+      margin: 0 2px 8px;
+    }
+
+    .pick-card.sub {
+      padding: 10px;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .pick-card.sub .pick-media {
+      width: 76px;
+      border-radius: 10px;
+    }
+
+    .pick-card.sub .pick-name {
+      font-size: 12.5px;
+    }
+
+    .pick-card.sub .pick-price {
+      font-size: 15px;
+    }
+
+    .pick-card.sub .pick-price-row {
+      margin-top: 0;
+    }
+
+    .pick-reason.sm {
+      font-size: 11.5px;
+      font-weight: 500;
+      color: var(--ink-muted);
+      background: transparent;
+      border: none;
+      padding: 0;
+      margin: 3px 0 0;
+      border-radius: 0;
+    }
+
+    .btn-sub {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      align-self: flex-start;
+      min-height: 40px;
+      margin-top: 7px;
+      padding: 0 12px;
+      border-radius: 12px;
+      border: 1.5px solid var(--gold);
+      background-color: #FFFFFF;
+      color: #6E531F;
+      font-size: 12.5px;
+      font-weight: 800;
+      letter-spacing: -0.2px;
+      text-decoration: none;
+    }
+
+    .btn-sub:active {
+      transform: scale(0.98);
+    }
+
+    /* Footer */
+    .footer {
+      margin-top: auto;
+      background-color: var(--footer);
+      color: #B9B3AB;
+      padding: 20px 18px calc(24px + env(safe-area-inset-bottom, 0px));
+      font-size: 11.5px;
+      line-height: 1.6;
+      letter-spacing: -0.2px;
+    }
+
+    .footer .disclosure {
+      color: #D8D2C9;
+      font-weight: 600;
+      margin-bottom: 10px;
+      word-break: keep-all;
+    }
+
+    .footer .footer-note {
+      color: #9A948C;
+      font-size: 11px;
+      margin-bottom: 10px;
+      word-break: keep-all;
+    }
+
+    .footer-link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      color: #E8C98A;
+      font-weight: 800;
+      font-size: 12px;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .el-tab:focus-visible,
+    .home-link:focus-visible,
+    .btn-buy:focus-visible,
+    .btn-sub:focus-visible,
+    .footer-link:focus-visible {
+      outline: 2px solid var(--ink);
+      outline-offset: 2px;
+    }
+
+    @media (min-width: 430px) {
+      body { padding: 20px 0; }
+      .app-shell {
+        min-height: calc(100vh - 40px);
+        border: 1px solid rgba(0, 0, 0, 0.08);
+        border-radius: 28px;
+        box-shadow: 0 18px 48px rgba(0, 0, 0, 0.12);
+      }
+      .top-bar { border-radius: 27px 27px 0 0; }
+      .footer { border-radius: 0 0 27px 27px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .el-panel { animation: none; }
+      .el-tab, .btn-buy, .btn-sub { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="top-bar">
+      <div class="brand-lockup">
+        <span class="seal" aria-hidden="true">運</span>
+        <div>
+          <p class="kicker">SEOUL PICK</p>
+          <h1 class="brand-title">오행 행운 픽</h1>
+        </div>
+      </div>
+      <a class="home-link" href="../" aria-label="SEOUL PICK 메인으로">SEOUL PICK ↗</a>
+    </header>
+
+    <div class="season-bar">
+      <span class="season-badge" id="season-badge">시즌 정보를 불러오는 중…</span>
+    </div>
+
+    <nav class="el-tabs" id="el-tabs" role="tablist" aria-label="오행 선택">
+      <button type="button" class="el-tab" role="tab" data-el="wood" aria-selected="false" style="--el: #5A8F69">
+        <span class="el-tab-han">목</span><span class="el-tab-hanja">木</span>
+      </button>
+      <button type="button" class="el-tab" role="tab" data-el="fire" aria-selected="false" style="--el: #C84630">
+        <span class="el-tab-han">화</span><span class="el-tab-hanja">火</span>
+      </button>
+      <button type="button" class="el-tab" role="tab" data-el="earth" aria-selected="false" style="--el: #B08636">
+        <span class="el-tab-han">토</span><span class="el-tab-hanja">土</span>
+      </button>
+      <button type="button" class="el-tab" role="tab" data-el="metal" aria-selected="false" style="--el: #7C7A74">
+        <span class="el-tab-han">금</span><span class="el-tab-hanja">金</span>
+      </button>
+      <button type="button" class="el-tab" role="tab" data-el="water" aria-selected="false" style="--el: #4C84B5">
+        <span class="el-tab-han">수</span><span class="el-tab-hanja">水</span>
+      </button>
+    </nav>
+
+    <main class="main-flow" id="lucky-root" aria-live="polite">
+      <div class="state-box" id="loading-msg">이번 시즌 행운 아이템을 불러오는 중이에요…</div>
+    </main>
+
+    <footer class="footer">
+      <p class="disclosure" id="disclosure">이 페이지는 네이버 브랜드 커넥트 제휴 링크를 포함하며, 구매 시 일정 수수료를 제공받을 수 있습니다.</p>
+      <p class="footer-note">오행 로또에서 부족한 오행을 확인하고 이 페이지로 이동했습니다. 가격·할인율·구성은 네이버 공식 상품 페이지 기준이며 시점에 따라 달라질 수 있어요.</p>
+      <a class="footer-link" href="../">← SEOUL PICK 메인으로 돌아가기</a>
+    </footer>
+  </div>
+
+  <script>
+  (function () {
+    'use strict';
+
+    var ORDER = ['wood', 'fire', 'earth', 'metal', 'water'];
+    var root = document.getElementById('lucky-root');
+    var seasonEl = document.getElementById('season-badge');
+    var disclosureEl = document.getElementById('disclosure');
+    var tabs = Array.prototype.slice.call(document.querySelectorAll('.el-tab'));
+
+    var data = null;
+
+    function readElFromUrl() {
+      var params = new URLSearchParams(window.location.search);
+      var el = (params.get('el') || '').toLowerCase();
+      if (ORDER.indexOf(el) !== -1) return el;
+      var h = (window.location.hash || '').replace('#', '').toLowerCase();
+      if (ORDER.indexOf(h) !== -1) return h;
+      return 'wood';
+    }
+
+    var current = readElFromUrl();
+
+    function esc(s) {
+      return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+        return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+      });
+    }
+
+    function won(n) {
+      var num = Number(n);
+      return (isFinite(num) ? num.toLocaleString('ko-KR') : String(n)) + '원';
+    }
+
+    function subCard(p) {
+      return '<article class="pick-card sub" data-item="' + esc(p.id) + '">' +
+        '<div class="pick-media"><img src="' + esc(p.image) + '" alt="' + esc(p.name) + '" width="420" height="560" loading="lazy"></div>' +
+        '<div class="pick-body">' +
+          '<span class="pick-brand">' + esc(p.brand) + '</span>' +
+          '<h3 class="pick-name">' + esc(p.name) + '</h3>' +
+          '<div class="pick-price-row"><span class="pick-discount">' + esc(p.discount) + '</span><strong class="pick-price">' + won(p.price) + '</strong></div>' +
+          '<span class="pick-reviews">' + esc(p.reviews) + '</span>' +
+          '<p class="pick-reason sm">' + esc(p.reason) + '</p>' +
+          '<a class="btn-sub" href="' + esc(p.direct_url) + '" target="_blank" rel="noopener noreferrer">네이버에서 보기 ↗</a>' +
+        '</div>' +
+      '</article>';
+    }
+
+    function panelHtml(key, e, season) {
+      var p = e.primary;
+      var subs = '';
+      if (e.sub_items && e.sub_items.length) {
+        subs = '<div class="sub-section">' +
+          '<h3 class="sub-title">함께 보면 좋은 보조 추천</h3>' +
+          e.sub_items.map(subCard).join('') +
+        '</div>';
+      }
+      return '<section class="el-panel" id="el-' + esc(key) + '" data-el="' + esc(key) + '" role="tabpanel" aria-label="' + esc(e.name) + ' 행운 픽"' +
+          (key === current ? '' : ' hidden') +
+          ' style="--el:' + esc(e.color) + '; --el-soft:' + esc(e.soft) + '; --el-border:' + esc(e.border) + '">' +
+        '<div class="hero-card">' +
+          '<div class="hero-head">' +
+            '<span class="el-chip">' + esc(e.name) + ' 기운</span>' +
+            '<span class="hero-season">' + esc(season) + ' 픽</span>' +
+          '</div>' +
+          '<h2 class="hero-title">' + esc(e.headline) + '</h2>' +
+          '<p class="hero-summary">' + esc(e.summary) + '</p>' +
+          '<article class="pick-card primary" data-item="' + esc(p.id) + '">' +
+            '<div class="pick-media"><img src="' + esc(p.image) + '" alt="' + esc(p.name) + '" width="420" height="560"></div>' +
+            '<div class="pick-body">' +
+              '<span class="pick-brand">' + esc(p.brand) + '</span>' +
+              '<h3 class="pick-name">' + esc(p.name) + '</h3>' +
+              '<div class="pick-price-row"><span class="pick-discount">' + esc(p.discount) + '</span><strong class="pick-price">' + won(p.price) + '</strong></div>' +
+              '<span class="pick-reviews">' + esc(p.reviews) + '</span>' +
+            '</div>' +
+          '</article>' +
+          '<p class="pick-reason">' + esc(p.reason) + '</p>' +
+          '<a class="btn-buy" href="' + esc(p.direct_url) + '" target="_blank" rel="noopener noreferrer">네이버에서 바로 구매하기 ↗</a>' +
+          '<p class="btn-note">네이버 공식 상품 페이지로 이동합니다 · 가격·할인은 시점에 따라 달라질 수 있어요</p>' +
+        '</div>' +
+        subs +
+      '</section>';
+    }
+
+    function syncTabs() {
+      tabs.forEach(function (btn) {
+        var on = btn.getAttribute('data-el') === current;
+        btn.setAttribute('aria-selected', on ? 'true' : 'false');
+        btn.setAttribute('tabindex', on ? '0' : '-1');
+      });
+    }
+
+    function select(key, updateUrl, scrollTop) {
+      if (ORDER.indexOf(key) === -1) return;
+      current = key;
+      var panels = document.querySelectorAll('.el-panel');
+      for (var i = 0; i < panels.length; i++) {
+        panels[i].hidden = panels[i].getAttribute('data-el') !== key;
+      }
+      syncTabs();
+      if (data && data.elements && data.elements[key]) {
+        document.title = data.elements[key].name + ' 행운 픽 · SEOUL PICK';
+      }
+      if (updateUrl) {
+        try {
+          var sp = new URLSearchParams(window.location.search);
+          sp.set('el', key);
+          var qs = sp.toString();
+          history.replaceState(null, '', window.location.pathname + (qs ? '?' + qs : ''));
+        } catch (err) {}
+      }
+      if (scrollTop) {
+        try { window.scrollTo({ top: 0, behavior: 'smooth' }); } catch (err2) { window.scrollTo(0, 0); }
+      }
+    }
+
+    function render() {
+      var els = data.elements || {};
+      if (data.season) {
+        seasonEl.textContent = data.season + ' · ' + data.updated_at + ' 업데이트';
+      }
+      if (data.affiliate_disclosure) {
+        disclosureEl.textContent = data.affiliate_disclosure;
+      }
+      var html = '';
+      ORDER.forEach(function (key) {
+        if (els[key]) html += panelHtml(key, els[key], data.season || '');
+      });
+      root.innerHTML = html;
+      syncTabs();
+      select(current, false, false);
+    }
+
+    tabs.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        select(btn.getAttribute('data-el'), true, true);
+      });
+      btn.addEventListener('keydown', function (ev) {
+        var idx = ORDER.indexOf(btn.getAttribute('data-el'));
+        var next = -1;
+        if (ev.key === 'ArrowRight') next = (idx + 1) % ORDER.length;
+        else if (ev.key === 'ArrowLeft') next = (idx - 1 + ORDER.length) % ORDER.length;
+        if (next !== -1) {
+          ev.preventDefault();
+          var target = tabs[next];
+          select(target.getAttribute('data-el'), true, false);
+          target.focus();
+        }
+      });
+    });
+
+    window.addEventListener('hashchange', function () {
+      var h = (window.location.hash || '').replace('#', '').toLowerCase();
+      if (ORDER.indexOf(h) !== -1) select(h, false, false);
+    });
+
+    fetch('data/lucky-items.json', { cache: 'no-cache' })
+      .then(function (res) {
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        return res.json();
+      })
+      .then(function (json) {
+        data = json;
+        current = readElFromUrl();
+        render();
+      })
+      .catch(function () {
+        root.innerHTML = '<div class="state-box error">이번 시즌 행운 아이템 정보를 불러오지 못했어요.<br>잠시 후 다시 열어 주세요.</div>';
+        seasonEl.textContent = '시즌 정보를 불러오지 못했어요';
+      });
+  })();
+  </script>
+</body>
+</html>
