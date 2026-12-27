@@ -30,6 +30,8 @@ SEOUL PICK（ソウルピック）は、日本から一番近い海外・韓国�
 - Official partner links:
   - default: https://global.oliveyoung.com/if/rd?su=VXQMO8VE
   - en: https://www.amazon.com/dp/B0DLB58CWR?tag=maisonseoulbe-20
+  - fr: https://www.amazon.com/dp/B0DLB58CWR?tag=maisonseoulbe-20
+  - de: https://www.amazon.com/dp/B0DLB58CWR?tag=maisonseoulbe-20
 - Listed site: Olive Young Global
 - Shipping (ja): 配送：韓国から60か国以上（米国50州・DCを除く）
 - Shipping (en): Ships to: U.S. via Amazon.com (ships from Amazon)
@@ -42,6 +44,8 @@ SEOUL PICK（ソウルピック）は、日本から一番近い海外・韓国�
 - Official partner links:
   - default: https://global.oliveyoung.com/if/rd?su=H8E1O0PB
   - en: https://www.amazon.com/dp/B0GL8SKDBN?tag=maisonseoulbe-20
+  - fr: https://www.amazon.com/dp/B0GL8SKDBN?tag=maisonseoulbe-20
+  - de: https://www.amazon.com/dp/B0GL8SKDBN?tag=maisonseoulbe-20
 - Listed site: Olive Young Global
 - Shipping (ja): 配送：韓国から60か国以上（米国50州・DCを除く）
 - Shipping (en): Ships to: U.S. via Amazon.com (ships from Amazon)
@@ -54,6 +58,8 @@ SEOUL PICK（ソウルピック）は、日本から一番近い海外・韓国�
 - Official partner links:
   - default: https://global.oliveyoung.com/if/rd?su=KU8DX6TA
   - en: https://www.amazon.com/dp/B0GDQWJ658?tag=maisonseoulbe-20
+  - fr: https://www.amazon.com/dp/B0GDQWJ658?tag=maisonseoulbe-20
+  - de: https://www.amazon.com/dp/B0GDQWJ658?tag=maisonseoulbe-20
 - Listed site: Olive Young Global
 - Shipping (ja): 配送：韓国から60か国以上（米国50州・DCを除く）
 - Shipping (en): Ships to: U.S. via Amazon.com (ships from Amazon)
@@ -66,6 +72,8 @@ SEOUL PICK（ソウルピック）は、日本から一番近い海外・韓国�
 - Official partner links:
   - default: https://global.oliveyoung.com/if/rd?su=QQ7KVGC2
   - en: https://www.amazon.com/dp/B0DJ1D917P?tag=maisonseoulbe-20
+  - fr: https://www.amazon.com/dp/B0DJ1D917P?tag=maisonseoulbe-20
+  - de: https://www.amazon.com/dp/B0DJ1D917P?tag=maisonseoulbe-20
 - Listed site: Olive Young Global
 - Shipping (ja): 配送：韓国から60か国以上（米国50州・DCを除く）
 - Shipping (en): Ships to: U.S. via Amazon.com (ships from Amazon)
@@ -78,6 +86,8 @@ SEOUL PICK（ソウルピック）は、日本から一番近い海外・韓国�
 - Official partner links:
   - default: https://global.oliveyoung.com/if/rd?su=8BLTZ5K2
   - en: https://www.amazon.com/dp/B0DK4Y2YP3?tag=maisonseoulbe-20
+  - fr: https://www.amazon.com/dp/B0DK4Y2YP3?tag=maisonseoulbe-20
+  - de: https://www.amazon.com/dp/B0DK4Y2YP3?tag=maisonseoulbe-20
 - Listed site: Olive Young Global
 - Shipping (ja): 配送：韓国から60か国以上（米国50州・DCを除く）
 - Shipping (en): Ships to: U.S. via Amazon.com (ships from Amazon)
@@ -90,6 +100,8 @@ SEOUL PICK（ソウルピック）は、日本から一番近い海外・韓国�
 - Official partner links:
   - default: https://global.oliveyoung.com/if/rd?su=S1KIJVJQ
   - en: https://www.amazon.com/dp/B0FMDRCHXV?tag=maisonseoulbe-20
+  - fr: https://www.amazon.com/dp/B0FMDRCHXV?tag=maisonseoulbe-20
+  - de: https://www.amazon.com/dp/B0FMDRCHXV?tag=maisonseoulbe-20
 - Listed site: Olive Young Global
 - Shipping (ja): 配送：韓国から60か国以上（米国50州・DCを除く）
 - Shipping (en): Ships to: U.S. via Amazon.com (ships from Amazon)
@@ -102,6 +114,8 @@ SEOUL PICK（ソウルピック）は、日本から一番近い海外・韓国�
 - Official partner links:
   - default: https://global.oliveyoung.com/if/rd?su=LN8VE2WY
   - en: https://www.amazon.com/dp/B0GCY2WFDV?tag=maisonseoulbe-20
+  - fr: https://www.amazon.com/dp/B0GCY2WFDV?tag=maisonseoulbe-20
+  - de: https://www.amazon.com/dp/B0GCY2WFDV?tag=maisonseoulbe-20
 - Listed site: Olive Young Global
 - Shipping (ja): 配送：韓国から60か国以上（米国50州・DCを除く）
 - Shipping (en): Ships to: U.S. via Amazon.com (ships from Amazon)
@@ -114,18 +128,26 @@ SEOUL PICK（ソウルピック）は、日本から一番近い海外・韓国�
 - Official partner links:
   - default: https://global.oliveyoung.com/if/rd?su=CW8984NL
   - en: https://www.amazon.com/dp/B0CRKPZ9PQ?tag=maisonseoulbe-20
+  - fr: https://www.amazon.com/dp/B0CRKPZ9PQ?tag=maisonseoulbe-20
+  - de: https://www.amazon.com/dp/B0CRKPZ9PQ?tag=maisonseoulbe-20
 - Listed site: Olive Young Global
 - Shipping (ja): 配送：韓国から60か国以上（米国50州・DCを除く）
 - Shipping (en): Ships to: U.S. via Amazon.com (ships from Amazon)
 
 ## ツアー＆パス — Klook
 
-### Seoul Tours & Activities（Seoul Tours & Activities）
+### Seoul Yeouido Han River Cruise（Seoul Yeouido Han River Cruise）
 - Category: ツアー＆パス — Klook
 - Offer / badge: Top picks
-- Why we picked it (ja): From N Seoul Tower to Han River night views and winter lights — compare Seoul’s best experiences in one place.
-- Why we picked it (en): From N Seoul Tower to Han River night views and winter lights — compare Seoul’s best experiences in one place.
-- Official partner link: https://klook.tpo.lu/xvTw9IAZ
+- Why we picked it (ja): See Seoul’s skyline and N Seoul Tower lights from the Han River — day, sunset, moonlight and fireworks cruises departing from Yeouido.
+- Why we picked it (en): See Seoul’s skyline and N Seoul Tower lights from the Han River — day, sunset, moonlight and fireworks cruises departing from Yeouido.
+- Official partner links:
+  - default: https://tp.media/r?campaign_id=137&marker=823165&p=4110&sub_id=seoulpick_en_tour_hanriver&trs=618114&u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F6874-eland-han-river-cruise-seoul%2F%3Fsub_id%3Dseoulpick_en_tour_hanriver
+  - en: https://tp.media/r?campaign_id=137&marker=823165&p=4110&sub_id=seoulpick_en_tour_hanriver&trs=618114&u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F6874-eland-han-river-cruise-seoul%2F%3Fsub_id%3Dseoulpick_en_tour_hanriver
+  - ja: https://tp.media/r?campaign_id=137&marker=823165&p=4110&sub_id=seoulpick_ja_tour_hanriver&trs=618114&u=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F6874-eland-han-river-cruise-seoul%2F%3Fsub_id%3Dseoulpick_ja_tour_hanriver
+  - zh-TW: https://tp.media/r?campaign_id=137&marker=823165&p=4110&sub_id=seoulpick_zh_tour_hanriver&trs=618114&u=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F6874-eland-han-river-cruise-seoul%2F%3Fsub_id%3Dseoulpick_zh_tour_hanriver
+  - fr: https://tp.media/r?campaign_id=137&marker=823165&p=4110&sub_id=seoulpick_fr_tour_hanriver&trs=618114&u=https%3A%2F%2Fwww.klook.com%2Ffr%2Factivity%2F6874-eland-han-river-cruise-seoul%2F%3Fsub_id%3Dseoulpick_fr_tour_hanriver
+  - de: https://tp.media/r?campaign_id=137&marker=823165&p=4110&sub_id=seoulpick_de_tour_hanriver&trs=618114&u=https%3A%2F%2Fwww.klook.com%2Fde%2Factivity%2F6874-eland-han-river-cruise-seoul%2F%3Fsub_id%3Dseoulpick_de_tour_hanriver
 - Listed site: Klook
 
 ### Busan Centum City Spa Land Ticket（Busan Centum City Spa Land Ticket）
@@ -133,7 +155,13 @@ SEOUL PICK（ソウルピック）は、日本から一番近い海外・韓国�
 - Offer / badge: 4-hour entry
 - Why we picked it (ja): Baths and jjimjilbang saunas at Centum City, right next to Haeundae — a four-hour entry ticket.
 - Why we picked it (en): Baths and jjimjilbang saunas at Centum City, right next to Haeundae — a four-hour entry ticket.
-- Official partner link: https://klook.tpo.lu/ZRlcTpqd
+- Official partner links:
+  - default: https://tp.media/r?campaign_id=137&marker=823165&p=4110&sub_id=seoulpick_en_tour_busan&trs=618114&u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F33180-spa-land-centum-city-ticket-busan%2F%3Fsub_id%3Dseoulpick_en_tour_busan
+  - en: https://tp.media/r?campaign_id=137&marker=823165&p=4110&sub_id=seoulpick_en_tour_busan&trs=618114&u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F33180-spa-land-centum-city-ticket-busan%2F%3Fsub_id%3Dseoulpick_en_tour_busan
+  - ja: https://tp.media/r?campaign_id=137&marker=823165&p=4110&sub_id=seoulpick_ja_tour_busan&trs=618114&u=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F33180-spa-land-centum-city-ticket-busan%2F%3Fsub_id%3Dseoulpick_ja_tour_busan
+  - zh-TW: https://tp.media/r?campaign_id=137&marker=823165&p=4110&sub_id=seoulpick_zh_tour_busan&trs=618114&u=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F33180-spa-land-centum-city-ticket-busan%2F%3Fsub_id%3Dseoulpick_zh_tour_busan
+  - fr: https://tp.media/r?campaign_id=137&marker=823165&p=4110&sub_id=seoulpick_fr_tour_busan&trs=618114&u=https%3A%2F%2Fwww.klook.com%2Ffr%2Factivity%2F33180-spa-land-centum-city-ticket-busan%2F%3Fsub_id%3Dseoulpick_fr_tour_busan
+  - de: https://tp.media/r?campaign_id=137&marker=823165&p=4110&sub_id=seoulpick_de_tour_busan&trs=618114&u=https%3A%2F%2Fwww.klook.com%2Fde%2Factivity%2F33180-spa-land-centum-city-ticket-busan%2F%3Fsub_id%3Dseoulpick_de_tour_busan
 - Listed site: Klook
 
 ### Jeonju Hanok Village Hanbok Rental（Jeonju Hanok Village Hanbok Rental）
@@ -142,8 +170,12 @@ SEOUL PICK（ソウルピック）は、日本から一番近い海外・韓国�
 - Why we picked it (ja): A two-hour hanbok rental with hair styling, right in the hanok alleys of Jeonju.
 - Why we picked it (en): A two-hour hanbok rental with hair styling, right in the hanok alleys of Jeonju.
 - Official partner links:
-  - default: https://klook.tpo.lu/G1lgm9TZ
-  - en: https://klook.tpo.lu/KJPTCIhw
+  - default: https://tp.media/r?campaign_id=137&marker=823165&p=4110&sub_id=seoulpick_en_tour_jeonju&trs=618114&u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F214819-hanbok-rental-with-hair-in-jeonju-hanok-village%2F%3Fsub_id%3Dseoulpick_en_tour_jeonju
+  - en: https://tp.media/r?campaign_id=137&marker=823165&p=4110&sub_id=seoulpick_en_tour_jeonju&trs=618114&u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F214819-hanbok-rental-with-hair-in-jeonju-hanok-village%2F%3Fsub_id%3Dseoulpick_en_tour_jeonju
+  - ja: https://tp.media/r?campaign_id=137&marker=823165&p=4110&sub_id=seoulpick_ja_tour_jeonju&trs=618114&u=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F214819-hanbok-rental-with-hair-in-jeonju-hanok-village%2F%3Fsub_id%3Dseoulpick_ja_tour_jeonju
+  - zh-TW: https://tp.media/r?campaign_id=137&marker=823165&p=4110&sub_id=seoulpick_zh_tour_jeonju&trs=618114&u=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F214819-hanbok-rental-with-hair-in-jeonju-hanok-village%2F%3Fsub_id%3Dseoulpick_zh_tour_jeonju
+  - fr: https://tp.media/r?campaign_id=137&marker=823165&p=4110&sub_id=seoulpick_fr_tour_jeonju&trs=618114&u=https%3A%2F%2Fwww.klook.com%2Ffr%2Factivity%2F214819-hanbok-rental-with-hair-in-jeonju-hanok-village%2F%3Fsub_id%3Dseoulpick_fr_tour_jeonju
+  - de: https://tp.media/r?campaign_id=137&marker=823165&p=4110&sub_id=seoulpick_de_tour_jeonju&trs=618114&u=https%3A%2F%2Fwww.klook.com%2Fde%2Factivity%2F214819-hanbok-rental-with-hair-in-jeonju-hanok-village%2F%3Fsub_id%3Dseoulpick_de_tour_jeonju
 - Listed site: Klook
 
 ### Elysian Gangchon Ski Day Tour from Seoul（Elysian Gangchon Ski Day Tour from Seoul）
@@ -151,7 +183,13 @@ SEOUL PICK（ソウルピック）は、日本から一番近い海外・韓国�
 - Offer / badge: Day tour
 - Why we picked it (ja): About an hour from Seoul. A day tour with gear for first-time skiers and snowboarders.
 - Why we picked it (en): About an hour from Seoul. A day tour with gear for first-time skiers and snowboarders.
-- Official partner link: https://klook.tpo.lu/2X45kwLt
+- Official partner links:
+  - default: https://tp.media/r?campaign_id=137&marker=823165&p=4110&sub_id=seoulpick_en_tour_ski&trs=618114&u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F118469-elysian-ski-snowboard-day-tour-from-seoul%2F%3Fsub_id%3Dseoulpick_en_tour_ski
+  - en: https://tp.media/r?campaign_id=137&marker=823165&p=4110&sub_id=seoulpick_en_tour_ski&trs=618114&u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F118469-elysian-ski-snowboard-day-tour-from-seoul%2F%3Fsub_id%3Dseoulpick_en_tour_ski
+  - ja: https://tp.media/r?campaign_id=137&marker=823165&p=4110&sub_id=seoulpick_ja_tour_ski&trs=618114&u=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F118469-elysian-ski-snowboard-day-tour-from-seoul%2F%3Fsub_id%3Dseoulpick_ja_tour_ski
+  - zh-TW: https://tp.media/r?campaign_id=137&marker=823165&p=4110&sub_id=seoulpick_zh_tour_ski&trs=618114&u=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F118469-elysian-ski-snowboard-day-tour-from-seoul%2F%3Fsub_id%3Dseoulpick_zh_tour_ski
+  - fr: https://tp.media/r?campaign_id=137&marker=823165&p=4110&sub_id=seoulpick_fr_tour_ski&trs=618114&u=https%3A%2F%2Fwww.klook.com%2Ffr%2Factivity%2F118469-elysian-ski-snowboard-day-tour-from-seoul%2F%3Fsub_id%3Dseoulpick_fr_tour_ski
+  - de: https://tp.media/r?campaign_id=137&marker=823165&p=4110&sub_id=seoulpick_de_tour_ski&trs=618114&u=https%3A%2F%2Fwww.klook.com%2Fde%2Factivity%2F118469-elysian-ski-snowboard-day-tour-from-seoul%2F%3Fsub_id%3Dseoulpick_de_tour_ski
 - Listed site: Klook
 
 ## 航空券＆ホテル — Trip.com
@@ -162,12 +200,12 @@ SEOUL PICK（ソウルピック）は、日本から一番近い海外・韓国�
 - Why we picked it (ja): Compare nonstop and one-stop fares at a glance, and spot the cheaper dates early.
 - Why we picked it (en): Compare nonstop and one-stop fares at a glance, and spot the cheaper dates early.
 - Official partner links:
-  - ja: https://jp.trip.com/flights/showfarefirst?dcity=tyo&acity=sel&ddate=2027-01-15&rdate=2027-01-18&triptype=rt&class=y&quantity=1&locale=ja-JP&curr=JPY&Allianceid=11735382&SID=338476755&trip_sub1=&trip_sub3=D22236272
-  - en: https://www.trip.com/flights/showfarefirst?dcity=sea&acity=sel&ddate=2027-01-15&rdate=2027-01-18&triptype=rt&class=y&quantity=1&locale=en-US&curr=USD&Allianceid=11735382&SID=338476755&trip_sub1=&trip_sub3=D22236272
-  - zh-TW: https://tw.trip.com/flights/showfarefirst?dcity=tpe&acity=sel&ddate=2027-01-15&rdate=2027-01-19&triptype=rt&locale=zh-TW&curr=TWD&Allianceid=11735382&SID=338476755&trip_sub3=D22236272
-  - fr: https://fr.trip.com/flights/showfarefirst?dcity=par&acity=sel&ddate=2027-01-15&rdate=2027-01-18&triptype=rt&class=y&quantity=1&locale=fr-FR&curr=EUR&Allianceid=11735382&SID=338476755&trip_sub1=&trip_sub3=D22236272
-  - de: https://de.trip.com/flights/showfarefirst?dcity=fra&acity=sel&ddate=2027-01-15&rdate=2027-01-18&triptype=rt&class=y&quantity=1&locale=de-DE&curr=EUR&Allianceid=11735382&SID=338476755&trip_sub1=&trip_sub3=D22236272
-  - ko: https://www.trip.com/flights/showfarefirst?dcity=sea&acity=sel&ddate=2027-01-15&rdate=2027-01-18&triptype=rt&class=y&quantity=1&locale=en-US&curr=USD&Allianceid=11735382&SID=338476755&trip_sub1=&trip_sub3=D22236272
+  - ja: https://jp.trip.com/flights/showfarefirst?dcity=tyo&acity=sel&ddate=2027-01-15&rdate=2027-01-18&triptype=rt&class=y&quantity=1&locale=ja-JP&curr=JPY&Allianceid=11735382&SID=338476755&trip_sub1=seoulpick_ja_flight_jp&trip_sub3=D22236272
+  - en: https://www.trip.com/flights/showfarefirst?dcity=sea&acity=sel&ddate=2027-01-15&rdate=2027-01-18&triptype=rt&class=y&quantity=1&locale=en-US&curr=USD&Allianceid=11735382&SID=338476755&trip_sub1=seoulpick_en_flight_us&trip_sub3=D22236272
+  - zh-TW: https://tw.trip.com/flights/showfarefirst?dcity=tpe&acity=sel&ddate=2027-01-15&rdate=2027-01-19&triptype=rt&locale=zh-TW&curr=TWD&Allianceid=11735382&SID=338476755&trip_sub3=D22236272&trip_sub1=seoulpick_zh_flight_tw
+  - fr: https://fr.trip.com/flights/showfarefirst?dcity=par&acity=sel&ddate=2027-01-15&rdate=2027-01-18&triptype=rt&class=y&quantity=1&locale=fr-FR&curr=EUR&Allianceid=11735382&SID=338476755&trip_sub1=seoulpick_fr_flight_eu&trip_sub3=D22236272
+  - de: https://de.trip.com/flights/showfarefirst?dcity=fra&acity=sel&ddate=2027-01-15&rdate=2027-01-18&triptype=rt&class=y&quantity=1&locale=de-DE&curr=EUR&Allianceid=11735382&SID=338476755&trip_sub1=seoulpick_de_flight_eu&trip_sub3=D22236272
+  - ko: https://www.trip.com/flights/showfarefirst?dcity=sea&acity=sel&ddate=2027-01-15&rdate=2027-01-18&triptype=rt&class=y&quantity=1&locale=en-US&curr=USD&Allianceid=11735382&SID=338476755&trip_sub1=seoulpick_ko_legacy_flight&trip_sub3=D22236272
 - Listed site: Trip.com
 
 ### Seoul Hotels Myeongdong · Dongdaemun · Gangnam（Seoul Hotels Myeongdong · Dongdaemun · Gangnam）
@@ -176,12 +214,12 @@ SEOUL PICK（ソウルピック）は、日本から一番近い海外・韓国�
 - Why we picked it (ja): Base yourself in Myeongdong and compare hotels by area, reviews and distance from the station.
 - Why we picked it (en): Base yourself in Myeongdong and compare hotels by area, reviews and distance from the station.
 - Official partner links:
-  - ja: https://jp.trip.com/hotels/seoul-hotels-list-274/?checkin=2027-03-01&checkout=2027-03-15&adult=1&crn=1&locale=ja-JP&curr=JPY&Allianceid=11735382&SID=338476755&trip_sub3=D22236272
-  - en: https://www.trip.com/hotels/seoul-hotels-list-274/?checkin=2027-03-01&checkout=2027-03-15&adult=1&crn=1&locale=en-US&curr=USD&Allianceid=11735382&SID=338476755&trip_sub3=D22236272
-  - zh-TW: https://tw.trip.com/hotels/seoul-hotels-list-274/?checkin=2027-03-01&checkout=2027-03-15&adult=1&crn=1&locale=zh-TW&curr=TWD&Allianceid=11735382&SID=338476755&trip_sub3=D22236272
-  - fr: https://fr.trip.com/hotels/seoul-hotels-list-274/?checkin=2027-03-01&checkout=2027-03-15&adult=1&crn=1&locale=fr-FR&curr=EUR&Allianceid=11735382&SID=338476755&trip_sub3=D22236272
-  - de: https://de.trip.com/hotels/seoul-hotels-list-274/?checkin=2027-03-01&checkout=2027-03-15&adult=1&crn=1&locale=de-DE&curr=EUR&Allianceid=11735382&SID=338476755&trip_sub3=D22236272
-  - ko: https://www.trip.com/hotels/seoul-hotels-list-274/?checkin=2027-03-01&checkout=2027-03-15&adult=1&crn=1&locale=en-US&curr=USD&Allianceid=11735382&SID=338476755&trip_sub3=D22236272
+  - ja: https://jp.trip.com/hotels/seoul-hotels-list-274/?checkin=2027-03-01&checkout=2027-03-15&adult=1&crn=1&locale=ja-JP&curr=JPY&Allianceid=11735382&SID=338476755&trip_sub3=D22236272&trip_sub1=seoulpick_ja_stay_seoul
+  - en: https://www.trip.com/hotels/seoul-hotels-list-274/?checkin=2027-03-01&checkout=2027-03-15&adult=1&crn=1&locale=en-US&curr=USD&Allianceid=11735382&SID=338476755&trip_sub3=D22236272&trip_sub1=seoulpick_en_stay_seoul
+  - zh-TW: https://tw.trip.com/hotels/seoul-hotels-list-274/?checkin=2027-03-01&checkout=2027-03-15&adult=1&crn=1&locale=zh-TW&curr=TWD&Allianceid=11735382&SID=338476755&trip_sub3=D22236272&trip_sub1=seoulpick_zh_stay_seoul
+  - fr: https://fr.trip.com/hotels/seoul-hotels-list-274/?checkin=2027-03-01&checkout=2027-03-15&adult=1&crn=1&locale=fr-FR&curr=EUR&Allianceid=11735382&SID=338476755&trip_sub3=D22236272&trip_sub1=seoulpick_fr_stay_seoul
+  - de: https://de.trip.com/hotels/seoul-hotels-list-274/?checkin=2027-03-01&checkout=2027-03-15&adult=1&crn=1&locale=de-DE&curr=EUR&Allianceid=11735382&SID=338476755&trip_sub3=D22236272&trip_sub1=seoulpick_de_stay_seoul
+  - ko: https://www.trip.com/hotels/seoul-hotels-list-274/?checkin=2027-03-01&checkout=2027-03-15&adult=1&crn=1&locale=en-US&curr=USD&Allianceid=11735382&SID=338476755&trip_sub3=D22236272&trip_sub1=seoulpick_ko_legacy_stay
 - Listed site: Trip.com
 
 ## eSIM＆旅の道具 — Saily / WOWPASS / Amazon
@@ -199,7 +237,13 @@ SEOUL PICK（ソウルピック）は、日本から一番近い海外・韓国�
 - Offer / badge: Airport pickup
 - Why we picked it (ja): Currency exchange and T-money in one card — pick it up at Incheon Airport or Myeongdong Station.
 - Why we picked it (en): Currency exchange and T-money in one card — pick it up at Incheon Airport or Myeongdong Station.
-- Official partner link: https://klook.tpo.lu/JjCzImUM
+- Official partner links:
+  - default: https://tp.media/r?campaign_id=137&marker=823165&p=4110&sub_id=seoulpick_en_pass_wowpass&trs=618114&u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F86208-wowpass-card-seoul%2F%3Fsub_id%3Dseoulpick_en_pass_wowpass
+  - en: https://tp.media/r?campaign_id=137&marker=823165&p=4110&sub_id=seoulpick_en_pass_wowpass&trs=618114&u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F86208-wowpass-card-seoul%2F%3Fsub_id%3Dseoulpick_en_pass_wowpass
+  - ja: https://tp.media/r?campaign_id=137&marker=823165&p=4110&sub_id=seoulpick_ja_pass_wowpass&trs=618114&u=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F86208-wowpass-card-seoul%2F%3Fsub_id%3Dseoulpick_ja_pass_wowpass
+  - zh-TW: https://tp.media/r?campaign_id=137&marker=823165&p=4110&sub_id=seoulpick_zh_pass_wowpass&trs=618114&u=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F86208-wowpass-card-seoul%2F%3Fsub_id%3Dseoulpick_zh_pass_wowpass
+  - fr: https://tp.media/r?campaign_id=137&marker=823165&p=4110&sub_id=seoulpick_fr_pass_ezl&trs=618114&u=https%3A%2F%2Fwww.klook.com%2Ffr%2Factivity%2F108848-ezl-prepaid-card-korea-transportation-shopping%2F%3Fsub_id%3Dseoulpick_fr_pass_ezl
+  - de: https://tp.media/r?campaign_id=137&marker=823165&p=4110&sub_id=seoulpick_de_pass_wowpass&trs=618114&u=https%3A%2F%2Fwww.klook.com%2Fde%2Factivity%2F86208-wowpass-card-seoul%2F%3Fsub_id%3Dseoulpick_de_pass_wowpass
 - Listed site: Klook
 
 ### Working Holiday 2-Week Starter eSIM（Working Holiday 2-Week Starter eSIM）

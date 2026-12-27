@@ -20,13 +20,13 @@
 - [Winter Seoul, Ski & Tours — Klook (4 picks)](https://songjohnhawk.github.io/seoul-pick/#theme/tours)
 - [Flights, Hotels & Transit — Trip.com (2 picks)](https://songjohnhawk.github.io/seoul-pick/#theme/flights)
 - [eSIM & Gear / Working Holiday starter — Saily / Klook / Amazon (8 picks)](https://songjohnhawk.github.io/seoul-pick/#theme/esim)
-- [Seasonal Festival Calendar — month-by-month festivals in Korea and abroad (37 festivals)](https://songjohnhawk.github.io/seoul-pick/events/): dates, cities and Trip.com / Klook / Saily / Airalo partner links; D-30 to D-14 booking golden time.
+- [Seasonal Festival Calendar — month-by-month festivals in Korea and abroad (39 festivals)](https://songjohnhawk.github.io/seoul-pick/events/): dates, cities and Trip.com / Klook / Saily / Airalo partner links; D-30 to D-14 booking golden time.
 
 ## Top picks (TOP 4)
 
 - Korea eSIM Data Plans — Saily. Online the moment you land — scan one QR and skip the airport Wi-Fi queue. Link: https://saily.tpo.lu/1rpqyJjr
-- Seoul Tours & Activities — Klook. From N Seoul Tower to Han River night views and winter lights — compare Seoul’s best experiences in one place. Link: https://klook.tpo.lu/xvTw9IAZ
-- Seattle → Seoul Flights — Trip.com. Compare nonstop and one-stop fares at a glance, and spot the cheaper dates early. Link: https://jp.trip.com/flights/showfarefirst?dcity=tyo&acity=sel&ddate=2027-01-15&rdate=2027-01-18&triptype=rt&class=y&quantity=1&locale=ja-JP&curr=JPY&Allianceid=11735382&SID=338476755&trip_sub1=&trip_sub3=D22236272
+- Seoul Yeouido Han River Cruise — Klook. See Seoul’s skyline and N Seoul Tower lights from the Han River — day, sunset, moonlight and fireworks cruises departing from Yeouido. Link: https://tp.media/r?campaign_id=137&marker=823165&p=4110&sub_id=seoulpick_ja_tour_hanriver&trs=618114&u=https%3A%2F%2Fwww.klook.com%2Fja%2Factivity%2F6874-eland-han-river-cruise-seoul%2F%3Fsub_id%3Dseoulpick_ja_tour_hanriver
+- Seattle → Seoul Flights — Trip.com. Compare nonstop and one-stop fares at a glance, and spot the cheaper dates early. Link: https://jp.trip.com/flights/showfarefirst?dcity=tyo&acity=sel&ddate=2027-01-15&rdate=2027-01-18&triptype=rt&class=y&quantity=1&locale=ja-JP&curr=JPY&Allianceid=11735382&SID=338476755&trip_sub1=seoulpick_ja_flight_jp&trip_sub3=D22236272
 - Anua PDRN Hyaluronic Capsule 100 Serum — Olive Young Global. PDRN, hyaluronic acid and collagen in smart capsules — deep moisture and a healthy glow, morning and night. Link: https://global.oliveyoung.com/if/rd?su=VXQMO8VE
 
 ## Full content
