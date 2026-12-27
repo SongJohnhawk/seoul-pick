@@ -3,7 +3,7 @@
 > SEOUL PICK is an editorial select shop for Korea travel and K-beauty. We hand-pick flights, hotels, eSIMs, the WOWPASS transit card, Olive Young Korean cosmetics and winter Seoul & ski tours through official partner links (English, 日本語, 한국어, 繁體中文, Français, Deutsch).
 
 - URL: https://songjohnhawk.github.io/seoul-pick/
-- Last updated: 2026-12-25
+- Last updated: 2026-12-28
 - Languages: English / 日本語 / 한국어 / 繁體中文 / Français / Deutsch
 
 ## 旅の準備ガイド＆よくある質問

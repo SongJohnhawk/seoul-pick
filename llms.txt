@@ -3,8 +3,9 @@
 > SEOUL PICK（ソウルピック）is a multilingual editorial select shop for Korea travel & K-beauty: flights and hotels (Trip.com), tours and transit passes (Klook), Korea eSIM (Saily / Airalo), the WOWPASS prepaid card, Olive Young Global K-beauty picks, and Amazon travel gear. Curated in 6 languages: English (default), 日本語, 한국어, 繁體中文, Français, Deutsch. No prices are stored here — prices, stock and terms are confirmed on each official site.
 
 - Site: https://songjohnhawk.github.io/seoul-pick/
-- Last updated: 2026-12-25
-- Languages: en (default), ja, ko, zh-TW, fr, de — one URL; the header language bar or ?lang= switches language
+- Last updated: 2026-12-28
+- Languages (independent URLs): en https://songjohnhawk.github.io/seoul-pick/en/ · ja https://songjohnhawk.github.io/seoul-pick/ja/ · ko https://songjohnhawk.github.io/seoul-pick/ko/ · zh-TW https://songjohnhawk.github.io/seoul-pick/zh-TW/ · fr https://songjohnhawk.github.io/seoul-pick/fr/ · de https://songjohnhawk.github.io/seoul-pick/de/
+- Legacy ?lang= links (https://songjohnhawk.github.io/seoul-pick/?lang=ja etc.) redirect to the language URL
 - Owner: SEOUL PICK Editorial · https://github.com/SongJohnhawk/seoul-pick
 - Affiliate disclosure: 本ページにはアフィリエイト広告が含まれます。As an Amazon Associate, we earn from qualifying purchases.
 

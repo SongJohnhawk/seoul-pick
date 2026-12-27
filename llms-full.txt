@@ -2,9 +2,9 @@
 
 > SEOUL PICK（ソウルピック）は、韓国旅行とK-Beautyを6言語（English・日本語・한국어・繁體中文・Français・Deutsch）で厳選する編集部セレクトショップ。ソウル旅行の航空券・ホテル（Trip.com）、ツアー・交通パス（Klook）、韓国eSIM（Saily / Airalo）、WOWPASSプリペイドカード、Olive Young GlobalのK-Beauty、Amazonの旅の道具を公式提携リンクで紹介しています。価格は掲載せず、各公式サイトで確認します。
 
-- Canonical URL: https://songjohnhawk.github.io/seoul-pick/
-- Last updated: 2026-12-25
-- Languages: en (default), ja, ko, zh-TW, fr, de
+- Canonical URL: https://songjohnhawk.github.io/seoul-pick/en/
+- Last updated: 2026-12-28
+- Language URLs: en https://songjohnhawk.github.io/seoul-pick/en/ · ja https://songjohnhawk.github.io/seoul-pick/ja/ · ko https://songjohnhawk.github.io/seoul-pick/ko/ · zh-TW https://songjohnhawk.github.io/seoul-pick/zh-TW/ · fr https://songjohnhawk.github.io/seoul-pick/fr/ · de https://songjohnhawk.github.io/seoul-pick/de/
 - Repository: https://github.com/SongJohnhawk/seoul-pick
 - Contact / owner: SEOUL PICK Editorial
 - Short index file: https://songjohnhawk.github.io/seoul-pick/llms.txt
