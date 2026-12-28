@@ -120,16 +120,16 @@ SEOUL PICK（ソウルピック）は、日本から一番近い海外・韓国�
 - Shipping (ja): 配送：韓国から60か国以上（米国50州・DCを除く）
 - Shipping (en): Ships to: U.S. via Amazon.com (ships from Amazon)
 
-### VT PDRN Essence 100 30 ml（VT PDRN Essence 100 30 ml）
+### AESTURA Atobarrier 365\nCream 80 ml（AESTURA Atobarrier 365\nCream 80 ml）
 - Category: K-Beauty — オリーブヤング 公式
-- Offer / badge: Single bottle · 30 ml
-- Why we picked it (ja): A 30 mL bottle of PDRN Essence 100 — a daily essence for moisture and a glassy glow.
-- Why we picked it (en): A 30 mL bottle of PDRN Essence 100 — a daily essence for moisture and a glassy glow.
+- Offer / badge: 2026 AWARDS
+- Why we picked it (ja): A 2026 Olive Young Awards winner and a global bestseller — capsule ceramides and a triple lipid complex lock in moisture and strengthen the skin barrier. 80 ml.
+- Why we picked it (en): A 2026 Olive Young Awards winner and a global bestseller — capsule ceramides and a triple lipid complex lock in moisture and strengthen the skin barrier. 80 ml.
 - Official partner links:
-  - default: https://global.oliveyoung.com/if/rd?su=CW8984NL
-  - en: https://www.amazon.com/dp/B0CRKPZ9PQ?tag=maisonseoulbe-20
-  - fr: https://www.amazon.com/dp/B0CRKPZ9PQ?tag=maisonseoulbe-20
-  - de: https://www.amazon.com/dp/B0CRKPZ9PQ?tag=maisonseoulbe-20
+  - default: https://global.oliveyoung.com/if/rd?su=KPMPENO7
+  - en: https://www.amazon.com/dp/B09YDCCJBJ?tag=maisonseoulbe-20
+  - fr: https://www.amazon.com/dp/B09YDCCJBJ?tag=maisonseoulbe-20
+  - de: https://www.amazon.com/dp/B09YDCCJBJ?tag=maisonseoulbe-20
 - Listed site: Olive Young Global
 - Shipping (ja): 配送：韓国から60か国以上（米国50州・DCを除く）
 - Shipping (en): Ships to: U.S. via Amazon.com (ships from Amazon)
@@ -334,7 +334,7 @@ A. 初めてなら明洞を拠点にすると観光もショッピングも移�
 A. 東京→ソウルは直行便もLCCもまとめて比較できます。週末発の安い便は見つかりやすいので、出発日の2〜3週間前にTrip.comで比較するのがおすすめです。
 
 ### Q. オリーブヤングで買うべき韓国コスメは何ですか？
-A. SEOUL PICKでは、アヌア PDRN セラム、JUNGSAEMMOOL クッション、Centellian24 マデカクリーム、MEDIHEAL マスクの定番4点に加え、celimax レチナールショット タイトニング ブースター、Dr. Althea 345 リリーフクリーム、medicube AGE-R ブースター プロ ミニ プラス、VT PDRN エッセンス 100 ダブルセットまで、Olive Young Globalの公式サイトで買える8点を厳選しています。
+A. SEOUL PICKでは、アヌア PDRN セラム、JUNGSAEMMOOL クッション、Centellian24 マデカクリーム、MEDIHEAL マスクの定番4点に加え、celimax レチナールショット タイトニング ブースター、Dr. Althea 345 リリーフクリーム、medicube AGE-R ブースター プロ ミニ プラス、AESTURA アトバリア365 クリームまで、Olive Young Globalの公式サイトで買える8点を厳選しています。
 
 ### Q. 冬のソウルやワーホリ向けのおすすめはありますか？
 A. 冬はソウル発エリシアン江村スキー日帰りツアーやソウル市内ツアー＆アクティビティ、釜山センタムシティのスパランド入場チケットがおすすめです。ワーホリ・長期滞在なら、30日プランのSaily eSIM（ワーホリ2週間スターター）とBAGAILパッキングキューブ、ユニバーサル変換プラグに加え、Peak Designテックポーチ、Bose QuietComfortヘッドホン、celimax レチナールショット ブースター、Dr. Althea 345 リリーフクリームも候補に。
