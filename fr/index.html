@@ -1918,16 +1918,16 @@ avec SEOUL PICK.</h1>
       shipping:'국내 배송 · 네이버 브랜드 커넥트',
       title:'아누아 PDRN 히알루론산\n캡슐 세럼 30ml×2',
       reason:'리뷰 2,162 · 1+1 기획. PDRN·히알루론산 캡슐로 촉촉한 물광 피부를.'},
-    {id:'kob-drg-barrier', brand:'drg', kind:'shop', cat:'kbeauty', img:'../lucky/img/drg-barrier.jpg', badge:'−59%', site:'네이버 브랜드 커넥트', status:'live',
-      links:'https://m.brand.naver.com/dr-g/products/10107100203?NaPm=ct%3Dmy16vje3%7Cci%3Daffiliate%7Ctr%3Daff%7Ctrx%3D1031345481793472%7Chk%3Dd76626b51cf233415bba9d093bcbfe507a0dc69c&originChannelInfo=ac%3DUNKNOWN%7Cctid%3D%7Ccid%3D',
+    {id:'kob-torriden-cream', brand:'torriden', kind:'shop', cat:'kbeauty', img:'../lucky/img/torriden-cream-set.jpg', badge:'−25%', site:'네이버 브랜드 커넥트', status:'live',
+      links:'https://gw-brandconnect.naver.com/affiliate/query/redirect/1031344961126400?channelProductNo=4783866983&originAccessLogChannel=UNKNOWN&ctid=&cid=',
       shipping:'국내 배송 · 네이버 브랜드 커넥트',
-      title:'닥터지 더모이스처\n배리어.D 인텐스 크림 100ml×2',
-      reason:'리뷰 13,726 · 10% 적립. 건조한 여행지에서도 든든한 장벽 보습 크림.'},
-    {id:'kob-drg-red', brand:'drg', kind:'shop', cat:'kbeauty', img:'../lucky/img/drg-red.jpg', badge:'−52%', site:'네이버 브랜드 커넥트', status:'live',
-      links:'https://m.brand.naver.com/dr-g/products/13658200731?NaPm=ct%3Dmy16vfln%7Cci%3Daffiliate%7Ctr%3Daff%7Ctrx%3D1031345455362592%7Chk%3D7d49f22258d332cd979ad90fbabb1b6078d6a5be&originChannelInfo=ac%3DUNKNOWN%7Cctid%3D%7Ccid%3D',
+      title:'토리든 다이브인\n저분자 히알루론산 크림 더블',
+      reason:'리뷰 13,746 · 보습 장벽 케어. 크림 80ml×2 + 스킨부스터·멀티패드 기획.'},
+    {id:'kob-benton-guava', brand:'benton', kind:'shop', cat:'kbeauty', img:'../lucky/img/benton-guava-cream.jpg', badge:'−25%', site:'네이버 브랜드 커넥트', status:'live',
+      links:'https://gw-brandconnect.naver.com/affiliate/query/redirect/1033792545483520?channelProductNo=9927173252&originAccessLogChannel=UNKNOWN&ctid=&cid=',
       shipping:'국내 배송 · 네이버 브랜드 커넥트',
-      title:'닥터지 레드 블레미쉬\n수딩 크림 EX 70ml×2',
-      reason:'리뷰 16,116 · 8% 적립. 민감해진 피부를 진정시키는 수딩 크림.'},
+      title:'벤튼 구아바\n수분 진정 크림 80ml',
+      reason:'리뷰 2,697 · 33% 적립. 속건조와 열감을 달래는 구아바 수분 진정 크림.'},
     {id:'kob-roundlab', brand:'roundlab', kind:'shop', cat:'kbeauty', img:'../lucky/img/roundlab-sun.jpg', badge:'−28%', site:'네이버 브랜드 커넥트', status:'live',
       links:'https://m.smartstore.naver.com/ss300/products/13278701534?NaPm=ct%3Dmy16vxxm%7Cci%3Daffiliate%7Ctr%3Daff%7Ctrx%3D1031345534612000%7Chk%3D75db4e3f98d6f6ed9c77f4c457b9ccb69cefea7a&originChannelInfo=ac%3DUNKNOWN%7Cctid%3D%7Ccid%3D',
       shipping:'국내 배송 · 네이버 브랜드 커넥트',
@@ -2005,8 +2005,8 @@ avec SEOUL PICK.</h1>
   var KO_TOP4 = ['ko-esim-jp','kot-yufuin','fl-ko-jp','kob-anua-30'];
   var KO_START_ESSENTIALS = ['ko-esim-jp','kop-jr','kot-yufuin','ko-esim-tw'];
   var KO_FEATURED_TOUR = 'kot-yufuin';
-  var KO_KB_BRANDS = [['all',''],['anua','Anua'],['drg','Dr.G'],['roundlab','Round Lab'],['aestura','Aestura'],['torriden','Torriden'],['innisfree','Innisfree']];
-  var KO_KB_BRAND_MAP = {'kob-anua-30':'anua','kob-drg-barrier':'drg','kob-drg-red':'drg','kob-roundlab':'roundlab','kob-aestura':'aestura','kob-torriden':'torriden','kob-innisfree-bha':'innisfree','kob-innisfree-nosebum':'innisfree'};
+  var KO_KB_BRANDS = [['all',''],['anua','Anua'],['benton','Benton'],['roundlab','Round Lab'],['aestura','Aestura'],['torriden','Torriden'],['innisfree','Innisfree']];
+  var KO_KB_BRAND_MAP = {'kob-anua-30':'anua','kob-torriden-cream':'torriden','kob-benton-guava':'benton','kob-roundlab':'roundlab','kob-aestura':'aestura','kob-torriden':'torriden','kob-innisfree-bha':'innisfree','kob-innisfree-nosebum':'innisfree'};
   function koHotelUrl(slug, sub, checkin, checkout){
     if (slug.indexOf('country/') === 0 || slug === 'taiwan') {
       var base = slug === 'taiwan' ? 'https://kr.trip.com/hotels/taiwan.html' : ('https://kr.trip.com/hotels/' + slug);
@@ -2753,7 +2753,7 @@ avec SEOUL PICK.</h1>
       cards:[
         {tag:'항공권 · 일본',title:'서울 → 도쿄 연말 항공권',desc:'연말·연휴 도쿄 항공권을 트립닷컴에서 한국어·원화(KRW)로 비교하세요.',cta:'지금 예약',href:'https://kr.trip.com/flights/showfarefirst?dcity=sel&acity=tyo&ddate=2026-12-30&rdate=2027-01-02&triptype=rt&class=y&quantity=1&locale=ko-KR&curr=KRW&Allianceid=11735382&SID=338476755&trip_sub1=seoulpick_ko_holiday&trip_sub3=D22236272',img:'../events/img/tokyo-roppongi-christmas.jpg',alt:'도쿄 롯폰기 힐즈 크리스마스 일루미네이션'},
         {tag:'숙소 · 대만',title:'연말 타이베이 숙소',desc:'연말·연휴 타이베이 호텔을 트립닷컴에서 한국어·원화(KRW)로 비교하세요.',cta:'지금 예약',href:'https://kr.trip.com/hotels/taipei-hotels-list-617/?checkin=2026-12-30&checkout=2027-01-02&adult=1&crn=1&locale=ko-KR&curr=KRW&Allianceid=11735382&SID=338476755&trip_sub1=seoulpick_ko_holiday&trip_sub3=D22236272',img:'../events/img/taipei-101-nye.jpg',alt:'타이베이 101 새해 불꽃놀이'},
-        {tag:'K-뷰티 선물 · 네이버',off:'−59%',title:'닥터지 더모이스처 배리어.D 인텐스 크림 100mL×2',desc:'네이버 브랜드 커넥트 국내 최저가 픽. 촉촉한 장벽 크림 듀오 · 리뷰 13,726.',cta:'네이버에서 보기',href:'https://m.brand.naver.com/dr-g/products/10107100203?NaPm=ct%3Dmy16vje3%7Cci%3Daffiliate%7Ctr%3Daff%7Ctrx%3D1031345481793472%7Chk%3Dd76626b51cf233415bba9d093bcbfe507a0dc69c&originChannelInfo=ac%3DUNKNOWN%7Cctid%3D%7Ccid%3D',img:'../lucky/img/drg-barrier.jpg',alt:'닥터지 더모이스처 배리어.D 인텐스 크림'},
+        {tag:'K-뷰티 선물 · 네이버',off:'−25%',title:'토리든 다이브인 저분자 히알루론산 크림 더블 기획세트',desc:'네이버 브랜드 커넥트 국내 최저가 픽. 크림 80ml×2 + 스킨부스터·멀티패드 기획 · 리뷰 13,746.',cta:'네이버에서 보기',href:'https://gw-brandconnect.naver.com/affiliate/query/redirect/1031344961126400?channelProductNo=4783866983&originAccessLogChannel=UNKNOWN&ctid=&cid=',img:'../lucky/img/torriden-cream-set.jpg',alt:'토리든 다이브인 저분자 히알루론산 크림 더블 기획세트'},
         {tag:'K-뷰티 선물 · 네이버',off:'−56%',title:'아누아 PDRN 히알루론산 캡슐 세럼 30mL×2',desc:'네이버 브랜드 커넥트 국내 최저가 픽. 1+1 PDRN 캡슐 세럼 · 리뷰 2,162.',cta:'네이버에서 보기',href:'https://m.brand.naver.com/anua/products/12286413318?NaPm=ct%3Dmy16v80v%7Cci%3Daffiliate%7Ctr%3Daff%7Ctrx%3D1014480195278208%7Chk%3D8cd4732578a37c93a1e8fd0c60211fd211aa4af7&originChannelInfo=ac%3DUNKNOWN%7Cctid%3D%7Ccid%3D',img:'../lucky/img/anua-30.jpg',alt:'아누아 PDRN 히알루론산 캡슐 세럼'},
       ]
     },

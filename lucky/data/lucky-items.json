@@ -1,7 +1,7 @@
 {
   "season": "2026 겨울·연말 시즌",
   "season_note": "시즌·시기별로 상품이 바뀔 수 있어요. 이 파일(lucky/data/lucky-items.json)만 수정하면 허브에 즉시 반영됩니다.",
-  "updated_at": "2026-12-25",
+  "updated_at": "2026-12-31",
   "source": "네이버 브랜드 커넥트 (brandconnect.naver.com/934755425183008/affiliate/products) — ego lite로 발급",
   "affiliate_disclosure": "이 페이지는 네이버 브랜드 커넥트 제휴 링크를 포함하며, 구매 시 일정 수수료를 제공받을 수 있습니다.",
   "element_order": [
@@ -70,20 +70,20 @@
       "headline": "오늘 부족한 화(火) 기운을 채우는 행운 아이템",
       "summary": "환하게 타오르는 화(火) 기운의 열감을 다스려 줄 이번 시즌 픽이에요.",
       "primary": {
-        "id": "drg-red",
-        "brand": "닥터지",
-        "name": "닥터지 레드 블레미쉬 수딩 크림 EX 70ml×2",
-        "card_name": "[슈퍼적립][듀오] 닥터지 레드 블레미쉬 클리어 수딩 크림 EX 70mL X2개",
-        "price": 36000,
-        "discount": "-52%",
-        "commission": "8%",
-        "reviews": "리뷰 16,116",
-        "reason": "화(火) 기운의 열감 균형을 잡고 맑은 생기를 더해 주는 레드 진정 픽이에요.",
-        "image": "img/drg-red.jpg",
-        "direct_url": "https://m.brand.naver.com/dr-g/products/13658200731?NaPm=ct%3Dmy16vfln%7Cci%3Daffiliate%7Ctr%3Daff%7Ctrx%3D1031345455362592%7Chk%3D7d49f22258d332cd979ad90fbabb1b6078d6a5be&originChannelInfo=ac%3DUNKNOWN%7Cctid%3D%7Ccid%3D",
-        "issued_url": "https://naver.me/5Yo3yuK7",
-        "affiliate_id": "1031345455362592",
-        "channel_product_no": "13658200731"
+        "id": "benton-guava-cream",
+        "brand": "벤튼",
+        "name": "벤튼 구아바 수분 진정 크림 80ml",
+        "card_name": "벤튼 구아바 수분 진정 크림 80mL 속건조 화잘먹 뷰티크림 스쿠알란",
+        "price": 21000,
+        "discount": "-25%",
+        "commission": "33%",
+        "reviews": "리뷰 2,697",
+        "reason": "화(火) 기운의 열감을 가라앉히고 촉촉한 수분을 채워 주는 구아바 수분 진정 크림이에요.",
+        "image": "img/benton-guava-cream.jpg",
+        "direct_url": "https://gw-brandconnect.naver.com/affiliate/query/redirect/1033792545483520?channelProductNo=9927173252&originAccessLogChannel=UNKNOWN&ctid=&cid=",
+        "issued_url": "https://naver.me/5ulHEkWS",
+        "affiliate_id": "1033792545483520",
+        "channel_product_no": "9927173252"
       },
       "sub_items": []
     },
@@ -116,20 +116,20 @@
       },
       "sub_items": [
         {
-          "id": "drg-barrier",
-          "brand": "닥터지",
-          "name": "닥터지 더모이스처 배리어.D 인텐스 크림 100ml×2",
-          "card_name": "[듀오] 닥터지 더모이스처 배리어.D 인텐스 크림 100mL X2개",
-          "price": 31000,
-          "discount": "-59%",
-          "commission": "10%",
-          "reviews": "리뷰 13,726",
-          "reason": "탄탄한 피부 장벽을 채워 토(土)의 안정감을 더해 줘요.",
-          "image": "img/drg-barrier.jpg",
-          "direct_url": "https://m.brand.naver.com/dr-g/products/10107100203?NaPm=ct%3Dmy16vje3%7Cci%3Daffiliate%7Ctr%3Daff%7Ctrx%3D1031345481793472%7Chk%3Dd76626b51cf233415bba9d093bcbfe507a0dc69c&originChannelInfo=ac%3DUNKNOWN%7Cctid%3D%7Ccid%3D",
-          "issued_url": "https://naver.me/xYNfJlWN",
-          "affiliate_id": "1031345481793472",
-          "channel_product_no": "10107100203"
+          "id": "torriden-cream-set",
+          "brand": "토리든",
+          "name": "토리든 다이브인 저분자 히알루론산 크림 더블 기획세트",
+          "card_name": "NEW 토리든 다이브인 저분자 히알루론산 크림 더블 기획세트 (크림 80mlx2개 + 스킨부스터 30ml + 멀티패드 10매)",
+          "price": 31500,
+          "discount": "-25%",
+          "commission": "5%",
+          "reviews": "리뷰 13,746",
+          "reason": "저분자 히알루론산으로 탄탄한 피부 장벽을 채워 토(土)의 안정감을 더해 줘요.",
+          "image": "img/torriden-cream-set.jpg",
+          "direct_url": "https://gw-brandconnect.naver.com/affiliate/query/redirect/1031344961126400?channelProductNo=4783866983&originAccessLogChannel=UNKNOWN&ctid=&cid=",
+          "issued_url": "https://naver.me/F05h9Xep",
+          "affiliate_id": "1031344961126400",
+          "channel_product_no": "4783866983"
         }
       ]
     },
